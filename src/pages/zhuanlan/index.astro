@@ -1,0 +1,47 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { TOPIC_PILLARS } from '../../data/site';
+import { ARTICLES_PLAN } from '../../data/ssot';
+---
+
+<LabShell
+  title="全站四大专栏集群与深度选题目录｜节点测试2027"
+  description="进入节点测试2027四个一级专栏板块：覆盖自测实验规范、跨境专线拓扑解析、多端代理内核工程及二十家现役厂商消费防线。"
+  canonicalPath="/zhuanlan/"
+>
+  <Breadcrumbs items={[{ label: '专题矩阵', href: '/zhuanlan/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">四大工程与决策专栏矩阵（统筹规划 200 篇深拓目录）</h1>
+    <p class="jdcs-lead">
+      站点内容体系以品牌推荐清单、可复现排障方法论及早年名录风控隔离并轨推进，下设四组直属专题频道均衡承接每辑五十篇主题指南。
+    </p>
+  </header>
+
+  <div class="jdcs-grid jdcs-grid-2">
+    {TOPIC_PILLARS.map((pillar) => {
+      const count = ARTICLES_PLAN.filter((p) => p.pillar === pillar.slug).length;
+      return (
+        <article class="jdcs-sheet jdcs-sheet-accent">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+            <span class="jdcs-tag jdcs-tag-cobalt jdcs-tabular">{pillar.code}</span>
+            <span class="jdcs-tag jdcs-tabular">储备 {count} 篇主题</span>
+          </div>
+          <h2 class="jdcs-h2" style="font-size: 1.22rem;">
+            <a href={`/zhuanlan/${pillar.slug}/`} style="color: var(--jdcs-ink);">{pillar.name}</a>
+          </h2>
+          <p style="font-size: 0.9rem; color: var(--jdcs-ink-soft); margin: 0 0 0.75rem;">{pillar.lead}</p>
+          <ul style="padding-left: 1.15rem; margin: 0 0 0.9rem; font-size: 0.86rem; color: var(--jdcs-ink-soft);">
+            {pillar.objectives.map((obj) => (
+              <li style="margin-bottom: 0.3rem;">{obj}</li>
+            ))}
+          </ul>
+          <a href={`/zhuanlan/${pillar.slug}/`} class="jdcs-btn-secondary">
+            浏览下属五十篇蓝图清单 →
+          </a>
+        </article>
+      );
+    })}
+  </div>
+</LabShell>

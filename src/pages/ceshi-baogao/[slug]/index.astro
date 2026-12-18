@@ -1,0 +1,166 @@
+---
+import LabShell from '../../../layouts/LabShell.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import DisclosureNote from '../../../components/DisclosureNote.astro';
+import FaqBlock from '../../../components/FaqBlock.astro';
+import { SITE_META, TOPIC_PILLARS } from '../../../data/site';
+import { ARTICLES_PUBLISHED, getBrandBySlug } from '../../../data/ssot';
+import type { PublishedArticle } from '../../../data/schemas';
+
+export function getStaticPaths() {
+  return ARTICLES_PUBLISHED.map((article) => ({
+    params: { slug: article.slug },
+    props: { article },
+  }));
+}
+
+interface Props {
+  article: PublishedArticle;
+}
+
+const { article } = Astro.props;
+const pillar = TOPIC_PILLARS.find((p) => p.slug === article.pillar);
+const linkedBrands = article.relatedBrands
+  .map((slug) => getBrandBySlug(slug))
+  .filter((b): b is NonNullable<typeof b> => Boolean(b));
+const samePillar = ARTICLES_PUBLISHED.filter(
+  (a) => a.pillar === article.pillar
+);
+const selfIdx = samePillar.findIndex((a) => a.id === article.id);
+const siblingArticles = Array.from({ length: Math.min(8, Math.max(0, samePillar.length - 1)) }, (_, offset) => {
+  return samePillar[(selfIdx + 1 + offset) % samePillar.length];
+});
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: article.title,
+  description: article.description,
+  datePublished: article.publishedAt,
+  dateModified: article.updatedAt,
+  image: `${SITE_META.siteUrl}/og-cover.svg`,
+  author: {
+    '@type': 'Organization',
+    name: SITE_META.brandName,
+    url: `${SITE_META.siteUrl}/`,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE_META.brandName,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${SITE_META.siteUrl}/logo.svg`,
+    },
+  },
+  mainEntityOfPage: `${SITE_META.siteUrl}${article.targetUrl}`,
+};
+---
+
+<LabShell
+  title={`${article.title}｜${SITE_META.brandName}`}
+  description={article.description}
+  canonicalPath={article.targetUrl}
+  ogType="article"
+  publishedTime={article.publishedAt}
+  modifiedTime={article.updatedAt}
+  schemas={[articleSchema]}
+>
+  <Breadcrumbs
+    items={[
+      { label: '内容规划与报告', href: '/ceshi-baogao/' },
+      ...(pillar ? [{ label: pillar.name, href: `/zhuanlan/${pillar.slug}/` }] : []),
+      { label: article.title, href: article.targetUrl },
+    ]}
+  />
+
+  <article class="jdcs-prose">
+    <header style="margin-bottom: 1.5rem;">
+      <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.65rem;">
+        <span class="jdcs-tag jdcs-tag-cobalt jdcs-tabular">{article.batch}</span>
+        {pillar && <span class="jdcs-tag">{pillar.name}</span>}
+        <span class="jdcs-tag jdcs-tabular">更新：{article.updatedAt}</span>
+      </div>
+      <h1 class="jdcs-h1">{article.title}</h1>
+      <div class="jdcs-answer-box">
+        <strong>直答核心结论：</strong>{article.answerFirst}
+      </div>
+    </header>
+
+    {article.sections.map((sec) => (
+      <section class="jdcs-sheet" style="margin-bottom: 1.25rem;">
+        <h2 class="jdcs-h2">{sec.heading}</h2>
+        {sec.paragraphs.map((p) => (
+          <p style="color: var(--jdcs-ink-soft); margin: 0 0 0.75rem;">{p}</p>
+        ))}
+        {sec.table && (
+          <div class="jdcs-table-wrap" style="margin-top: 0.75rem;">
+            <table class="jdcs-table">
+              <thead>
+                <tr>
+                  {sec.table.headers.map((h) => <th>{h}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {sec.table.rows.map((r) => (
+                  <tr>
+                    {r.map((cell) => <td>{cell}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </section>
+    ))}
+
+    {linkedBrands.length > 0 && (
+      <section class="jdcs-sheet" style="margin-top: 1.5rem;" aria-label="关联推荐品牌">
+        <h2 class="jdcs-h2">关联现役机场档案直达</h2>
+        <div class="jdcs-grid jdcs-grid-2" style="margin-bottom: 0.85rem;">
+          {linkedBrands.map((b) => (
+            <div style="background: var(--jdcs-well); padding: 0.85rem; border-radius: var(--jdcs-rad-xs);">
+              <div style="font-weight: 800; margin-bottom: 0.35rem;">
+                #{b.rank} <a href={`/jichang-kucun/${b.slug}/`}>{b.name}</a>
+              </div>
+              <p style="margin: 0 0 0.55rem; font-size: 0.85rem; color: var(--jdcs-ink-soft);">{b.lineType} · {b.protocols.join('/')}</p>
+              <a
+                href={b.affiliateUrl}
+                target="_blank"
+                rel="nofollow sponsored noopener noreferrer"
+                class={b.rank === 1 ? 'jdcs-btn-primary' : 'jdcs-btn-secondary'}
+                style="min-height: 36px; padding: 0.25rem 0.7rem; font-size: 0.84rem;"
+              >
+                前往 {b.name} 注册
+              </a>
+            </div>
+          ))}
+        </div>
+        <DisclosureNote compact={true} />
+      </section>
+    )}
+
+    <FaqBlock title="长文实战延伸十问" faqs={article.faqs} id={`article-faq-${article.id}`} />
+
+    <section class="jdcs-sheet" style="margin-top: 1.5rem;" aria-label="延伸专题与核心工具导航">
+      <h2 class="jdcs-h3">继续核对与延伸阅读入口</h2>
+      {siblingArticles.length > 0 && (
+        <ul style="padding-left: 1.2rem; margin: 0 0 0.9rem; font-size: 0.9rem;">
+          {siblingArticles.map((sib) => (
+            <li style="margin-bottom: 0.35rem;">
+              <a href={sib.targetUrl}>{sib.title}</a>
+            </li>
+          ))}
+        </ul>
+      )}
+      <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+        <a href="/ceshi-bang/" class="jdcs-btn-secondary" style="min-height: 36px; padding: 0.25rem 0.65rem; font-size: 0.84rem;">20强完整榜单</a>
+        <a href="/huanqiuti-teji/" class="jdcs-btn-secondary" style="min-height: 36px; padding: 0.25rem 0.65rem; font-size: 0.84rem;">环球梯十档专刊</a>
+        <a href="/danwei-suanjia/" class="jdcs-btn-secondary" style="min-height: 36px; padding: 0.25rem 0.65rem; font-size: 0.84rem;">单GB与倍率算价器</a>
+        <a href="/pinpai-pk/" class="jdcs-btn-secondary" style="min-height: 36px; padding: 0.25rem 0.65rem; font-size: 0.84rem;">1v1品牌并排对照</a>
+        {pillar && (
+          <a href={`/zhuanlan/${pillar.slug}/`} class="jdcs-btn-secondary" style="min-height: 36px; padding: 0.25rem 0.65rem; font-size: 0.84rem;">返回{pillar.name}专栏</a>
+        )}
+      </div>
+    </section>
+  </article>
+</LabShell>

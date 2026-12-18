@@ -1,0 +1,64 @@
+---
+import { FOOTER_COLUMNS, SITE_META } from '../data/site';
+import { SITE_STATS } from '../data/ssot';
+---
+
+<footer class="jdcs-footer">
+  <div class="jdcs-wrap">
+    <!-- 区域 1：品牌介绍与联络摘要 -->
+    <section class="jdcs-footer-brand-bar" aria-label="站点品牌介绍">
+      <div>
+        <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+          <img src="/logo.svg" alt="节点测试2027 标识" width="175" height="35" />
+          <span class="jdcs-tag jdcs-tag-cobalt">{SITE_META.domain}</span>
+        </div>
+        <p style="margin: 0.5rem 0 0; font-size: 0.88rem; color: var(--jdcs-ink-soft); max-width: 720px;">
+          {SITE_META.brandName}专注机场品牌推荐、20家现役机场固定顺位档案、环球梯10档权威SSOT解析、可复现节点测试方法论与客户端协议调度指南。全站已建档 {SITE_STATS.brandCount} 家核心机场与 {SITE_STATS.planCount} 档参考套餐，已录入 {SITE_STATS.totalFaqCount} 条独立问答。
+        </p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 0.4rem; flex-shrink: 0;">
+        <a
+          href={SITE_META.telegramUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="jdcs-btn-secondary"
+        >
+          TG 联系：{SITE_META.telegramHandle}
+        </a>
+        <span style="font-size: 0.76rem; color: var(--jdcs-ink-dim);">仅受理内容勘误与合作交流</span>
+      </div>
+    </section>
+
+    <!-- 区域 2 至区域 7：6 个实质内容导航区块 -->
+    <div class="jdcs-footer-grid">
+      {FOOTER_COLUMNS.map((col) => (
+        <section class="jdcs-footer-col" aria-label={col.title}>
+          <h2 class="jdcs-footer-title">{col.title}</h2>
+          <ul class="jdcs-footer-links">
+            {col.links.map((item) => (
+              <li>
+                {'external' in item && item.external ? (
+                  <a href={item.href} target="_blank" rel="noopener noreferrer">
+                    {item.label}
+                  </a>
+                ) : (
+                  <a href={item.href}>{item.label}</a>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    <!-- 区域 8：版权声明、排名口径与推广披露 -->
+    <section class="jdcs-footer-legal" aria-label="版权与合规声明">
+      <div>
+        <strong>版权与品牌声明：</strong>© {SITE_META.copyrightYear} {SITE_META.brandName}（{SITE_META.siteUrl}）。本站围绕机场推荐排行榜、品牌资费对照与节点测试方法构建信息资产。
+      </div>
+      <div>
+        <strong>排序与实测口径边界：</strong>榜单首位环球梯与固定前十席位序列反映节点测试2027公示的商业主推编排，不应曲解为实验室机器自动测速成绩；全部资费数字源自年末校对台账，结账请依商家实时表单确认。{SITE_META.disclosureText}。
+      </div>
+    </section>
+  </div>
+</footer>

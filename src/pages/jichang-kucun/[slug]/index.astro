@@ -1,0 +1,163 @@
+---
+import LabShell from '../../../layouts/LabShell.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import DisclosureNote from '../../../components/DisclosureNote.astro';
+import PlanTable from '../../../components/PlanTable.astro';
+import FaqBlock from '../../../components/FaqBlock.astro';
+import { SITE_META } from '../../../data/site';
+import { ALL_BRANDS, getMinAnnualPrice, getMinMonthlyPrice, getRankBadgeLabel } from '../../../data/ssot';
+import type { BrandProfile } from '../../../data/schemas';
+
+export function getStaticPaths() {
+  return ALL_BRANDS.map((brand) => ({
+    params: { slug: brand.slug },
+    props: { brand },
+  }));
+}
+
+interface Props {
+  brand: BrandProfile;
+}
+
+const { brand } = Astro.props;
+const minM = getMinMonthlyPrice(brand);
+const minA = getMinAnnualPrice(brand);
+const isRank1 = brand.rank === 1;
+const comparePeer = brand.slug === 'huanqiuti' ? 'dalaoyun' : 'huanqiuti';
+
+const productSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: `${brand.name} 节点代理订阅服务`,
+  description: brand.summary,
+  brand: {
+    '@type': 'Brand',
+    name: brand.name,
+  },
+  url: `${SITE_META.siteUrl}/jichang-kucun/${brand.slug}/`,
+};
+---
+
+<LabShell
+  title={`${brand.name}机场档案（排名#${brand.rank}）：${brand.plans.length}档参考套餐、${brand.couponCode ? `优惠码${brand.couponCode}` : '直连入口'}与10问｜节点测试2027`}
+  description={`${brand.name}（第${brand.rank}名）权威档案：${brand.lineType}、支持${brand.protocols.join('/')}，含${brand.plans.length}档2026-12参考套餐及10条专属选型问答。`}
+  canonicalPath={`/jichang-kucun/${brand.slug}/`}
+  schemas={[productSchema]}
+>
+  <Breadcrumbs
+    items={[
+      { label: '机场档案', href: '/jichang-kucun/' },
+      { label: brand.name, href: `/jichang-kucun/${brand.slug}/` },
+    ]}
+  />
+
+  <section class={`jdcs-sheet ${isRank1 ? 'jdcs-sheet-rank1' : 'jdcs-sheet-accent'}`} style="margin-bottom: 1.5rem;">
+    <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.65rem;">
+      <span class={`jdcs-tag jdcs-tabular ${isRank1 ? 'jdcs-tag-crimson' : 'jdcs-tag-cobalt'}`}>
+        排行榜 #{brand.rank} · {getRankBadgeLabel(brand.rankRule)}
+      </span>
+      <span class="jdcs-tag jdcs-tag-pine">{brand.lineType}</span>
+      {brand.protocols.map((p) => (
+        <span class="jdcs-tag jdcs-tabular">{p}</span>
+      ))}
+    </div>
+
+    <h1 class="jdcs-h1">{brand.name} 深度档案与资费评测口径</h1>
+    <div class="jdcs-answer-box">
+      <strong>品牌核心特征：</strong>{brand.summary}
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.65rem; margin-bottom: 1rem;">
+      <div style="background: var(--jdcs-well); padding: 0.7rem; border-radius: var(--jdcs-rad-xs);">
+        <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">入门月结档门槛</div>
+        <strong class="jdcs-tabular">{minM !== null ? `¥${minM}/月起` : '专注长效或定量包'}</strong>
+      </div>
+      <div style="background: var(--jdcs-well); padding: 0.7rem; border-radius: var(--jdcs-rad-xs);">
+        <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">长周期最低起步</div>
+        <strong class="jdcs-tabular">{minA !== null ? `¥${minA}/年起` : '月度或定量买断'}</strong>
+      </div>
+      <div style="background: var(--jdcs-well); padding: 0.7rem; border-radius: var(--jdcs-rad-xs);">
+        <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">联盟追踪后缀</div>
+        <strong class="jdcs-tabular">{brand.inviteCode}</strong>
+      </div>
+      <div style="background: var(--jdcs-well); padding: 0.7rem; border-radius: var(--jdcs-rad-xs);">
+        <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">可用结算口令</div>
+        <strong class="jdcs-tabular">{brand.couponCode || '暂无公开口令'}</strong>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; align-items: center; margin-bottom: 0.9rem;">
+      <a
+        href={brand.affiliateUrl}
+        target="_blank"
+        rel="nofollow sponsored noopener noreferrer"
+        class={isRank1 ? 'jdcs-btn-primary' : 'jdcs-btn-secondary'}
+      >
+        前往 {brand.name} 注册站点
+      </a>
+      {brand.couponCode && (
+        <button type="button" class="jdcs-btn-copy" data-copy-text={brand.couponCode}>
+          拷贝口令：{brand.couponCode}
+        </button>
+      )}
+      {brand.officialUrl && (
+        <a
+          href={brand.officialUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="jdcs-btn-secondary"
+        >
+          无参主站 ({brand.officialUrl})
+        </a>
+      )}
+      <a href={`/pinpai-pk/?a=${brand.slug}&b=${comparePeer}`} class="jdcs-btn-secondary">
+        与 {comparePeer === 'huanqiuti' ? '环球梯' : '大佬云'} 并排比价
+      </a>
+    </div>
+
+    <DisclosureNote />
+  </section>
+
+  <section style="margin-bottom: 1.75rem;" aria-labelledby="plans-heading">
+    <h2 id="plans-heading" class="jdcs-h2">{brand.name} 全系核定方案价格明细表</h2>
+    <PlanTable plans={brand.plans} caption={`${brand.name}核定参考明细表`} />
+  </section>
+
+  <section class="jdcs-grid jdcs-grid-3" style="margin-bottom: 1.75rem;">
+    <article class="jdcs-sheet">
+      <h2 class="jdcs-h3">产品定位与架构亮眼之处</h2>
+      <ul style="padding-left: 1.1rem; margin: 0; font-size: 0.88rem; color: var(--jdcs-ink-soft);">
+        {brand.highlights.map((item) => (
+          <li style="margin-bottom: 0.4rem;">{item}</li>
+        ))}
+      </ul>
+    </article>
+
+    <article class="jdcs-sheet">
+      <h2 class="jdcs-h3">契合的使用人群画像</h2>
+      <ul style="padding-left: 1.1rem; margin: 0; font-size: 0.88rem; color: var(--jdcs-ink-soft);">
+        {brand.suitableScenarios.map((item) => (
+          <li style="margin-bottom: 0.4rem;">{item}</li>
+        ))}
+      </ul>
+    </article>
+
+    <article class="jdcs-sheet">
+      <h2 class="jdcs-h3">下单前必须留意的细节边界</h2>
+      <ul style="padding-left: 1.1rem; margin: 0; font-size: 0.88rem; color: var(--jdcs-ink-soft);">
+        {brand.cautionBoundaries.map((item) => (
+          <li style="margin-bottom: 0.4rem;">{item}</li>
+        ))}
+      </ul>
+    </article>
+  </section>
+
+  <section class="jdcs-sheet" style="margin-bottom: 2rem;" aria-label="本地实盘验证手记">
+    <h2 class="jdcs-h3">针对 {brand.name} 的个人宽带七日自检步法</h2>
+    <p style="margin: 0; font-size: 0.9rem; color: var(--jdcs-ink-soft);">
+      当您通过上方入口导入 {brand.name} 的 {brand.protocols.join(' / ')} 订阅清单后，请务必在工作日晚间高负载时段（建议二十点后实测五轮），通过开源现代内核软件（Clash Verge Rev 或 sing-box 生态）针对离居住城市最近的 {brand.lineType} 入口执行连通探测并比对单流拉取速率。如计划开启多国高倍率节点，推荐先行点击 <a href="/danwei-suanjia/">每G算价工具</a> 重估有效余量。
+    </p>
+  </section>
+
+  <FaqBlock title={`${brand.name} 深度选型十问全解`} faqs={brand.faqs} id={`faq-${brand.slug}`} />
+</LabShell>

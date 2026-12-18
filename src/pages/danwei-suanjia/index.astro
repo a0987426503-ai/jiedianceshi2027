@@ -1,0 +1,144 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { ALL_ARCHIVED_PLANS } from '../../data/ssot';
+
+const presetOptions = ALL_ARCHIVED_PLANS.map((p) => ({
+  id: p.id,
+  label: `#${p.brandRank} ${p.brandName} · ${p.name} (¥${p.priceCny} / ${p.trafficGb}GB)`,
+  price: p.priceCny,
+  gb: p.trafficGb,
+  billing: p.billingType,
+}));
+---
+
+<LabShell
+  title="单GB真实成本与节点倍率算价器｜节点测试2027"
+  description="节点测试2027交互式单GB算价工具：结合套餐金额、标称流量、计费周期与节点倍率系数（1x–5x），透明核算真实有效单GB成本与每日可用配额。"
+  canonicalPath="/danwei-suanjia/"
+>
+  <Breadcrumbs items={[{ label: '单GB算价器', href: '/danwei-suanjia/' }]} />
+
+  <header style="margin-bottom: 1.25rem;">
+    <h1 class="jdcs-h1">套餐单 GB 成本与节点倍率算价器</h1>
+    <div class="jdcs-answer-box">
+      <strong>计算公式与适用边界：</strong>
+      真实可用流量 = 套餐周期总配额 ÷ 节点平均倍率；真实有效单 GB 成本 = 实付金额 ÷ 真实可用流量。对于“按月重置年付”套餐，公式自动按 <code>12 × 月配额</code> 计入全年总配额；所有结果仅供选型估算参考，实际扣费以官方实时规则为准。
+    </div>
+  </header>
+
+  <section class="jdcs-grid jdcs-grid-2" style="align-items: start;">
+    <div class="jdcs-sheet">
+      <h2 class="jdcs-h2">输入套餐与倍率参数</h2>
+
+      <div style="margin-bottom: 0.9rem;">
+        <label for="calc-preset" style="display: block; font-weight: 700; margin-bottom: 0.3rem;">快速载入在库基准方案</label>
+        <select id="calc-preset" class="jdcs-field">
+          {presetOptions.map((opt) => (
+            <option value={opt.id} selected={opt.id === 'hq-lite-19'}>{opt.label}</option>
+          ))}
+        </select>
+      </div>
+
+      <div style="margin-bottom: 0.9rem;">
+        <label for="calc-price" style="display: block; font-weight: 700; margin-bottom: 0.3rem;">实付套餐金额（CNY ¥）</label>
+        <input id="calc-price" type="number" min="1" step="0.01" value="19" class="jdcs-field jdcs-tabular" />
+      </div>
+
+      <div style="margin-bottom: 0.9rem;">
+        <label for="calc-gb" style="display: block; font-weight: 700; margin-bottom: 0.3rem;">单周期标称流量（GB）</label>
+        <input id="calc-gb" type="number" min="1" step="1" value="110" class="jdcs-field jdcs-tabular" />
+      </div>
+
+      <div style="margin-bottom: 0.9rem;">
+        <label for="calc-cycle" style="display: block; font-weight: 700; margin-bottom: 0.3rem;">计费与重置周期</label>
+        <select id="calc-cycle" class="jdcs-field">
+          <option value="monthly" selected>月付（30 天周期）</option>
+          <option value="annual_monthly_reset">年付按月重置（全年 12 期合计，365 天）</option>
+          <option value="annual_total">年付全年总量池 / 一次性不限时</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="calc-mult" style="display: block; font-weight: 700; margin-bottom: 0.3rem;">常用节点平均倍率（1x – 5x）</label>
+        <input id="calc-mult" type="number" min="0.5" max="10" step="0.1" value="1" class="jdcs-field jdcs-tabular" />
+      </div>
+    </div>
+
+    <div class="jdcs-sheet jdcs-sheet-accent" aria-live="polite">
+      <h2 class="jdcs-h2">算价输出面板</h2>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin-bottom: 1rem;">
+        <div style="background: var(--jdcs-well); padding: 0.8rem; border-radius: var(--jdcs-rad-xs);">
+          <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">周期总名义流量</div>
+          <strong id="out-nominal-gb" class="jdcs-tabular" style="font-size: 1.2rem;">110.0 GB</strong>
+        </div>
+        <div style="background: var(--jdcs-well); padding: 0.8rem; border-radius: var(--jdcs-rad-xs);">
+          <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">折合倍率有效流量</div>
+          <strong id="out-effective-gb" class="jdcs-tabular" style="font-size: 1.2rem; color: var(--jdcs-cobalt);">110.0 GB</strong>
+        </div>
+        <div style="background: var(--jdcs-crimson-wash); padding: 0.8rem; border-radius: var(--jdcs-rad-xs);">
+          <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">真实有效单 GB 成本</div>
+          <strong id="out-cost-per-gb" class="jdcs-tabular" style="font-size: 1.25rem; color: var(--jdcs-crimson);">¥0.173 / GB</strong>
+        </div>
+        <div style="background: var(--jdcs-well); padding: 0.8rem; border-radius: var(--jdcs-rad-xs);">
+          <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">日均可用配额</div>
+          <strong id="out-daily-gb" class="jdcs-tabular" style="font-size: 1.2rem;">3.67 GB / 天</strong>
+        </div>
+      </div>
+      <p id="out-explain" style="margin: 0 0 1rem; font-size: 0.88rem; color: var(--jdcs-ink-soft);">
+        当前按 1.0x 常规节点倍率与月付 30 天口径估算。如经常连接 2x 高倍率节点，请把倍率调为 2 查看真实流量缩水幅度。
+      </p>
+      <div style="padding-top: 0.85rem; border-top: 1px solid var(--jdcs-rule); font-size: 0.86rem; color: var(--jdcs-ink-dim);">
+        <strong>折算提醒：</strong>许多高稳定性专线或高成本原生出口在高峰时段可能设置 1.5x 至 3x 不等的倍率系数，表面每 GB 报价较低并不代表在开启高倍线路后依然划算，因此采购前建议结合自身主力落地区域预设倍率后再比价。
+      </div>
+    </div>
+  </section>
+
+  <script id="calc-presets-json" type="application/json" set:html={JSON.stringify(presetOptions).replace(/</g, '\\u003c')} />
+  <script is:inline>
+    (function () {
+      var raw = document.getElementById('calc-presets-json');
+      var presets = raw ? JSON.parse(raw.textContent || '[]') : [];
+      var selPreset = document.getElementById('calc-preset');
+      var inPrice = document.getElementById('calc-price');
+      var inGb = document.getElementById('calc-gb');
+      var selCycle = document.getElementById('calc-cycle');
+      var inMult = document.getElementById('calc-mult');
+
+      function compute() {
+        var price = Math.max(0.01, parseFloat(inPrice.value) || 0);
+        var gb = Math.max(0.1, parseFloat(inGb.value) || 0);
+        var mult = Math.max(0.1, parseFloat(inMult.value) || 1);
+        var cycle = selCycle.value;
+
+        var totalNominal = cycle === 'annual_monthly_reset' ? gb * 12 : gb;
+        var days = cycle === 'monthly' ? 30 : 365;
+        var effective = totalNominal / mult;
+        var costPerGb = price / effective;
+        var daily = effective / days;
+
+        document.getElementById('out-nominal-gb').textContent = totalNominal.toFixed(1) + ' GB';
+        document.getElementById('out-effective-gb').textContent = effective.toFixed(1) + ' GB';
+        document.getElementById('out-cost-per-gb').textContent = '¥' + costPerGb.toFixed(3) + ' / GB';
+        document.getElementById('out-daily-gb').textContent = daily.toFixed(2) + ' GB / 天';
+        document.getElementById('out-explain').textContent =
+          '当前参数：实付 ¥' + price.toFixed(2) + '，标称总配额 ' + totalNominal.toFixed(0) + ' GB，按 ' + mult.toFixed(1) + 'x 倍率折算真实有效配额为 ' + effective.toFixed(1) + ' GB。';
+      }
+
+      selPreset.addEventListener('change', function () {
+        var found = presets.find(function (x) { return x.id === selPreset.value; });
+        if (!found) return;
+        inPrice.value = String(found.price);
+        inGb.value = String(found.gb);
+        selCycle.value = found.billing === 'monthly' ? 'monthly' : found.billing === 'annual' ? 'annual_monthly_reset' : 'annual_total';
+        compute();
+      });
+
+      [inPrice, inGb, selCycle, inMult].forEach(function (el) {
+        el.addEventListener('input', compute);
+        el.addEventListener('change', compute);
+      });
+      compute();
+    })();
+  </script>
+</LabShell>

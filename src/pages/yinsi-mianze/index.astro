@@ -1,0 +1,49 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { SITE_META } from '../../data/site';
+---
+
+<LabShell
+  title={`隐私保护、无追踪架构与使用合规声明｜${SITE_META.brandName}`}
+  description={`阐述${SITE_META.brandName}（${SITE_META.domain}）静态计算架构、零前端追踪策略、站外链接隐私边界与访客合规须知。`}
+  canonicalPath="/yinsi-mianze/"
+>
+  <Breadcrumbs items={[{ label: '隐私与免责', href: '/yinsi-mianze/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">隐私保护原则、本地沙盒算力与合规免责边界</h1>
+    <p class="jdcs-lead">
+      {SITE_META.brandName}坚持零会员系统与零后端搜集设计，所有辅助挑选工具均直接在访客终端浏览器内部执行演算，不向外部服务器上传输入数值或检索词汇。
+    </p>
+  </header>
+
+  <section class="jdcs-grid jdcs-grid-2" style="margin-bottom: 1.5rem;">
+    <article class="jdcs-sheet jdcs-sheet-accent">
+      <h2 class="jdcs-h2">一、无采集本地运行机制</h2>
+      <p style="font-size: 0.92rem; color: var(--jdcs-ink-soft); margin: 0 0 0.75rem;">
+        站内搭建的单价折算器、双品牌同屏对比器及全文模糊索引组件完全依托前端离线脚本库与浏览器沙盒内存完成演算。无论您输入哪家机场的节点消费倍率、年度开销预算或查询任意关键字，上述数据仅保留在当次窗口会话之中。
+      </p>
+      <p style="font-size: 0.92rem; color: var(--jdcs-ink-soft); margin: 0;">
+        站点服务端不签发追踪型 Cookie，亦不部署任何第三方点击广告统计探针；若访客主动点击跳转第三方注册页或发起 Telegram 窗口联络（<strong>{SITE_META.telegramHandle}</strong>），脱离本站域名后的数据处理随即受目标服务商各自声明管辖。
+      </p>
+    </article>
+
+    <article class="jdcs-sheet">
+      <h2 class="jdcs-h2">二、资料核校口径与合法用途提示</h2>
+      <p style="font-size: 0.92rem; color: var(--jdcs-ink-soft); margin: 0 0 0.75rem;">
+        全站整理的现役二十家机场名录、阶梯套餐结构、公开折扣码及客户端调优资料，均围绕跨国网络通信实验与公开软件配置规范汇编整理，旨在辅助跨境开发、跨校文献检索与外贸后台日常运作选型参考。
+      </p>
+      <p style="font-size: 0.92rem; color: var(--jdcs-ink-soft); margin: 0;">
+        任何单位或个人在实际部署加密代理软件及选购商业节点服务前，必须主动确认行为符合所在司法辖区的网络法规以及目标服务方的合理使用约定；{SITE_META.brandName}不承担任何第三方面板断网、资费变更或售后纠纷连带责任。
+      </p>
+    </article>
+  </section>
+
+  <section class="jdcs-sheet">
+    <h2 class="jdcs-h2">三、响应头安全加固声明</h2>
+    <p style="font-size: 0.92rem; color: var(--jdcs-ink-soft); margin: 0;">
+      页面在静态节点层强制配置严格内容安全策略、防嵌套框架限制与 MIME 类型锁定（<code>X-Frame-Options: DENY</code> 及 <code>X-Content-Type-Options: nosniff</code>），禁止不明外部脚本注入执行，保证访客浏览榜单或使用工具时不遭受跨站脚本窃听。
+    </p>
+  </section>
+</LabShell>

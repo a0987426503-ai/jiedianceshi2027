@@ -1,0 +1,92 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import DisclosureNote from '../../components/DisclosureNote.astro';
+import { ALL_ARCHIVED_PLANS, getBillingLabel } from '../../data/ssot';
+---
+
+<LabShell
+  title="全站78档参考套餐横向比价矩阵｜节点测试2027"
+  description="汇总节点测试2027现役20家核心机场共78档2026-12参考套餐，支持按月付、年付、一次性不限时流量包与价格区间动态筛选对比。"
+  canonicalPath="/taocan-bijiao/"
+>
+  <Breadcrumbs items={[{ label: '78档套餐对比', href: '/taocan-bijiao/' }]} />
+
+  <header style="margin-bottom: 1.25rem;">
+    <h1 class="jdcs-h1">全库 78 项在册方案资费横向检索矩阵</h1>
+    <p class="jdcs-lead">
+      集中收录榜首环球梯十款基准档位连同其余十九家在册品牌全部 {ALL_ARCHIVED_PLANS.length} 条方案条目。标示金额出自近期校核底稿，实付条件请依官方商店付款屏显示为定。
+    </p>
+    <DisclosureNote />
+  </header>
+
+  <div class="jdcs-filter-row" role="group" aria-label="计费方式过滤">
+    <button type="button" class="jdcs-filter-btn" data-plan-filter="all" aria-pressed="true">全部 {ALL_ARCHIVED_PLANS.length} 项</button>
+    <button type="button" class="jdcs-filter-btn" data-plan-filter="monthly" aria-pressed="false">月度周期档</button>
+    <button type="button" class="jdcs-filter-btn" data-plan-filter="annual" aria-pressed="false">年度月刷档</button>
+    <button type="button" class="jdcs-filter-btn" data-plan-filter="onetime" aria-pressed="false">不限时储值包</button>
+    <button type="button" class="jdcs-filter-btn" data-plan-filter="custom" aria-pressed="false">全年共享总量</button>
+  </div>
+
+  <div class="jdcs-table-wrap">
+    <table class="jdcs-table" id="all-plans-table">
+      <thead>
+        <tr>
+          <th>席位</th>
+          <th>所属厂商</th>
+          <th>方案名称</th>
+          <th>结算分类</th>
+          <th>核定金额</th>
+          <th>核准流量</th>
+          <th>每G折算估价</th>
+          <th>注册直达</th>
+        </tr>
+      </thead>
+      <tbody>
+        {ALL_ARCHIVED_PLANS.map((row) => (
+          <tr data-billing-type={row.billingType}>
+            <td class="jdcs-tabular">#{row.brandRank}</td>
+            <td>
+              <a href={`/jichang-kucun/${row.brandSlug}/`} style="font-weight: 700; color: var(--jdcs-ink);">
+                {row.brandName}
+              </a>
+            </td>
+            <td><strong>{row.name}</strong></td>
+            <td><span class="jdcs-tag">{getBillingLabel(row.billingType)}</span></td>
+            <td class="jdcs-tabular"><strong>¥{row.priceCny}</strong></td>
+            <td class="jdcs-tabular">{row.trafficGb} GB</td>
+            <td class="jdcs-tabular">{row.unitPriceNote}</td>
+            <td>
+              <a
+                href={row.affiliateUrl}
+                target="_blank"
+                rel="nofollow sponsored noopener noreferrer"
+                class="jdcs-btn-secondary"
+                style="min-height: 36px; padding: 0.25rem 0.6rem; font-size: 0.82rem;"
+              >
+                去注册
+              </a>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var btns = document.querySelectorAll('[data-plan-filter]');
+      var rows = document.querySelectorAll('#all-plans-table tbody tr');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-plan-filter') || 'all';
+          btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+          rows.forEach(function (row) {
+            var show = mode === 'all' || row.getAttribute('data-billing-type') === mode;
+            row.style.display = show ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</LabShell>

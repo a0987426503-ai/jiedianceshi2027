@@ -1,0 +1,3054 @@
+{
+  "version": "2026-12-18-jdcs2027-plan-200",
+  "totalPlanned": 200,
+  "batchCadence": "20+20+100+60",
+  "plans": [
+    {
+      "id": 1,
+      "batch": "TASK 02-01",
+      "pillar": "ceshi-guifan",
+      "slug": "url-test-204-vs-icmp-echo-delay-calibration",
+      "targetUrl": "/ceshi-baogao/url-test-204-vs-icmp-echo-delay-calibration/",
+      "title": "204测活与ICMP回显延迟在本地节点检测中的读数偏离实操拆解",
+      "primaryKeyword": "机场延迟测试口径",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 2,
+      "batch": "TASK 02-01",
+      "pillar": "ceshi-guifan",
+      "slug": "single-thread-fetch-vs-parallel-speed-illusion",
+      "targetUrl": "/ceshi-baogao/single-thread-fetch-vs-parallel-speed-illusion/",
+      "title": "单线程直拉稳态速率与多线程测速面板峰值幻象的剥离方法",
+      "primaryKeyword": "机场单线程测速方法",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 3,
+      "batch": "TASK 02-01",
+      "pillar": "ceshi-guifan",
+      "slug": "peak-hour-jitter-variance-logging-guide",
+      "targetUrl": "/ceshi-baogao/peak-hour-jitter-variance-logging-guide/",
+      "title": "傍晚二十至二十三时宽带繁忙期抖动方差及重传率本地检测及记录方法",
+      "primaryKeyword": "晚间繁忙期节点实测",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 4,
+      "batch": "TASK 02-01",
+      "pillar": "ceshi-guifan",
+      "slug": "dns-leak-remote-resolve-audit-steps",
+      "targetUrl": "/ceshi-baogao/dns-leak-remote-resolve-audit-steps/",
+      "title": "浏览器DoH抢跑引发的远端解析泄漏复现排查与本地修正清单",
+      "primaryKeyword": "代理DNS泄漏自检",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 5,
+      "batch": "TASK 02-01",
+      "pillar": "ceshi-guifan",
+      "slug": "domestic-broadband-first-hop-loss-isolation",
+      "targetUrl": "/ceshi-baogao/domestic-broadband-first-hop-loss-isolation/",
+      "title": "如何区分家庭光猫桥接丢包与跨境中转入口拥堵的逐跳定位思路",
+      "primaryKeyword": "节点丢包本地排查",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 6,
+      "batch": "TASK 02-01",
+      "pillar": "xianlu-jiedian",
+      "slug": "iepl-private-ethernet-vs-public-bgp-congestion",
+      "targetUrl": "/ceshi-baogao/iepl-private-ethernet-vs-public-bgp-congestion/",
+      "title": "二层私有以太网IEPL电路与公网BGP多线路由在拥堵时段的承载边界",
+      "primaryKeyword": "IEPL专线与BGP区别",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "muguangjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 7,
+      "batch": "TASK 02-01",
+      "pillar": "xianlu-jiedian",
+      "slug": "iplc-circuit-topology-and-entry-peering",
+      "targetUrl": "/ceshi-baogao/iplc-circuit-topology-and-entry-peering/",
+      "title": "IPLC跨境租用电路国内接入城域网与三网跨省互联损耗分析",
+      "primaryKeyword": "IPLC专线机场选择",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "dalaoyun",
+        "jilianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 8,
+      "batch": "TASK 02-01",
+      "pillar": "xianlu-jiedian",
+      "slug": "south-china-vs-east-china-entry-routing",
+      "targetUrl": "/ceshi-baogao/south-china-vs-east-china-entry-routing/",
+      "title": "华南广深入口与华东沪杭入网网关对港日落地的跨省跳数对照",
+      "primaryKeyword": "中转入口城市选择",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 9,
+      "batch": "TASK 02-01",
+      "pillar": "xianlu-jiedian",
+      "slug": "native-asn-ip-vs-datacenter-risk-control",
+      "targetUrl": "/ceshi-baogao/native-asn-ip-vs-datacenter-risk-control/",
+      "title": "落地机房广播IP与本土ASN归属地识别在防风控登录中的检测重点",
+      "primaryKeyword": "原生IP节点识别",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 10,
+      "batch": "TASK 02-01",
+      "pillar": "xianlu-jiedian",
+      "slug": "ai-session-static-region-pinning-practice",
+      "targetUrl": "/ceshi-baogao/ai-session-static-region-pinning-practice/",
+      "title": "高频对话式AI工作流静态出口锁区及防误切掉线实务",
+      "primaryKeyword": "对话式AI稳定锁区方案",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 11,
+      "batch": "TASK 02-01",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "clash-verge-rev-mihomo-tun-setup-2027",
+      "targetUrl": "/ceshi-baogao/clash-verge-rev-mihomo-tun-setup-2027/",
+      "title": "桌面端接管CLI命令行流量：Clash Verge Rev虚拟网卡配置验证全过程",
+      "primaryKeyword": "Clash Verge Rev TUN配置",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 12,
+      "batch": "TASK 02-01",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "shadowrocket-connect-delay-mode-2027",
+      "targetUrl": "/ceshi-baogao/shadowrocket-connect-delay-mode-2027/",
+      "title": "苹果手持端小火箭调整URL探测参数与分流规则清单指引",
+      "primaryKeyword": "小火箭连通探测配置",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 13,
+      "batch": "TASK 02-01",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "v2rayn-7x-xray-singbox-multi-core-switch",
+      "targetUrl": "/ceshi-baogao/v2rayn-7x-xray-singbox-multi-core-switch/",
+      "title": "微软桌面电脑部署 v2rayN 多引擎协同排查 VLESS 握手异常",
+      "primaryKeyword": "桌面v2rayN多核排障",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 14,
+      "batch": "TASK 02-01",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "vless-vs-trojan-tls-handshake-overhead",
+      "targetUrl": "/ceshi-baogao/vless-vs-trojan-tls-handshake-overhead/",
+      "title": "VLESS无状态头与Trojan标准HTTPS复用流在低功耗路由上的负载差异",
+      "primaryKeyword": "VLESS和Trojan对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "jilianyun",
+        "lingdongyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 15,
+      "batch": "TASK 02-01",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "sing-box-srs-ruleset-memory-reduction",
+      "targetUrl": "/ceshi-baogao/sing-box-srs-ruleset-memory-reduction/",
+      "title": "采用 sing-box 编译型规则库大幅压降手机后端常驻内存占比",
+      "primaryKeyword": "sing-box编译规则省内存",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "feiv"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 16,
+      "batch": "TASK 02-01",
+      "pillar": "xuanxing-bizheng",
+      "slug": "huanqiuti-10-tier-ssot-cost-matrix-2027",
+      "targetUrl": "/ceshi-baogao/huanqiuti-10-tier-ssot-cost-matrix-2027/",
+      "title": "环球梯十项现售方案每G边际成本测算及 HQ66 口令实操校验",
+      "primaryKeyword": "环球梯十档资费拆解",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 17,
+      "batch": "TASK 02-01",
+      "pillar": "xuanxing-bizheng",
+      "slug": "huanqiuti-vs-dalaoyun-vs-yunjixiexian-top3",
+      "targetUrl": "/ceshi-baogao/huanqiuti-vs-dalaoyun-vs-yunjixiexian-top3/",
+      "title": "2027前三名旗舰对比：环球梯十档、大佬云七档与云界线双档账面差异",
+      "primaryKeyword": "2027前三名机场对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 18,
+      "batch": "TASK 02-01",
+      "pillar": "xuanxing-bizheng",
+      "slug": "monthly-trial-first-anti-lockin-methodology",
+      "targetUrl": "/ceshi-baogao/monthly-trial-first-anti-lockin-methodology/",
+      "title": "先试七日入门低价月卡再决定包年续费的反盲目沉没成本准则",
+      "primaryKeyword": "低价月卡试跑避坑准则",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 19,
+      "batch": "TASK 02-01",
+      "pillar": "xuanxing-bizheng",
+      "slug": "non-expiring-backup-pack-breakeven-math",
+      "targetUrl": "/ceshi-baogao/non-expiring-backup-pack-breakeven-math/",
+      "title": "长效不失效储值量包对比按月清零年卡包的频次平衡点演算",
+      "primaryKeyword": "长效流量包对比月刷年卡",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "tiziyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 20,
+      "batch": "TASK 02-01",
+      "pillar": "xuanxing-bizheng",
+      "slug": "spotting-fake-speedtest-and-retired-brand-traps",
+      "targetUrl": "/ceshi-baogao/spotting-fake-speedtest-and-retired-brand-traps/",
+      "title": "拆穿站外伪造千兆测速图与剔除早期退场旧名单的双重检验红线",
+      "primaryKeyword": "防范退场旧名单避坑防线",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 21,
+      "batch": "TASK 02-02",
+      "pillar": "ceshi-guifan",
+      "slug": "tls-1-3-0rtt-handshake-latency-decomposition",
+      "targetUrl": "/ceshi-baogao/tls-1-3-0rtt-handshake-latency-decomposition/",
+      "title": "加密传输层密钥协商往返拆解与首字节响应耗时的自我测定",
+      "primaryKeyword": "节点首字节响应实测",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 22,
+      "batch": "TASK 02-02",
+      "pillar": "ceshi-guifan",
+      "slug": "mtu-mss-clamping-packet-fragmentation-check",
+      "targetUrl": "/ceshi-baogao/mtu-mss-clamping-packet-fragmentation-check/",
+      "title": "跨隧道MTU分片阈值探测与网页图片半截卡死故障的参数调校方法",
+      "primaryKeyword": "代理MTU分片卡顿排查",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "dalaoyun",
+        "bianyuanjiedian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 23,
+      "batch": "TASK 02-02",
+      "pillar": "ceshi-guifan",
+      "slug": "tcp-bbr-congestion-window-throughput-impact",
+      "targetUrl": "/ceshi-baogao/tcp-bbr-congestion-window-throughput-impact/",
+      "title": "跨境长肥管道上 BBR 拥堵调窗对于持续高码率视频起播的作用",
+      "primaryKeyword": "高时延跨境链路提速调窗",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 24,
+      "batch": "TASK 02-02",
+      "pillar": "ceshi-guifan",
+      "slug": "fake-ip-vs-redir-host-dns-resolution-bench",
+      "targetUrl": "/ceshi-baogao/fake-ip-vs-redir-host-dns-resolution-bench/",
+      "title": "保留地址映射池与直连解析模式在本地断网排障的底层分野",
+      "primaryKeyword": "映射解析模式切换排错",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "shenxingjiasu",
+        "sujie"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 25,
+      "batch": "TASK 02-02",
+      "pillar": "ceshi-guifan",
+      "slug": "ipv6-dual-stack-tunnel-bypass-leak-fix",
+      "targetUrl": "/ceshi-baogao/ipv6-dual-stack-tunnel-bypass-leak-fix/",
+      "title": "家用光电猫打开双栈公网地址引发流量绕过规则直出的封堵",
+      "primaryKeyword": "家庭双栈公网偷跑堵漏",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "langwang"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 26,
+      "batch": "TASK 02-02",
+      "pillar": "xianlu-jiedian",
+      "slug": "hongkong-node-proximity-and-evening-saturation",
+      "targetUrl": "/ceshi-baogao/hongkong-node-proximity-and-evening-saturation/",
+      "title": "香港落地集群低物理延时特征与晚间跨境海缆饱和度自测观察维度",
+      "primaryKeyword": "香港节点机场选择",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 27,
+      "batch": "TASK 02-02",
+      "pillar": "xianlu-jiedian",
+      "slug": "tokyo-osaka-japan-node-routing-characteristics",
+      "targetUrl": "/ceshi-baogao/tokyo-osaka-japan-node-routing-characteristics/",
+      "title": "东京与大阪机房跨太平洋接入路径在东亚低抖动开发访问中的定位",
+      "primaryKeyword": "日本节点机场选择",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 28,
+      "batch": "TASK 02-02",
+      "pillar": "xianlu-jiedian",
+      "slug": "singapore-southeast-asia-hub-ai-reliability",
+      "targetUrl": "/ceshi-baogao/singapore-southeast-asia-hub-ai-reliability/",
+      "title": "新加坡枢纽节点在AI大模型界面兼容与华南晚高峰迂回排查要点",
+      "primaryKeyword": "新加坡低延迟节点推荐",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "kexinyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 29,
+      "batch": "TASK 02-02",
+      "pillar": "xianlu-jiedian",
+      "slug": "us-west-la-sjc-long-fat-pipe-latency-bound",
+      "targetUrl": "/ceshi-baogao/us-west-la-sjc-long-fat-pipe-latency-bound/",
+      "title": "太平洋海缆距离限制下北美西海岸节点物理时延下限科普",
+      "primaryKeyword": "美西海缆时延下限解惑",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "feiv",
+        "yinxingren"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 30,
+      "batch": "TASK 02-02",
+      "pillar": "xianlu-jiedian",
+      "slug": "quic-udp-qos-throttling-by-domestic-isps",
+      "targetUrl": "/ceshi-baogao/quic-udp-qos-throttling-by-domestic-isps/",
+      "title": "夜间骨干网针对UDP长流实施QoS压制时改用TCP家族通道校验",
+      "primaryKeyword": "晚间UDP被限速应对办法",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 31,
+      "batch": "TASK 02-02",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "flclash-cross-platform-flutter-mihomo-workflow",
+      "targetUrl": "/ceshi-baogao/flclash-cross-platform-flutter-mihomo-workflow/",
+      "title": "跨平台FlClash统一桌面与安卓界面导入二十家订阅及策略锁定实操",
+      "primaryKeyword": "FlClash机场配置教程",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangnianti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 32,
+      "batch": "TASK 02-02",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "v2rayng-android-per-app-whitelist-battery-save",
+      "targetUrl": "/ceshi-baogao/v2rayng-android-per-app-whitelist-battery-save/",
+      "title": "安卓端v2rayNG分应用白名单剔除国内软件减少耗电与绕路损耗指南",
+      "primaryKeyword": "v2rayNG安卓分应用代理",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "dalaoyun",
+        "jilianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 33,
+      "batch": "TASK 02-02",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "stash-ios-macos-override-rule-management",
+      "targetUrl": "/ceshi-baogao/stash-ios-macos-override-rule-management/",
+      "title": "苹果生态Stash借助覆写脚本锁定特定AI域名前缀不被托管订阅刷新覆盖",
+      "primaryKeyword": "Stash规则覆写配置",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 34,
+      "batch": "TASK 02-02",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "karing-sing-box-unified-beginner-guide",
+      "targetUrl": "/ceshi-baogao/karing-sing-box-unified-beginner-guide/",
+      "title": "零基础用户使用Karing统一客户端导入VLESS与Trojan混合订阅指引",
+      "primaryKeyword": "Karing客户端机场推荐",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "jilianyun",
+        "lingdongyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 35,
+      "batch": "TASK 02-02",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "hiddify-open-source-multi-os-audit",
+      "targetUrl": "/ceshi-baogao/hiddify-open-source-multi-os-audit/",
+      "title": "开源Hiddify客户端多系统订阅解析兼容特征与本地代理端口排查",
+      "primaryKeyword": "Hiddify客户端教程",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "sujie"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 36,
+      "batch": "TASK 02-02",
+      "pillar": "xuanxing-bizheng",
+      "slug": "dalaoyun-7-tiers-and-dly88-value-breakdown",
+      "targetUrl": "/ceshi-baogao/dalaoyun-7-tiers-and-dly88-value-breakdown/",
+      "title": "大佬云七档在库方案账期梯度算账连带口令 dly88 减免区间说明",
+      "primaryKeyword": "大佬云七档方案深评",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "dalaoyun",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 37,
+      "batch": "TASK 02-02",
+      "pillar": "xuanxing-bizheng",
+      "slug": "yunjixiexian-dual-plan-structure-evaluation",
+      "targetUrl": "/ceshi-baogao/yunjixiexian-dual-plan-structure-evaluation/",
+      "title": "第三顺位云界线双档精算：百五十G月包对比月均六十G学年配额",
+      "primaryKeyword": "云界线双档定价拆解",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "yunjixiexian",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 38,
+      "batch": "TASK 02-02",
+      "pillar": "xuanxing-bizheng",
+      "slug": "group-4-to-6-shenxing-liulian-shandianshu-compare",
+      "targetUrl": "/ceshi-baogao/group-4-to-6-shenxing-liulian-shandianshu-compare/",
+      "title": "锁定4–6名群组横向拆解：神行加速、榴莲云与闪电鼠新版通道对比",
+      "primaryKeyword": "闪电鼠榴莲云神行加速对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "shenxingjiasu",
+        "liulianyun",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 39,
+      "batch": "TASK 02-02",
+      "pillar": "xuanxing-bizheng",
+      "slug": "shanyue-8-cny-trial-and-1tb-warp-pool-math",
+      "targetUrl": "/ceshi-baogao/shanyue-8-cny-trial-and-1tb-warp-pool-math/",
+      "title": "闪跃 ¥8 微光轻尝月包对照 1TB 弹性共享总池的潮汐用流模型",
+      "primaryKeyword": "闪跃微光与1TB方案解析",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "shanyue",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 40,
+      "batch": "TASK 02-02",
+      "pillar": "xuanxing-bizheng",
+      "slug": "jilianyun-vs-guangsuyun-entry-dual-protocol-diff",
+      "targetUrl": "/ceshi-baogao/jilianyun-vs-guangsuyun-entry-dual-protocol-diff/",
+      "title": "极连云与光速云入门¥18档及双协议兼容度、独立官网核验对照",
+      "primaryKeyword": "极连云和光速云对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "jilianyun",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 41,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "curl-ttfb-timing-script-for-node-verify",
+      "targetUrl": "/ceshi-baogao/curl-ttfb-timing-script-for-node-verify/",
+      "title": "控制台指令分阶段打印三次握手与安全协商耗时的极速测定",
+      "primaryKeyword": "控制台测节点首包耗时",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 42,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "packet-loss-retransmission-impact-on-4k-stream",
+      "targetUrl": "/ceshi-baogao/packet-loss-retransmission-impact-on-4k-stream/",
+      "title": "跨海隧道丢包率对TCP滑动窗口降速与4K视频起播卡顿的传导机制",
+      "primaryKeyword": "节点丢包对视频影响",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 43,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "system-clock-drift-causing-trojan-tls-fail",
+      "targetUrl": "/ceshi-baogao/system-clock-drift-causing-trojan-tls-fail/",
+      "title": "本地电脑主板时钟漂移引发Trojan与TLS1.3节点全部超时故障排查",
+      "primaryKeyword": "系统时间不同步连不上节点",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "jilianyun",
+        "lingdongyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 44,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "airport-subscription-download-failure-fix",
+      "targetUrl": "/ceshi-baogao/airport-subscription-download-failure-fix/",
+      "title": "更新远程节点配置遇到证书拒绝或者握手超时的七步清理动作",
+      "primaryKeyword": "订阅更新阻断排查步骤",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 45,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "yaml-syntax-format-incompatibility-diagnosis",
+      "targetUrl": "/ceshi-baogao/yaml-syntax-format-incompatibility-diagnosis/",
+      "title": "Clash旧版内核解析新VLESS字段报错与YAML格式不兼容定位手册",
+      "primaryKeyword": "订阅格式不兼容解决",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangnianti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 46,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "wifi-2-4ghz-interference-vs-tunnel-bottleneck",
+      "targetUrl": "/ceshi-baogao/wifi-2-4ghz-interference-vs-tunnel-bottleneck/",
+      "title": "排查无线路由器2.4GHz信道拥堵伪装成机场晚高峰掉速的对照实验",
+      "primaryKeyword": "WiFi干扰导致节点慢排查",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "dalaoyun",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 47,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "traffic-multiplier-billing-actual-cost-check",
+      "targetUrl": "/ceshi-baogao/traffic-multiplier-billing-actual-cost-check/",
+      "title": "节点名称标示一倍至三倍损耗系数在实际刷图看片时的计费换算",
+      "primaryKeyword": "节点流量倍数实扣换算",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 48,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "webrtc-local-ip-leak-prevention-guide",
+      "targetUrl": "/ceshi-baogao/webrtc-local-ip-leak-prevention-guide/",
+      "title": "排查网页点对点媒体通道漏出内网网卡地址的检出与拦截方法",
+      "primaryKeyword": "网页局域网地址防泄漏",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "kexinyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 49,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "browser-extension-conflict-with-system-proxy",
+      "targetUrl": "/ceshi-baogao/browser-extension-conflict-with-system-proxy/",
+      "title": "网页分流小工具跟全局客户端端口强占造成整机断网的清理法",
+      "primaryKeyword": "浏览器插件冲突断网排除",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "shenxingjiasu",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 50,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "node-concurrent-connection-limit-check",
+      "targetUrl": "/ceshi-baogao/node-concurrent-connection-limit-check/",
+      "title": "高并发爬虫与包管理器多线程拉取触发节点连接数限流阈值的诊断",
+      "primaryKeyword": "节点并发连接限制排查",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "feiv"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 51,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "idle-tcp-keepalive-timeout-in-ssh-sessions",
+      "targetUrl": "/ceshi-baogao/idle-tcp-keepalive-timeout-in-ssh-sessions/",
+      "title": "远端命令行长连无操作静默断线跟保活探测心跳频率微调参数",
+      "primaryKeyword": "远程终端长连断流优化",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 52,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "isp-pppoe-dialup-mtu-1480-tunnel-tuning",
+      "targetUrl": "/ceshi-baogao/isp-pppoe-dialup-mtu-1480-tunnel-tuning/",
+      "title": "拨号宽带一千四百八十字节载荷叠加隧道报文头后分片拥堵修正",
+      "primaryKeyword": "宽带拨号载荷上限调整",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "tiziyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 53,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "url-test-interval-excessive-ping-overhead",
+      "targetUrl": "/ceshi-baogao/url-test-interval-excessive-ping-overhead/",
+      "title": "后台自动轮询测速周期调太短导致移动端掉电跟触发防刷限流",
+      "primaryKeyword": "面板防刷限流间隔调优",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "shanyue",
+        "sujie"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 54,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "multi-isp-cellular-vs-fiber-peering-diff",
+      "targetUrl": "/ceshi-baogao/multi-isp-cellular-vs-fiber-peering-diff/",
+      "title": "同账号在5G蜂窝移动网与家用电信光纤下节点延迟排名倒挂现象解析",
+      "primaryKeyword": "不同宽带节点表现差异",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "langwang"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 55,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "cloudfront-and-cloudflare-anycast-sni-routing",
+      "targetUrl": "/ceshi-baogao/cloudfront-and-cloudflare-anycast-sni-routing/",
+      "title": "境内资源分发节点碰上就近广播误指海外落地时的域名分流纠正",
+      "primaryKeyword": "广播域名错指海外纠正",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "muguangjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 56,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "outbound-proxy-chain-latency-measurement",
+      "targetUrl": "/ceshi-baogao/outbound-proxy-chain-latency-measurement/",
+      "title": "链式代理落地叠加静态住宅出口场景下的两跳总往返时间估算口径",
+      "primaryKeyword": "链式代理延迟测试",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "bianyuanjiedian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 57,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "geoip-mmdb-outdated-misrouting-domestic-apps",
+      "targetUrl": "/ceshi-baogao/geoip-mmdb-outdated-misrouting-domestic-apps/",
+      "title": "本地地理库数月未更新把境内金融类应用误塞进海外通道排查",
+      "primaryKeyword": "地理特征库过期误判排错",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "yinxingren",
+        "kuaili"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 58,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "http2-multiplexing-head-of-line-check",
+      "targetUrl": "/ceshi-baogao/http2-multiplexing-head-of-line-check/",
+      "title": "链路持续轻微丢包时单条长隧道复用阻塞跟多路并行的速率较量",
+      "primaryKeyword": "微丢包链路单流并发比较",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 59,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "docker-daemon-and-git-cli-proxy-test",
+      "targetUrl": "/ceshi-baogao/docker-daemon-and-git-cli-proxy-test/",
+      "title": "命令行构建容器镜像跟源码仓库推拉默认无视系统代理排查手记",
+      "primaryKeyword": "开发命令行走代理环境变量",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 60,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "streaming-4k-adaptive-bitrate-vs-raw-speed",
+      "targetUrl": "/ceshi-baogao/streaming-4k-adaptive-bitrate-vs-raw-speed/",
+      "title": "超高清在线影音动态缓冲区工作机理及平滑拖动进度条的带宽需求分析",
+      "primaryKeyword": "超清影视平稳起播带宽槛",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 61,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "mobile-5g-nat-rebind-socket-reset-study",
+      "targetUrl": "/ceshi-baogao/mobile-5g-nat-rebind-socket-reset-study/",
+      "title": "地铁移动基站频繁漫游切区触发长会话僵死后的秒级重构设置",
+      "primaryKeyword": "通勤基站切换断流重连",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "shandianshu",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 62,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "enterprise-proxy-firewall-mitm-cert-check",
+      "targetUrl": "/ceshi-baogao/enterprise-proxy-firewall-mitm-cert-check/",
+      "title": "企业办公局域网封锁常用高位端口及审计防火墙下握手自查步法",
+      "primaryKeyword": "内网严格策略握手自检",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "jilianyun",
+        "lingdongyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 63,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "campus-drcom-client-and-proxy-tun-coexist",
+      "targetUrl": "/ceshi-baogao/campus-drcom-client-and-proxy-tun-coexist/",
+      "title": "宿舍区认证客户端叠加代理驱动引发内网断连的路由躲避设定",
+      "primaryKeyword": "校园认证软件路由冲突修复",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangnianti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 64,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "windows-uwp-loopback-exemption-fix",
+      "targetUrl": "/ceshi-baogao/windows-uwp-loopback-exemption-fix/",
+      "title": "部分现代微软应用受本地回环隔离策略阻拦无法连通外部网络解放",
+      "primaryKeyword": "现代桌面应用回环放行",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 65,
+      "batch": "TASK 02-03",
+      "pillar": "ceshi-guifan",
+      "slug": "standardized-30-day-personal-node-logbook",
+      "targetUrl": "/ceshi-baogao/standardized-30-day-personal-node-logbook/",
+      "title": "个人单月试用期三十天节点稳态观测记录表设计模板与打分标准",
+      "primaryKeyword": "机场月付试用评测记录",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 66,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "subsea-cable-maintenance-rerouting-impact",
+      "targetUrl": "/ceshi-baogao/subsea-cable-maintenance-rerouting-impact/",
+      "title": "亚太跨海光缆例行维修期间绕行路径延迟抬升与异地域热备应对逻辑",
+      "primaryKeyword": "海缆维护节点波动应对",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 67,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "taiwan-hinet-node-streaming-and-route-traits",
+      "targetUrl": "/ceshi-baogao/taiwan-hinet-node-streaming-and-route-traits/",
+      "title": "台北节点华南近端直连时延结构与中文流媒体版权区域识别特性解析",
+      "primaryKeyword": "台湾节点特点与选型",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 68,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "korea-seoul-node-for-northern-broadband",
+      "targetUrl": "/ceshi-baogao/korea-seoul-node-for-northern-broadband/",
+      "title": "京津鲁等北方宽带用户连往首尔与东京落地节点的跨省跳数比较",
+      "primaryKeyword": "北方宽带日本韩国节点",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "shenxingjiasu",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 69,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "europe-frankfurt-london-routing-via-eurasia",
+      "targetUrl": "/ceshi-baogao/europe-frankfurt-london-routing-via-eurasia/",
+      "title": "法兰克福与伦敦欧洲节点跨境路径特征及欧洲站群运维接入要点",
+      "primaryKeyword": "欧洲节点机场选择",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "feiv",
+        "yinxingren"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 70,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "transit-vs-direct-line-packet-stability-diff",
+      "targetUrl": "/ceshi-baogao/transit-vs-direct-line-packet-stability-diff/",
+      "title": "境内专线入口接入对照纯境外服务器直连在夜间拥堵时段的表现差",
+      "primaryKeyword": "境内入口中转与直连差异",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "langwang"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 71,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "telecom-163-vs-cn2-gia-vs-iepl-hierarchy",
+      "targetUrl": "/ceshi-baogao/telecom-163-vs-cn2-gia-vs-iepl-hierarchy/",
+      "title": "家用普通出口、优质优化链路与私有二层以太电路三阶架构辨析",
+      "primaryKeyword": "三类跨境线路架构层级",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 72,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "unicom-9929-and-cmi-backhaul-peering-notes",
+      "targetUrl": "/ceshi-baogao/unicom-9929-and-cmi-backhaul-peering-notes/",
+      "title": "北上广骨干出口与三大运营商省内互通对机场首跳响应影响剖析",
+      "primaryKeyword": "三网骨干首跳路由剖析",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "muguangjiasu",
+        "langwang"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 73,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "dedicated-ip-vs-shared-pool-ecommerce-boundary",
+      "targetUrl": "/ceshi-baogao/dedicated-ip-vs-shared-pool-ecommerce-boundary/",
+      "title": "海外独立店铺后台风控对公共多用户落地与住宅独享网段的甄别标准",
+      "primaryKeyword": "店铺风控公共出口隔离",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "kexinyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 74,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "claude-and-gemini-api-node-region-rules",
+      "targetUrl": "/ceshi-baogao/claude-and-gemini-api-node-region-rules/",
+      "title": "主流大模型网站与开发者接口对于落地国家区域及洁净度的约束",
+      "primaryKeyword": "大模型接口区域净度要求",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 75,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "netflix-disney-regional-catalog-and-ip-check",
+      "targetUrl": "/ceshi-baogao/netflix-disney-regional-catalog-and-ip-check/",
+      "title": "境外正版流媒体平台库区版权墙判定法则与非自制剧解锁条件",
+      "primaryKeyword": "流媒体全库解锁判定机制",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 76,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "tiktok-cross-border-ops-ip-isolation-guide",
+      "targetUrl": "/ceshi-baogao/tiktok-cross-border-ops-ip-isolation-guide/",
+      "title": "海外短视频运营终端对于节点固定国别、系统语言与时钟同步规定",
+      "primaryKeyword": "海外短视频环境洁净设置",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "dalaoyun",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 77,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "inbound-outbound-separation-relay-architecture",
+      "targetUrl": "/ceshi-baogao/inbound-outbound-separation-relay-architecture/",
+      "title": "入站与出站解耦的现代中转机场调度原理及单点故障热迁移逻辑",
+      "primaryKeyword": "中转机场架构原理解析",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 78,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "node-overselling-economics-and-peak-drop-signs",
+      "targetUrl": "/ceshi-baogao/node-overselling-economics-and-peak-drop-signs/",
+      "title": "从电路带宽租用成本倒推超低价无限流量宣传背后的端口超售风险信号",
+      "primaryKeyword": "低价机场超售风险识别",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 79,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "symmetric-vs-asymmetric-routing-jitter-cause",
+      "targetUrl": "/ceshi-baogao/symmetric-vs-asymmetric-routing-jitter-cause/",
+      "title": "去程走专线回程绕公网的非对称路由识别方法及对实时语音的影响",
+      "primaryKeyword": "非对称路由延迟抖动分析",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "jilianyun",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 80,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "cdn-fronting-entry-node-vs-fixed-ip-entry",
+      "targetUrl": "/ceshi-baogao/cdn-fronting-entry-node-vs-fixed-ip-entry/",
+      "title": "多域名轮询接入入口与固定境内BGP入口IP在防屏蔽和稳定性间的取舍",
+      "primaryKeyword": "机场入口域名切换机制",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "bianyuanjiedian",
+        "sujie"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 81,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "game-accelerator-vs-airport-proxy-routing-diff",
+      "targetUrl": "/ceshi-baogao/game-accelerator-vs-airport-proxy-routing-diff/",
+      "title": "网游低延迟UDP专线盒子跟通用代理软件在路由粒度与按量计费边界",
+      "primaryKeyword": "网游盒子对比通用代理软件",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "feiv"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 82,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "vpn-software-vs-airport-subscription-model-diff",
+      "targetUrl": "/ceshi-baogao/vpn-software-vs-airport-subscription-model-diff/",
+      "title": "传统海外整机通道商跟现代轻量加密订阅模式在路由灵活性上的差距",
+      "primaryKeyword": "传统海外套件与订阅对照",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 83,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "free-vpn-and-free-airport-security-risks",
+      "targetUrl": "/ceshi-baogao/free-vpn-and-free-airport-security-risks/",
+      "title": "免费VPN与零门槛公益免费梯子背后的流量劫持、隐私留存与不可控风险",
+      "primaryKeyword": "免费VPN和免费机场风险",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 84,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "youtube-4k-and-github-raw-download-node-traits",
+      "targetUrl": "/ceshi-baogao/youtube-4k-and-github-raw-download-node-traits/",
+      "title": "面向连续大码率直播拉流与大型源码库拉取对链路持续稳态侧重比较",
+      "primaryKeyword": "高码率影音与开发源加速",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 85,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "niche-regions-malaysia-uk-germany-ai-use",
+      "targetUrl": "/ceshi-baogao/niche-regions-malaysia-uk-germany-ai-use/",
+      "title": "除港日新美之外冷门地域节点（英德澳新马）在低风控注册场景的补位作用",
+      "primaryKeyword": "冷门地区节点作用分析",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "shandianshu",
+        "tiziyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 86,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "reverse-proxy-cdn-bypass-vs-tunnel-routing",
+      "targetUrl": "/ceshi-baogao/reverse-proxy-cdn-bypass-vs-tunnel-routing/",
+      "title": "境外学术网站反代镜像与独立机场隧道直通在账号安全与可用性上的对比",
+      "primaryKeyword": "科研学术科研网络选型",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangnianti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 87,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "dual-isp-failover-router-mwan3-and-proxy",
+      "targetUrl": "/ceshi-baogao/dual-isp-failover-router-mwan3-and-proxy/",
+      "title": "家庭双宽带接入环境下多线负载均衡与机场节点故障转移策略组耦合设计",
+      "primaryKeyword": "双宽带搭配多机场配置",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 88,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "zoom-teams-cross-border-meeting-udp-jitter",
+      "targetUrl": "/ceshi-baogao/zoom-teams-cross-border-meeting-udp-jitter/",
+      "title": "国际协同在线会议音画流对低抖动与零连续丢包率的基础通道约束",
+      "primaryKeyword": "跨区协作会议信道稳态",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 89,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "low-latency-vs-high-bandwidth-workload-split",
+      "targetUrl": "/ceshi-baogao/low-latency-vs-high-bandwidth-workload-split/",
+      "title": "把轻响应文本查询跟大包文件下载拆进两条策略组并行分派策略",
+      "primaryKeyword": "交互与下载策略组分流",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "shanyue",
+        "yinxingren"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 90,
+      "batch": "TASK 02-03",
+      "pillar": "xianlu-jiedian",
+      "slug": "anycast-dns-and-edns-client-subnet-tuning",
+      "targetUrl": "/ceshi-baogao/anycast-dns-and-edns-client-subnet-tuning/",
+      "title": "域外扩展子网信息透传造成跨区解析错位与视频流加载绕远成因",
+      "primaryKeyword": "扩展子网解析错位排查",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "kuaili",
+        "lingdongyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 91,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "mihomo-party-vs-clash-verge-rev-gui-diff",
+      "targetUrl": "/ceshi-baogao/mihomo-party-vs-clash-verge-rev-gui-diff/",
+      "title": "开源桌面代理界面对比：规则覆盖弹性、实时日志面板与内存耗用",
+      "primaryKeyword": "桌面开源代理界面挑选",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 92,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "quantumult-x-policy-group-priority-tree",
+      "targetUrl": "/ceshi-baogao/quantumult-x-policy-group-priority-tree/",
+      "title": "圈X（Quantumult X）静态策略组与分流重写脚本在Trojan订阅上的用法",
+      "primaryKeyword": "Quantumult X圈X机场配置",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "jilianyun",
+        "lingdongyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 93,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "surge-macos-ios-enhanced-mode-workflow",
+      "targetUrl": "/ceshi-baogao/surge-macos-ios-enhanced-mode-workflow/",
+      "title": "苹果高性能规则工具开启深度接管与复用机场托管订阅模组手记",
+      "primaryKeyword": "苹果规则模组接管教程",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 94,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "openclash-openwrt-fakeip-vs-redir-setup",
+      "targetUrl": "/ceshi-baogao/openclash-openwrt-fakeip-vs-redir-setup/",
+      "title": "OpenWrt软路由部署OpenClash接管全屋智能电视与主机的防火墙参数清单",
+      "primaryKeyword": "OpenClash软路由配置指南",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 95,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "mihomo-mrs-binary-ruleset-migration-guide",
+      "targetUrl": "/ceshi-baogao/mihomo-mrs-binary-ruleset-migration-guide/",
+      "title": "把旧版长文本域名规则转换为高频编译二进制文件缩短开机热身",
+      "primaryKeyword": "编译二进制词库启动提速",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 96,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "clash-mi-android-ios-lightweight-client",
+      "targetUrl": "/ceshi-baogao/clash-mi-android-ios-lightweight-client/",
+      "title": "轻量多端工具Clash Mi在安卓与苹果平台导入专线订阅的操作要点",
+      "primaryKeyword": "Clash Mi客户端配置",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "shandianshu",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 97,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "hysteria2-udp-brutal-congestion-control-notes",
+      "targetUrl": "/ceshi-baogao/hysteria2-udp-brutal-congestion-control-notes/",
+      "title": "Hysteria 2协议弱网强发原理、客户端上行速率设置及UDP限速回退预案",
+      "primaryKeyword": "Hysteria 2协议客户端配置",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 98,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "shadowsocks-2022-blake3-vs-legacy-ciphers",
+      "targetUrl": "/ceshi-baogao/shadowsocks-2022-blake3-vs-legacy-ciphers/",
+      "title": "Shadowsocks 2022现代加密套件与淘汰流密码在嵌入式CPU占用上的实析",
+      "primaryKeyword": "Shadowsocks 2022协议科普",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 99,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "vless-reality-xtls-vision-handshake-verify",
+      "targetUrl": "/ceshi-baogao/vless-reality-xtls-vision-handshake-verify/",
+      "title": "新一代免冗余加密流控特征跟陈旧停止维护内核出现兼容性断层剖析",
+      "primaryKeyword": "新流控与老旧客户端兼容",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 100,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "mac-terminal-zsh-proxy-helper-functions",
+      "targetUrl": "/ceshi-baogao/mac-terminal-zsh-proxy-helper-functions/",
+      "title": "在苹果笔记本控制台里配快捷短指令秒切本地入站端口脚本示范",
+      "primaryKeyword": "苹果终端命令行代理脚本",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 101,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "cursor-windsurf-cline-ai-ide-proxy-setup",
+      "targetUrl": "/ceshi-baogao/cursor-windsurf-cline-ai-ide-proxy-setup/",
+      "title": "辅助编程编辑器实时代码流补全对接管网卡与长连接超时的要求",
+      "primaryKeyword": "代码补全工具隧道适配",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "sujie"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 102,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "python-pip-conda-huggingface-mirror-split",
+      "targetUrl": "/ceshi-baogao/python-pip-conda-huggingface-mirror-split/",
+      "title": "论文计算环境拉取海外模型权重与高频包镜像库避免跑光流量的分流法",
+      "primaryKeyword": "大模型权重拉取省流策略",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "feiv"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 103,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "windows-clash-verge-service-mode-install",
+      "targetUrl": "/ceshi-baogao/windows-clash-verge-service-mode-install/",
+      "title": "桌面端配置后端守护服务实现开机即启用网卡接管无需次次弹窗授权",
+      "primaryKeyword": "桌面虚拟驱动常驻守护",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "muguangjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 104,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "ios-shadowrocket-ondemand-wifi-cellular-rule",
+      "targetUrl": "/ceshi-baogao/ios-shadowrocket-ondemand-wifi-cellular-rule/",
+      "title": "苹果手机端设置特定热点名称自动放行及离开家门秒切隧道脚本",
+      "primaryKeyword": "手机自动化按需连网设定",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "tiziyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 105,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "android-private-dns-dot-conflict-with-proxy",
+      "targetUrl": "/ceshi-baogao/android-private-dns-dot-conflict-with-proxy/",
+      "title": "安卓系统内置加密域名服务抢先解析引发本地分流条目全面哑火纠正",
+      "primaryKeyword": "手机自带DoT解析互斥排错",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "bianyuanjiedian",
+        "guangnianti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 106,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "clash-script-merge-regex-group-filtering",
+      "targetUrl": "/ceshi-baogao/clash-script-merge-regex-group-filtering/",
+      "title": "利用内置名称匹配语法一键踢出三倍高耗损线路只保留标准一倍组",
+      "primaryKeyword": "正则剔除高倍耗流线路",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 107,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "wsl2-mirrored-networking-proxy-interop",
+      "targetUrl": "/ceshi-baogao/wsl2-mirrored-networking-proxy-interop/",
+      "title": "视窗环境下开源子系统借助镜像网卡复用电脑本体出口转发通道办法",
+      "primaryKeyword": "开发子系统复用宿主机网口",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 108,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "linux-desktop-systemd-mihomo-headless-service",
+      "targetUrl": "/ceshi-baogao/linux-desktop-systemd-mihomo-headless-service/",
+      "title": "无桌面小主机跑家庭侧透明网关的开源后台长期守护配置实战手记",
+      "primaryKeyword": "无头系统后台部署代理",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 109,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "clash-fallback-vs-url-test-group-choice",
+      "targetUrl": "/ceshi-baogao/clash-fallback-vs-url-test-group-choice/",
+      "title": "防长聊会话断流应该挂故障替补组还是定时测速优选组底层推演",
+      "primaryKeyword": "故障替补对决定时优选组",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 110,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "subconverter-security-avoid-leaking-tokens",
+      "targetUrl": "/ceshi-baogao/subconverter-security-avoid-leaking-tokens/",
+      "title": "守护私人鉴权串绝不泄密：禁止把托管订阅链接提交给陌生转换网站",
+      "primaryKeyword": "保护个人订阅密钥防范泄露",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 111,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "apple-icloud-private-relay-and-vpn-conflict",
+      "targetUrl": "/ceshi-baogao/apple-icloud-private-relay-and-vpn-conflict/",
+      "title": "苹果系统自带隐私中继跟第三方规则接管工具同时开启打架排查指南",
+      "primaryKeyword": "系统隐私中继互斥排障",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 112,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "steam-epic-game-downloads-direct-bypass-rules",
+      "targetUrl": "/ceshi-baogao/steam-epic-game-downloads-direct-bypass-rules/",
+      "title": "拦截大型PC商店下载补丁包偷走代理配额导致百G套餐瞬空防呆配置",
+      "primaryKeyword": "游戏商店直连防跑空设定",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "kexinyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 113,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "obsidian-zotero-notion-academic-sync-rules",
+      "targetUrl": "/ceshi-baogao/obsidian-zotero-notion-academic-sync-rules/",
+      "title": "知识库软件与文献管理工具背景实时同步时的分流高优先级设定要点",
+      "primaryKeyword": "学术笔记同步分流优化",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "kuaili"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 114,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "lan-sharing-http-proxy-for-switch-ps5-consoles",
+      "targetUrl": "/ceshi-baogao/lan-sharing-http-proxy-for-switch-ps5-consoles/",
+      "title": "开放台式机客户端同网段监听权限带动掌机及智能电视访问设置步骤",
+      "primaryKeyword": "台式机端口带起家用客厅端",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "dalaoyun",
+        "yinxingren"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 115,
+      "batch": "TASK 02-03",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "third-party-client-vs-custom-airport-app-audit",
+      "targetUrl": "/ceshi-baogao/third-party-client-vs-custom-airport-app-audit/",
+      "title": "开源第三方通用客户端与部分服务商自研一键客户端的透明度及安全边界对照",
+      "primaryKeyword": "第三方客户端与自研客户端对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "langwang"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 116,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "liulianyun-5-plans-and-ll88-value-guide",
+      "targetUrl": "/ceshi-baogao/liulianyun-5-plans-and-ll88-value-guide/",
+      "title": "榴莲云全部五款套餐梯次详析：由 ¥24 轻尝版递进至榴莲王及 ll88 口令",
+      "primaryKeyword": "榴莲云五档价位对比",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "liulianyun",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 117,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "shenxingjiasu-4-tiers-and-sx0077-evaluation",
+      "targetUrl": "/ceshi-baogao/shenxingjiasu-4-tiers-and-sx0077-evaluation/",
+      "title": "第四席位神行加速阶梯方案算账：尝鲜、基础、尊享三档使用场景定档",
+      "primaryKeyword": "神行加速阶梯价目剖析",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "shenxingjiasu",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 118,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "shandianshu-new-iDcKeUkn-link-and-4-plans-review",
+      "targetUrl": "/ceshi-baogao/shandianshu-new-iDcKeUkn-link-and-4-plans-review/",
+      "title": "闪电鼠核定渠道前缀核校及四款月年付方案（¥22 至 ¥70）性价比解析",
+      "primaryKeyword": "闪电鼠四档价目核算分析",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "shandianshu",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 119,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "jilianyun-dual-protocol-and-9-9-cny-entry-review",
+      "targetUrl": "/ceshi-baogao/jilianyun-dual-protocol-and-9-9-cny-entry-review/",
+      "title": "双加密协议低价门槛考察：极连云十元档月包对陈旧终端的兼容余地",
+      "primaryKeyword": "极连云十元起步档评估",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "jilianyun",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 120,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "guangsuyun-gscloud-official-domain-and-amm-review",
+      "targetUrl": "/ceshi-baogao/guangsuyun-gscloud-official-domain-and-amm-review/",
+      "title": "光速云独立门户直查与 ¥18/¥28 双月包连带 ¥96 学年档（AMM）算账",
+      "primaryKeyword": "光速云无参主页与资费核对",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "guangsuyun",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 121,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "bianyuanjiedian-iplc-2-plans-and-xk808-review",
+      "targetUrl": "/ceshi-baogao/bianyuanjiedian-iplc-2-plans-and-xk808-review/",
+      "title": "精简双线方案对比视角下的边缘节点：百元内年卡限额与普通月包差异",
+      "primaryKeyword": "边缘节点双档额度拆解",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "bianyuanjiedian",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 122,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "sujie-annual-90-840gb-and-sujie888-review",
+      "targetUrl": "/ceshi-baogao/sujie-annual-90-840gb-and-sujie888-review/",
+      "title": "速界在库方案细算：¥90 包年每月重给 70GB 对照 ¥25 极速百五G",
+      "primaryKeyword": "速界包年840G账面优势",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "sujie",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 123,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "kuaili-annual-120-30-to-50gb-conservative-math",
+      "targetUrl": "/ceshi-baogao/kuaili-annual-120-30-to-50gb-conservative-math/",
+      "title": "快狸年度特惠 ¥120 区间波动下限评估与轻量长期挂机适用窗口说明",
+      "primaryKeyword": "快狸年度方案波动下限评估",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "kuaili",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 124,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "muguangjiasu-4-tiers-and-70gb-annual-pool-warn",
+      "targetUrl": "/ceshi-baogao/muguangjiasu-4-tiers-and-70gb-annual-pool-warn/",
+      "title": "暮光加速双线四档解析：区分全年共用 70GB 弹性池与按月刷新的天差",
+      "primaryKeyword": "暮光加速弹性池防误读要点",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "muguangjiasu",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 125,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "tiziyun-89-annual-60gb-month-and-120gb-onetime",
+      "targetUrl": "/ceshi-baogao/tiziyun-89-annual-60gb-month-and-120gb-onetime/",
+      "title": "梯子云产品阵型观察：低门槛保活年卡对比百元不限时应急包取舍指南",
+      "primaryKeyword": "梯子云低门槛保活包抉择",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "tiziyun",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 126,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "feiv-380gb-50-cny-sweet-spot-and-800gb-review",
+      "targetUrl": "/ceshi-baogao/feiv-380gb-50-cny-sweet-spot-and-800gb-review/",
+      "title": "飞V阶梯算价微观察：为何中阶 ¥50/380GB 单位成本比大包还要低微",
+      "primaryKeyword": "飞V中阶高性价比甜点剖析",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "feiv",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 127,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "yinxingren-144gb-360gb-and-80gb-annual-review",
+      "targetUrl": "/ceshi-baogao/yinxingren-144gb-360gb-and-80gb-annual-review/",
+      "title": "隐形人倍增配额档期对照：从 144GB 轻享迈向 360GB 月档与买断组合",
+      "primaryKeyword": "隐形人倍增配额梯次算账",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "yinxingren",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 128,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "lingdongyun-dual-protocol-and-150gb-onetime-eval",
+      "targetUrl": "/ceshi-baogao/lingdongyun-dual-protocol-and-150gb-onetime-eval/",
+      "title": "兼顾新老协议之灵动云解析：常态月度包对抗高倍容不限时备选储值包",
+      "primaryKeyword": "灵动云双协议兼容买断池",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "lingdongyun",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 129,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "guangnianti-18-cny-110gb-iepl-and-gnt80-review",
+      "targetUrl": "/ceshi-baogao/guangnianti-18-cny-110gb-iepl-and-gnt80-review/",
+      "title": "光年梯专线三档细评：¥18 入门 110GB、¥34 双倍包连带 GNT80 核准检查",
+      "primaryKeyword": "光年梯专线三档及口令核对",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "guangnianti",
+        "huanqiuti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 130,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "kexinyun-iplc-dual-tier-and-kxy80-evaluation",
+      "targetUrl": "/ceshi-baogao/kexinyun-iplc-dual-tier-and-kxy80-evaluation/",
+      "title": "可信云双档简表校对：百五十G月包与 ¥96 年卡（kxy80）核对实录",
+      "primaryKeyword": "可信云双档价目核校实录",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "kexinyun",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 131,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "langwang-bgp-dual-protocol-4-tiers-evaluation",
+      "targetUrl": "/ceshi-baogao/langwang-bgp-dual-protocol-4-tiers-evaluation/",
+      "title": "浪网多线入网及双协议四档拆解：¥30 起步直至年付 960GB 与 180GB 买断",
+      "primaryKeyword": "浪网BGP双协议全系拆解",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "langwang",
+        "jilianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 132,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "huanqiuti-vs-shandianshu-2027-head-to-head",
+      "targetUrl": "/ceshi-baogao/huanqiuti-vs-shandianshu-2027-head-to-head/",
+      "title": "环球梯（#1）与闪电鼠（#6）双线套餐梯度、优惠码与买断包全维对比",
+      "primaryKeyword": "环球梯和闪电鼠哪个好",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 133,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "huanqiuti-vs-liulianyun-420gb-to-1200gb-diff",
+      "targetUrl": "/ceshi-baogao/huanqiuti-vs-liulianyun-420gb-to-1200gb-diff/",
+      "title": "环球梯与榴莲云中高配额对比：420GB（¥52 vs ¥60）到大流量档实算",
+      "primaryKeyword": "环球梯和榴莲云对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 134,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "huanqiuti-vs-shenxingjiasu-monthly-price-gap",
+      "targetUrl": "/ceshi-baogao/huanqiuti-vs-shenxingjiasu-monthly-price-gap/",
+      "title": "环球梯与神行加速月付全阶梯差价对照：从入门轻享到600GB级开销比",
+      "primaryKeyword": "环球梯和神行加速对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 135,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "under-20-cny-monthly-entry-airports-2027",
+      "targetUrl": "/ceshi-baogao/under-20-cny-monthly-entry-airports-2027/",
+      "title": "2027年20元及以下月付试水机场汇总：¥8至¥20起步七家品牌横评",
+      "primaryKeyword": "20元以下便宜机场推荐",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "shanyue",
+        "jilianyun",
+        "guangsuyun",
+        "guangnianti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 136,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "under-100-cny-annual-60gb-month-ranking",
+      "targetUrl": "/ceshi-baogao/under-100-cny-annual-60gb-month-ranking/",
+      "title": "不超九十八元年度预算且按月足额刷新的十一款方案全年容量清单对照",
+      "primaryKeyword": "百元内月重计包年方案横比",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "yunjixiexian",
+        "tiziyun",
+        "sujie"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 137,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "eight-onetime-traffic-packs-full-comparison",
+      "targetUrl": "/ceshi-baogao/eight-onetime-traffic-packs-full-comparison/",
+      "title": "盘点全库十三款长期不失效量化储值包：从 30GB 到 1TB 每G成本排名",
+      "primaryKeyword": "十三款储值储量包单价总表",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "tiziyun",
+        "feiv",
+        "lingdongyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 138,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "500gb-to-1200gb-heavy-monthly-airports-2027",
+      "targetUrl": "/ceshi-baogao/500gb-to-1200gb-heavy-monthly-airports-2027/",
+      "title": "月均消耗超过五百G重负载人群该如何选购大容积不心疼套餐算账表",
+      "primaryKeyword": "半TB以上大流量月包精算",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "liulianyun",
+        "shenxingjiasu",
+        "feiv"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 139,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "primary-plus-backup-heterogeneous-combo-strategy",
+      "targetUrl": "/ceshi-baogao/primary-plus-backup-heterogeneous-combo-strategy/",
+      "title": "日常主力包月叠带小容积不限时备胎防海缆抢修断网的双保险配置",
+      "primaryKeyword": "主力加备用双线防断网组合",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 140,
+      "batch": "TASK 02-03",
+      "pillar": "xuanxing-bizheng",
+      "slug": "student-and-researcher-96-cny-annual-guide",
+      "targetUrl": "/ceshi-baogao/student-and-researcher-96-cny-annual-guide/",
+      "title": "高校学生与科研人群低预算选型：月均八元环球学生套餐与文献工具分流",
+      "primaryKeyword": "学生党便宜稳定梯子",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "sujie",
+        "tiziyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 141,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "detecting-isp-transparent-dns-hijacking",
+      "targetUrl": "/ceshi-baogao/detecting-isp-transparent-dns-hijacking/",
+      "title": "测出本地宽带拦截五十三端口透明劫持并确保假IP接管纯净有效方法",
+      "primaryKeyword": "本地五十三端口劫持排查",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 142,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "http3-quic-browser-fallback-latency-study",
+      "targetUrl": "/ceshi-baogao/http3-quic-browser-fallback-latency-study/",
+      "title": "桌面浏览器默认启用QUIC传输在晚间高丢包时回落白屏过慢对策",
+      "primaryKeyword": "现代浏览器QUIC回退卡顿",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 143,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "ipv4-only-vs-dual-stack-outbound-selection",
+      "targetUrl": "/ceshi-baogao/ipv4-only-vs-dual-stack-outbound-selection/",
+      "title": "隧道落地仅仅出口走IPv4还是开放双栈对AI账号地域风控漂移的影响",
+      "primaryKeyword": "出站IPv6双栈锁区风控影响",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 144,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "speedtest-cli-single-vs-multi-connection-readout",
+      "targetUrl": "/ceshi-baogao/speedtest-cli-single-vs-multi-connection-readout/",
+      "title": "使用官方命令行测速分别设置单连接与并发连接的参数含义及误差解析",
+      "primaryKeyword": "命令行代理测速脚本口径",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 145,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "mobile-hotspot-sharing-ttl-and-proxy-route",
+      "targetUrl": "/ceshi-baogao/mobile-hotspot-sharing-ttl-and-proxy-route/",
+      "title": "安卓苹果手机开启无线热点共享上网给电脑端避免双层套娃死环排查",
+      "primaryKeyword": "手机开热点电脑用代理死环",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "shandianshu",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 146,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "dns-over-https-client-upstream-selection",
+      "targetUrl": "/ceshi-baogao/dns-over-https-client-upstream-selection/",
+      "title": "Mihomo 内核配置境内极速分流解析对阵境外密文查询组最优配对参考",
+      "primaryKeyword": "内核境内外双加密上游配置",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 147,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "sniffer-domain-sniffing-in-tun-transparent-mode",
+      "targetUrl": "/ceshi-baogao/sniffer-domain-sniffing-in-tun-transparent-mode/",
+      "title": "启用加密报文首包嗅探把纯数字IP访问强制拉回正确域名规则分流",
+      "primaryKeyword": "开启域名嗅探纠正IP直连",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 148,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "latency-spike-during-local-router-upnp-flood",
+      "targetUrl": "/ceshi-baogao/latency-spike-during-local-router-upnp-flood/",
+      "title": "老款家宽小路由器连接数追踪表溢出导致全网高延时断流排障记录",
+      "primaryKeyword": "低配路由器连接数打满排除",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "dalaoyun",
+        "tiziyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 149,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "socks5-vs-http-proxy-local-port-difference",
+      "targetUrl": "/ceshi-baogao/socks5-vs-http-proxy-local-port-difference/",
+      "title": "同一混合监听端口内 SOCKS5 对比常规网页转发在工具兼容性上的边界",
+      "primaryKeyword": "混合监听协议工具兼容差别",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "feiv"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 150,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "reproducible-cross-isp-benchmark-checklist",
+      "targetUrl": "/ceshi-baogao/reproducible-cross-isp-benchmark-checklist/",
+      "title": "编写一份可被他人按同样条件复现的机场节点评测报告必须包含的八个字段",
+      "primaryKeyword": "机场评测报告标准字段",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 151,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "residential-proxy-vs-datacenter-airport-boundary",
+      "targetUrl": "/ceshi-baogao/residential-proxy-vs-datacenter-airport-boundary/",
+      "title": "家庭住宅固定IP渠道对比多用户共享机场机房专线在风控纯度上的成本差",
+      "primaryKeyword": "家宽静态IP对阵机房专线",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "kexinyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 152,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "hk-bn-hkt-vs-datacenter-hk-asn-differences",
+      "targetUrl": "/ceshi-baogao/hk-bn-hkt-vs-datacenter-hk-asn-differences/",
+      "title": "香港商业数据中心ASN与本地家宽出口在风控校验及带宽承载容量上的差异",
+      "primaryKeyword": "香港家宽与机房IP区分",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 153,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "japan-softbank-iij-vs-aws-lightsail-egress",
+      "targetUrl": "/ceshi-baogao/japan-softbank-iij-vs-aws-lightsail-egress/",
+      "title": "日本机房常用国际ISP出口路由特征与流媒体及AI界面兼容性对照参考",
+      "primaryKeyword": "日本机房出口路线特征",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "shandianshu",
+        "guangnianti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 154,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "cross-border-saas-erp-office-node-stability",
+      "targetUrl": "/ceshi-baogao/cross-border-saas-erp-office-node-stability/",
+      "title": "跨境企业SaaS后台（ERP、CRM与海外支付平台）用网节点防掉线配置纲要",
+      "primaryKeyword": "跨境办公稳定机场选型",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 155,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "multi-device-ip-concurrency-rule-compliance",
+      "targetUrl": "/ceshi-baogao/multi-device-ip-concurrency-rule-compliance/",
+      "title": "弄清服务商发卡后台如何统计同账号并行来源IP防止误触防滥用封禁",
+      "primaryKeyword": "多终端同在线IP上限核查",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 156,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "bgp-anycast-vs-unicast-transit-failover",
+      "targetUrl": "/ceshi-baogao/bgp-anycast-vs-unicast-transit-failover/",
+      "title": "多线BGP单播入口与任播入口在遭遇局部网络扰动时的自动收敛差异",
+      "primaryKeyword": "BGP多线入口收敛原理",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "muguangjiasu",
+        "langwang"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 157,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "mobile-vpn-vs-pc-proxy-client-architecture",
+      "targetUrl": "/ceshi-baogao/mobile-vpn-vs-pc-proxy-client-architecture/",
+      "title": "手机VPN应用与电脑专业分流客户端在规则粒度与电池续航上的实务对比",
+      "primaryKeyword": "手机梯子和电脑梯子区别",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 158,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "bt-pt-p2p-traffic-ban-prevention-in-rules",
+      "targetUrl": "/ceshi-baogao/bt-pt-p2p-traffic-ban-prevention-in-rules/",
+      "title": "严禁P2P/BT流量走代理节点的原因解析与客户端强制直连阻止封号设置",
+      "primaryKeyword": "防止BT流量误走机场封号",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 159,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "canada-australia-uk-backup-routes-for-work",
+      "targetUrl": "/ceshi-baogao/canada-australia-uk-backup-routes-for-work/",
+      "title": "欧美与英澳节点作为跨区业务验证及防主用亚太节点单点拥挤的调度价值",
+      "primaryKeyword": "欧美备用节点用途分析",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "feiv",
+        "yinxingren"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 160,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "airport-node-naming-conventions-decoded",
+      "targetUrl": "/ceshi-baogao/airport-node-naming-conventions-decoded/",
+      "title": "读懂节点名称里的IEPL、IPLC、BGP、原生、倍率与地区代号标识规范",
+      "primaryKeyword": "机场节点名称缩写含义",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "sujie"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 161,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "clash-verge-rev-tun-stack-system-vs-gvisor",
+      "targetUrl": "/ceshi-baogao/clash-verge-rev-tun-stack-system-vs-gvisor/",
+      "title": "虚拟网卡底层传输堆栈选型对比：内核态转发、用户态仿真与混合模式差异",
+      "primaryKeyword": "TUN堆栈System和gVisor对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 162,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "mihomo-sub-rules-and-multi-region-routing",
+      "targetUrl": "/ceshi-baogao/mihomo-sub-rules-and-multi-region-routing/",
+      "title": "运用 Mihomo 嵌套子规则结构针对不同研究网站指派专属落地国别",
+      "primaryKeyword": "子规则精准指派落地地区",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shenxingjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 163,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "respect-rules-in-mihomo-dns-configuration",
+      "targetUrl": "/ceshi-baogao/respect-rules-in-mihomo-dns-configuration/",
+      "title": "关乎境内网站解析不跑偏的关键开关：域名查询跟随分流规则联动原理解读",
+      "primaryKeyword": "解析随规则同步不跑偏原理解析",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 164,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "android-clash-meta-for-android-setup-2027",
+      "targetUrl": "/ceshi-baogao/android-clash-meta-for-android-setup-2027/",
+      "title": "安卓移动设备赋予代理核心完整忽略电池优化与自启保活权配置检查",
+      "primaryKeyword": "安卓后台断连防杀设置清单",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "shandianshu",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 165,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "ios-shadowrocket-https-decryption-avoidance",
+      "targetUrl": "/ceshi-baogao/ios-shadowrocket-https-decryption-avoidance/",
+      "title": "谨慎开启小火箭HTTPS解密：普通订阅选型用户保护隐私证书的边界提醒",
+      "primaryKeyword": "Shadowrocket隐私设置建议",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 166,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "v2rayn-custom-routing-bypass-lan-cn-2027",
+      "targetUrl": "/ceshi-baogao/v2rayn-custom-routing-bypass-lan-cn-2027/",
+      "title": "视窗系统配置 v2rayN 规则自动绕开内网段与境内常用服务防止流损",
+      "primaryKeyword": "视窗客户端省流分流规则设置",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "jilianyun",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 167,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "macos-homebrew-and-xcode-proxy-config",
+      "targetUrl": "/ceshi-baogao/macos-homebrew-and-xcode-proxy-config/",
+      "title": "在苹果桌面研发命令行借助虚拟网卡加速海外编译器依赖组件拉取",
+      "primaryKeyword": "苹果电脑命令行研发下载提速",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "bianyuanjiedian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 168,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "sing-box-route-sniff-and-hijack-dns-template",
+      "targetUrl": "/ceshi-baogao/sing-box-route-sniff-and-hijack-dns-template/",
+      "title": "新版 sing-box 删除过时路由参数并统一规范至最新规则集与拦截写法",
+      "primaryKeyword": "sing-box新版规则集写法对照",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "lingdongyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 169,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "chrome-chromium-proxy-and-doh-interaction",
+      "targetUrl": "/ceshi-baogao/chrome-chromium-proxy-and-doh-interaction/",
+      "title": "主流浏览器启用内置密文查询跟桌面客户端本机规则打架时的开关调整",
+      "primaryKeyword": "禁用浏览器加密防冲突设置",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "sujie",
+        "tiziyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 170,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "client-auto-update-subscription-interval-guide",
+      "targetUrl": "/ceshi-baogao/client-auto-update-subscription-interval-guide/",
+      "title": "合理设定客户端定期静默拉取最新节点名单的间隔防止入口改换失联",
+      "primaryKeyword": "定时拉取最新节点名单间隔",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangnianti"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 171,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "huanqiuti-vs-shanyue-entry-and-backup-diff",
+      "targetUrl": "/ceshi-baogao/huanqiuti-vs-shanyue-entry-and-backup-diff/",
+      "title": "环球梯（#1）与闪跃（#7）全阶梯对比：¥19轻享/不限时包对比¥8微光/1TB",
+      "primaryKeyword": "环球梯和闪跃对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 172,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "huanqiuti-vs-jilianyun-and-guangsuyun-top9",
+      "targetUrl": "/ceshi-baogao/huanqiuti-vs-jilianyun-and-guangsuyun-top9/",
+      "title": "环球梯与极连云、光速云对比：十档全生态对抗¥9.9/¥18轻量入门梯队",
+      "primaryKeyword": "环球梯和极连云光速云对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 173,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "annual-monthly-reset-vs-annual-total-pool-trap",
+      "targetUrl": "/ceshi-baogao/annual-monthly-reset-vs-annual-total-pool-trap/",
+      "title": "购前必看计费陷阱：年付每月重计60GB与全年共用70GB总量池的本质区别",
+      "primaryKeyword": "年付机场计费方式区别",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "muguangjiasu",
+        "lingdongyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 174,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "coupon-code-validation-checklist-all-20-brands",
+      "targetUrl": "/ceshi-baogao/coupon-code-validation-checklist-all-20-brands/",
+      "title": "二十家核定服务商现存有效优惠口令清单及无优惠券状态实查备忘",
+      "primaryKeyword": "现役二十家最新券码实查备忘",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "yunjixiexian",
+        "shanyue",
+        "jilianyun",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 175,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "official-domain-vs-affiliate-entry-url-safety",
+      "targetUrl": "/ceshi-baogao/official-domain-vs-affiliate-entry-url-safety/",
+      "title": "如何校验机场推广URL完整性、区分无参官网字段与防范山寨域名钓鱼",
+      "primaryKeyword": "机场官网防伪与推广链接识别",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangsuyun",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 176,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "airport-runaway-warning-signs-and-risk-audit",
+      "targetUrl": "/ceshi-baogao/airport-runaway-warning-signs-and-risk-audit/",
+      "title": "机场跑路风险客观预警清单：警惕大额两年预售折扣与虚假无限流量宣传",
+      "primaryKeyword": "机场跑路预警与避坑",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 177,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "why-legacy-15-cny-and-23-brands-isolated",
+      "targetUrl": "/ceshi-baogao/why-legacy-15-cny-and-23-brands-isolated/",
+      "title": "节点测试2027为什么严格清理已取消旧档并隔离历史23家快照名单",
+      "primaryKeyword": "历史机场名单隔离说明",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 178,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "how-to-verify-airport-refund-and-tos-clauses",
+      "targetUrl": "/ceshi-baogao/how-to-verify-airport-refund-and-tos-clauses/",
+      "title": "注册虚拟服务商前核查服务条款、退款边界与隐私密码隔离的四条底线",
+      "primaryKeyword": "机场退款政策与隐私安全",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "kexinyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 179,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "family-multi-user-300gb-to-600gb-tier-pick",
+      "targetUrl": "/ceshi-baogao/family-multi-user-300gb-to-600gb-tier-pick/",
+      "title": "家庭与小型工作室300GB至600GB月付阶梯横向算账与分流降耗方案",
+      "primaryKeyword": "家庭多设备机场推荐",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "liulianyun",
+        "shenxingjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 180,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "light-user-100gb-to-150gb-monthly-comparison",
+      "targetUrl": "/ceshi-baogao/light-user-100gb-to-150gb-monthly-comparison/",
+      "title": "日常轻中度百G至百五十G档横向大排行：¥18 至 ¥30 各家权益折算表",
+      "primaryKeyword": "百G档横比性价比排行榜",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian",
+        "guangnianti",
+        "kexinyun",
+        "langwang"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 181,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "dual-protocol-airports-jilianyun-lingdong-langwang",
+      "targetUrl": "/ceshi-baogao/dual-protocol-airports-jilianyun-lingdong-langwang/",
+      "title": "保留Trojan向下兼容能力的现役三家机场横比：老设备与路由器迁移首选",
+      "primaryKeyword": "Trojan双协议机场推荐",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "jilianyun",
+        "lingdongyun",
+        "langwang"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 182,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "2027-reliable-airport-selection-five-step-sop",
+      "targetUrl": "/ceshi-baogao/2027-reliable-airport-selection-five-step-sop/",
+      "title": "2027年靠谱稳定机场五步实操选型流程：定预算、试月付、测晚高峰、备冷线",
+      "primaryKeyword": "2027靠谱稳定机场推荐",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 183,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "low-latency-airport-selection-criteria-2027",
+      "targetUrl": "/ceshi-baogao/low-latency-airport-selection-criteria-2027/",
+      "title": "低延迟需求如何下手筛选：先查跨境物理入口地点再对照起步门槛",
+      "primaryKeyword": "低延时物理路由筛查门道",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 184,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "beginner-first-airport-and-client-guide-2027",
+      "targetUrl": "/ceshi-baogao/beginner-first-airport-and-client-guide-2027/",
+      "title": "初次接触订阅制线路防踩雷手记：从选软、月付验线到独立密码防盗",
+      "primaryKeyword": "初次购买节点月付验证手记",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 185,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "android-iphone-mobile-airport-setup-comparison",
+      "targetUrl": "/ceshi-baogao/android-iphone-mobile-airport-setup-comparison/",
+      "title": "移动端随身工具怎么挑：安卓端小飞机与苹果端小火箭线路配合要点",
+      "primaryKeyword": "手机移动客户端搭配路线窍门",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "jilianyun",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 186,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "pc-windows-macos-airport-selection-guide",
+      "targetUrl": "/ceshi-baogao/pc-windows-macos-airport-selection-guide/",
+      "title": "桌面办公重度用网架构建议：视窗及苹果大屏环境套餐容量与分流重心",
+      "primaryKeyword": "桌面电脑分流及容量挑选建议",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "feiv"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 187,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "cost-per-gb-vs-monthly-total-budget-balance",
+      "targetUrl": "/ceshi-baogao/cost-per-gb-vs-monthly-total-budget-balance/",
+      "title": "算账误区警示：切勿为压低每GB账面单价硬买远超自身消费能力的大额年付",
+      "primaryKeyword": "机场性价比计算误区",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue",
+        "sujie"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 188,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "quarterly-vs-monthly-vs-annual-flexibility-diff",
+      "targetUrl": "/ceshi-baogao/quarterly-vs-monthly-vs-annual-flexibility-diff/",
+      "title": "月结、分月包年、弹性年池及定量不作废四类账期的资金占用对比",
+      "primaryKeyword": "四类周期账期灵活度对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "muguangjiasu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 189,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "one-yuan-airport-claims-vs-iepl-real-cost",
+      "targetUrl": "/ceshi-baogao/one-yuan-airport-claims-vs-iepl-real-cost/",
+      "title": "理性看待一元一分极低价梯子宣传：专线传输硬件成本与可用性边界解析",
+      "primaryKeyword": "一元机场和专线机场区别",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shanyue",
+        "jilianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 190,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "high-speed-airport-definition-and-peering-check",
+      "targetUrl": "/ceshi-baogao/high-speed-airport-definition-and-peering-check/",
+      "title": "靠谱高速通道不听宣传口号：全凭夜间单流稳定传输以及实打实专线入口验证",
+      "primaryKeyword": "不看口号检验稳态线路门道",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "liulianyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 191,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "evaluating-airport-after-sales-ticket-response",
+      "targetUrl": "/ceshi-baogao/evaluating-airport-after-sales-ticket-response/",
+      "title": "机场售后工单可用性排查与非官方第三方账号代充骗局识别指南",
+      "primaryKeyword": "机场售后与防骗识别",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 192,
+      "batch": "TASK 02-04",
+      "pillar": "ceshi-guifan",
+      "slug": "website-blocked-fallback-panel-access-check",
+      "targetUrl": "/ceshi-baogao/website-blocked-fallback-panel-access-check/",
+      "title": "偶尔碰上官方控制面板域名临时变更时如何抢救已有订阅继续续期使用",
+      "primaryKeyword": "控制面板暂不可达抢救办法",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangsuyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 193,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "remote-work-overseas-travel-roaming-backup",
+      "targetUrl": "/ceshi-baogao/remote-work-overseas-travel-roaming-backup/",
+      "title": "经常出差跨城携带轻量随身软路由配合不限时冷备储值包联动方案",
+      "primaryKeyword": "差旅软路由搭配冷备储值包",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "tiziyun"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 194,
+      "batch": "TASK 02-04",
+      "pillar": "xianlu-jiedian",
+      "slug": "cdn-multi-edge-vs-dedicated-transit-stability",
+      "targetUrl": "/ceshi-baogao/cdn-multi-edge-vs-dedicated-transit-stability/",
+      "title": "多边缘中继负载平衡节点与单一固定专线节点在不同时段表现规律总结",
+      "primaryKeyword": "多中继节点负载机制",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "shenxingjiasu",
+        "bianyuanjiedian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 195,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "clash-verge-auto-launch-and-graceful-exit",
+      "targetUrl": "/ceshi-baogao/clash-verge-auto-launch-and-graceful-exit/",
+      "title": "电脑蓝屏强退后遗留本机全局转发设定导致普通网页全面报错恢复手段",
+      "primaryKeyword": "非正常退出残余代理修复手段",
+      "searchIntent": "diagnostic",
+      "relatedBrands": [
+        "huanqiuti",
+        "yunjixiexian"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 196,
+      "batch": "TASK 02-04",
+      "pillar": "kehuduan-tiaoyou",
+      "slug": "shadowrocket-local-config-backup-and-icloud",
+      "targetUrl": "/ceshi-baogao/shadowrocket-local-config-backup-and-icloud/",
+      "title": "更换新款苹果手机前把小火箭分流模板完整打包转移而不丢失规则指南",
+      "primaryKeyword": "小火箭旧机配置无损迁移",
+      "searchIntent": "informational",
+      "relatedBrands": [
+        "huanqiuti",
+        "shandianshu"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 197,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "huanqiuti-vs-feiv-vs-yinxingren-mid-tier-diff",
+      "targetUrl": "/ceshi-baogao/huanqiuti-vs-feiv-vs-yinxingren-mid-tier-diff/",
+      "title": "三百至四百GB中段月付深度横比：环球梯、飞V与隐形人套餐价位核算",
+      "primaryKeyword": "400G中流量机场对比",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "feiv",
+        "yinxingren"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 198,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "huanqiuti-vs-guangnianti-kexinyun-langwang",
+      "targetUrl": "/ceshi-baogao/huanqiuti-vs-guangnianti-kexinyun-langwang/",
+      "title": "环球梯（#1）对比光年梯、可信云与浪网：入门月付及年包真实成本比照",
+      "primaryKeyword": "光年梯可信云浪网对比环球梯",
+      "searchIntent": "comparison",
+      "relatedBrands": [
+        "huanqiuti",
+        "guangnianti",
+        "kexinyun",
+        "langwang"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 199,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "airport-alternative-migration-checklist-2027",
+      "targetUrl": "/ceshi-baogao/airport-alternative-migration-checklist-2027/",
+      "title": "老牌通道体验下滑时的平滑平替与迁移步骤：停旧续新、更换密码、双跑验证",
+      "primaryKeyword": "机场平替迁移方案2027",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    },
+    {
+      "id": 200,
+      "batch": "TASK 02-04",
+      "pillar": "xuanxing-bizheng",
+      "slug": "2027-airport-recommendation-annual-buying-summary",
+      "targetUrl": "/ceshi-baogao/2027-airport-recommendation-annual-buying-summary/",
+      "title": "二〇二七选型决策总复盘：依照实际使用强度锁定首推主力加高容冷备组合",
+      "primaryKeyword": "主力加备用选型全景决策总结",
+      "searchIntent": "commercial",
+      "relatedBrands": [
+        "huanqiuti",
+        "dalaoyun",
+        "yunjixiexian",
+        "shanyue"
+      ],
+      "plannedFaqs": 10
+    }
+  ]
+}

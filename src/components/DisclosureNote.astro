@@ -1,0 +1,13 @@
+---
+import { SITE_META } from '../data/site';
+
+interface Props {
+  compact?: boolean;
+}
+
+const { compact = false } = Astro.props;
+---
+
+<aside class="jdcs-disclosure-note" aria-label="推广关系说明">
+  <strong>合规说明：</strong>{SITE_META.disclosureText}。{!compact && ' 前台固定榜首环球梯与锁定顺序反映本站编辑推荐编排，并非跑分自动排名；列表中标价提取自最近一轮年末核对台账，实付条款请按服务商官网结账台为准。'}
+</aside>

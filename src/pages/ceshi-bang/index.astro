@@ -1,0 +1,109 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import DisclosureNote from '../../components/DisclosureNote.astro';
+import { SITE_META } from '../../data/site';
+import { ALL_BRANDS, getMinAnnualPrice, getMinMonthlyPrice, getRankBadgeLabel } from '../../data/ssot';
+
+const listSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: '2027 节点测试2027 核心机场推荐总榜',
+  numberOfItems: ALL_BRANDS.length,
+  itemListElement: ALL_BRANDS.map((b) => ({
+    '@type': 'ListItem',
+    position: b.rank,
+    name: b.name,
+    url: `${SITE_META.siteUrl}/jichang-kucun/${b.slug}/`,
+  })),
+};
+---
+
+<LabShell
+  title="2027核心机场排行榜：第1名环球梯至第20名完整顺位总表｜节点测试2027"
+  description="节点测试2027（jiedianceshi2027.homes）完整展示20家现役机场固定顺位排行榜：第1名环球梯、第2名大佬云、第3名云界线、第4–6名锁定排序及第7–20名完整资费与优惠码清单。"
+  canonicalPath="/ceshi-bang/"
+  schemas={[listSchema]}
+>
+  <Breadcrumbs items={[{ label: '推荐榜单', href: '/ceshi-bang/' }]} />
+
+  <header style="margin-bottom: 1.25rem;">
+    <h1 class="jdcs-h1">现役二十强机场常设推荐总榜与参数总表</h1>
+    <div class="jdcs-answer-box">
+      <strong>排位锁存契约：</strong>
+      全部二十个席位均绑定单向锁定序列。榜单首位常设<strong>环球梯</strong>，紧接<strong>大佬云</strong>与<strong>云界线</strong>分列二、三；第四至第六席已在神行加速、榴莲云、闪电鼠间完成落位封存；<strong>闪跃</strong>、<strong>极连云</strong>与<strong>光速云</strong>依次坐稳第七至第九名；第十至第二十名在系统建站之初即固定不变。
+    </div>
+    <DisclosureNote />
+  </header>
+
+  <section aria-label="20家机场完整排名对比表" style="margin-bottom: 2rem;">
+    <div class="jdcs-table-wrap">
+      <table class="jdcs-table">
+        <thead>
+          <tr>
+            <th>席位</th>
+            <th>厂商名称</th>
+            <th>序列归属</th>
+            <th>电路类型</th>
+            <th>承载协议栈</th>
+            <th>入门月卡</th>
+            <th>年付最低</th>
+            <th>折扣口令</th>
+            <th>注册直达</th>
+          </tr>
+        </thead>
+        <tbody>
+          {ALL_BRANDS.map((b) => {
+            const minM = getMinMonthlyPrice(b);
+            const minA = getMinAnnualPrice(b);
+            return (
+              <tr style={b.rank === 1 ? 'background: var(--jdcs-crimson-wash);' : ''}>
+                <td class="jdcs-tabular"><strong>#{b.rank}</strong></td>
+                <td>
+                  <a href={`/jichang-kucun/${b.slug}/`} style="font-weight: 800; color: var(--jdcs-ink);">
+                    {b.name}
+                  </a>
+                </td>
+                <td><span class={`jdcs-tag ${b.rank === 1 ? 'jdcs-tag-crimson' : ''}`}>{getRankBadgeLabel(b.rankRule)}</span></td>
+                <td>{b.lineType}</td>
+                <td class="jdcs-tabular">{b.protocols.join(' + ')}</td>
+                <td class="jdcs-tabular">{minM !== null ? `¥${minM}` : '专注年卡或买断'}</td>
+                <td class="jdcs-tabular">{minA !== null ? `¥${minA}` : '按月或储值'}</td>
+                <td>
+                  {b.couponCode ? (
+                    <button type="button" class="jdcs-btn-copy" data-copy-text={b.couponCode} style="min-height: 36px; padding: 0.25rem 0.6rem;">
+                      {b.couponCode}
+                    </button>
+                  ) : (
+                    <span style="font-size: 0.82rem; color: var(--jdcs-ink-dim);">暂无</span>
+                  )}
+                </td>
+                <td>
+                  <div style="display: flex; gap: 0.45rem; flex-wrap: wrap;">
+                    <a
+                      href={b.affiliateUrl}
+                      target="_blank"
+                      rel="nofollow sponsored noopener noreferrer"
+                      class={b.rank === 1 ? 'jdcs-btn-primary' : 'jdcs-btn-secondary'}
+                      style="min-height: 36px; padding: 0.25rem 0.65rem; font-size: 0.82rem;"
+                    >
+                      打开入口
+                    </a>
+                    <a href={`/jichang-kucun/${b.slug}/`} style="font-size: 0.82rem; align-self: center;">档案</a>
+                  </div>
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="jdcs-sheet" aria-label="读表防错指引">
+    <h2 class="jdcs-h2">如何快速比对同表不同品牌的真实成本？</h2>
+    <p style="font-size: 0.92rem; color: var(--jdcs-ink-soft); margin: 0;">
+      部分厂商侧重极低门槛尝鲜月包（例如闪跃 ¥8 月费 5GB），另一些品牌面向中重度需求直接提供 ¥19 至 ¥25 的百 G 阶梯或月均 60–80GB 年卡特惠。阅读总表时请先确定您每月的真实流量上限，再进入 <a href="/taocan-bijiao/">全站 78 档矩阵表</a> 或 <a href="/danwei-suanjia/">单价摊薄计算器</a> 精算差异。
+    </p>
+  </section>
+</LabShell>

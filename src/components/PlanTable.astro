@@ -1,0 +1,39 @@
+---
+import type { PlanItem } from '../data/schemas';
+import { getBillingLabel } from '../data/ssot';
+
+interface Props {
+  plans: PlanItem[];
+  caption?: string;
+}
+
+const { plans, caption } = Astro.props;
+---
+
+<div class="jdcs-table-wrap">
+  <table class="jdcs-table">
+    {caption && <caption class="jdcs-sr-only">{caption}</caption>}
+    <thead>
+      <tr>
+        <th>方案名目</th>
+        <th>结算类型</th>
+        <th>台账价位</th>
+        <th>可用配额</th>
+        <th>均摊成本测算</th>
+        <th>计费与刷新机制</th>
+      </tr>
+    </thead>
+    <tbody>
+      {plans.map((p) => (
+        <tr>
+          <td><strong>{p.name}</strong></td>
+          <td><span class="jdcs-tag">{getBillingLabel(p.billingType)}</span></td>
+          <td class="jdcs-tabular"><strong>¥{p.priceCny}</strong></td>
+          <td class="jdcs-tabular">{p.trafficGb} GB</td>
+          <td class="jdcs-tabular">{p.unitPriceNote}</td>
+          <td>{p.resetCycle}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

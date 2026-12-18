@@ -1,0 +1,43 @@
+---
+import type { FaqItem } from '../data/schemas';
+import JsonLd from './JsonLd.astro';
+
+interface Props {
+  title: string;
+  faqs: FaqItem[];
+  id?: string;
+}
+
+const { title, faqs, id = 'faq-section' } = Astro.props;
+
+const faqPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
+---
+
+<section id={id} style="margin-top: 2.25rem;" aria-labelledby={`${id}-heading`}>
+  <div style="display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+    <h2 id={`${id}-heading`} class="jdcs-h2" style="margin: 0;">{title}</h2>
+    <span class="jdcs-tag jdcs-tag-cobalt jdcs-tabular">共 {faqs.length} 条问答 · 结构化同步</span>
+  </div>
+
+  <div class="jdcs-faq-list">
+    {faqs.map((item, idx) => (
+      <article class="jdcs-faq-card">
+        <h3 class="jdcs-faq-q">Q{idx + 1}. {item.question}</h3>
+        <p class="jdcs-faq-reply">{item.answer}</p>
+      </article>
+    ))}
+  </div>
+
+  <JsonLd data={faqPageSchema} />
+</section>

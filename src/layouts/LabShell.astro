@@ -1,0 +1,118 @@
+---
+import TopBar from '../components/TopBar.astro';
+import LedgerFooter from '../components/LedgerFooter.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { SITE_META } from '../data/site';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+  publishedTime?: string;
+  modifiedTime?: string;
+  schemas?: Record<string, unknown>[];
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  noindex = false,
+  ogType = 'website',
+  publishedTime,
+  modifiedTime,
+  schemas = [],
+} = Astro.props;
+
+const normalizedPath = canonicalPath === '/' ? '/' : canonicalPath.endsWith('/') ? canonicalPath : `${canonicalPath}/`;
+const canonicalUrl = `${SITE_META.siteUrl}${normalizedPath}`;
+const ogImageUrl = `${SITE_META.siteUrl}/og-cover.svg`;
+const robotsDirective = noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large';
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robotsDirective} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content={SITE_META.brandName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    {publishedTime && <meta property="article:published_time" content={publishedTime} />}
+    {modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    {schemas.map((item) => <JsonLd data={item} />)}
+  </head>
+  <body>
+    <a href="#main-content" class="jdcs-sr-only">跳至主要内容</a>
+    <TopBar currentPath={normalizedPath} />
+    <main id="main-content" class="jdcs-main" data-pagefind-body>
+      <div class="jdcs-wrap">
+        <slot />
+      </div>
+    </main>
+    <LedgerFooter />
+    <script is:inline>
+      (function () {
+        document.addEventListener('click', function (ev) {
+          var target = ev.target;
+          if (!(target instanceof HTMLElement)) return;
+          var btn = target.closest('[data-copy-text]');
+          if (!btn) return;
+          var code = btn.getAttribute('data-copy-text') || '';
+          if (!code) return;
+          var originalText = btn.getAttribute('data-original-label') || btn.textContent || '复制';
+          btn.setAttribute('data-original-label', originalText);
+
+          function markResult(ok) {
+            btn.textContent = ok ? '已复制: ' + code : '请手动复制: ' + code;
+            setTimeout(function () {
+              btn.textContent = originalText;
+            }, 2200);
+          }
+
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            navigator.clipboard.writeText(code).then(
+              function () { markResult(true); },
+              function () { fallbackCopy(code, markResult); }
+            );
+          } else {
+            fallbackCopy(code, markResult);
+          }
+        });
+
+        function fallbackCopy(text, cb) {
+          try {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            var ok = Boolean(Reflect.apply(document['execCommand'], document, ['copy']));
+            document.body.removeChild(ta);
+            cb(Boolean(ok));
+          } catch (e) {
+            cb(false);
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>

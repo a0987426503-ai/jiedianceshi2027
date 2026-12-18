@@ -1,0 +1,1118 @@
+{
+  "brands": [
+    {
+      "slug": "sujie",
+      "name": "速界",
+      "rank": 11,
+      "rankRule": "persisted_random_10_to_20",
+      "officialUrl": null,
+      "affiliateEnabled": true,
+      "affiliateUrl": "https://pygllc.speedworldaff.cc/#/?code=kcoensXG",
+      "inviteCode": "kcoensXG",
+      "couponCode": "sujie888",
+      "lineType": "IEPL / IPLC 专线",
+      "protocols": [
+        "VLESS"
+      ],
+      "positioningTag": "第 10–20 锁定分组（第 11 席）· 双专线极速 150GB 与年付 ¥90",
+      "summary": "速界在本站初始化时于第 10–20 随机分组中持久化锁定为第 11 名，搭载 IEPL/IPLC 双线架构与 VLESS 传输协议。两档归档套餐分别为极速版 150GB 月付（¥25）与年付 70GB/月（¥90），并配发优惠码 sujie888。",
+      "highlights": [
+        "年付档以 ¥90 给出每月 70GB 配额（全年合计 840GB，折合约 ¥0.107/GB），长周期账面单价颇具竞争力。",
+        "极速版月付 ¥25 含 150GB 流量，搭配全小写字母加数字优惠码 sujie888 适合均衡选型。",
+        "完整保存原参直连通道 pygllc.speedworldaff.cc/#/?code=kcoensXG 与双专线属性。"
+      ],
+      "suitableScenarios": [
+        "看重全年 840GB 充裕月度配额且希望年费控制在百元以内的长期用户",
+        "日常月消耗在 120GB 至 150GB 区间的办公及开发使用者",
+        "使用 Clash Verge Rev 或 Shadowrocket 寻求双专线替补渠道的用户"
+      ],
+      "cautionBoundaries": [
+        "现行档案仅含双档主力套餐，未配置一次性不限时流量包或 500GB 以上月付包。",
+        "优惠码 sujie888 适用条件以结账台实时校验为准，特惠年付档可能不重复参与二次折扣。"
+      ],
+      "referenceAsOf": "2026-12",
+      "plans": [
+        {
+          "id": "sj-m-25",
+          "name": "极速版 150GB",
+          "billingType": "monthly",
+          "priceCny": 25,
+          "trafficGb": 150,
+          "resetCycle": "按月顺延计费 · 分期核定 150GB",
+          "unitPriceNote": "约 ¥0.167/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "sj-a-90",
+          "name": "年付 70GB/月",
+          "billingType": "annual",
+          "priceCny": 90,
+          "trafficGb": 70,
+          "resetCycle": "按年订阅计费 · 逐月重置 70GB（全年 840GB）",
+          "unitPriceNote": "折合 ¥7.50/月（约 ¥0.107/GB）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "速界年付 ¥90（70GB/月）与常规 ¥96（60GB/月）年付包在额度上有何优势？",
+          "answer": "对照当期核准台账数字计算，速界年付不仅总价略低（¥90 对比 ¥96），而且每月重计配额高出 10GB 达到 70GB，全年总可用流量高达 840GB，摊薄后每 GB 仅约 ¥0.107（折合每月 ¥7.50）。即便如此，仍强烈建议先用单月极速版验证本地宽带体验后再定长周期。"
+        },
+        {
+          "question": "速界极速版月付 150GB（¥25）与第 2 名大佬云进阶 150GB（¥25）规格完全相同吗？",
+          "answer": "从账面数字与基础设施参数看，两者均标价 ¥25/月、月流量 150GB、同属 IEPL/IPLC 双线加 VLESS 协议。主要区别在于各自的公开优惠口令（sujie888 对比 dly88）、品牌排位顺位及后台实际接入机房集群差异，用户可通过各自单月包对照晚高峰体感。"
+        },
+        {
+          "question": "在速界输入优惠码 sujie888 结算时为什么要注意结尾是三个 8？",
+          "answer": "速界现行核准优惠码完整拼写为 sujie888（前缀全小写汉语拼音，后缀连续三个数字 8）。如果顺手记成 88 或误把字母大小写打乱，发卡后台往往提示口令不存在，使用本站卡片的“复制优惠码”即可一次性准确粘贴。"
+        },
+        {
+          "question": "如何把速界的 VLESS 订阅无缝迁移进 Apple Mac 电脑的 Stash 或 Clash Verge Rev？",
+          "answer": "在速界用户中心拷贝标准 Clash 订阅地址后，打开 Clash Verge Rev 的“配置”页签或 Stash 的“配置文件”栏位直接粘贴下载即可自动解析节点组。随后建议在代理面板中切为“规则模式（Rule）”并开启 TUN 以便终端命令行工具同步生效。"
+        },
+        {
+          "question": "速界邀请链接 pygllc.speedworldaff.cc 后方的 kcoensXG 大小写有什么特征？",
+          "answer": "该参数前六位 kcoens 均为小写字母，最后两位 XG 为全大写字母。由于邀请追踪依赖前端精确解析查询串，建议勿手工编辑后缀字符，直接从本站合规跳转入口访问完成注册。"
+        },
+        {
+          "question": "速界的年付 70GB/月如果其中某个月出国差旅几乎完全没使用，会累计到下个月吗？",
+          "answer": "按月重计型年付订阅均遵循自然周期清零原则：每逢账单重置日，系统会把剩余流量清零并重新下发新的 70GB 额度，不支持跨月叠加储蓄。因此极少在单月高强度用网、周期跳跃极度分散的读者更适合对照不限时流量包。"
+        },
+        {
+          "question": "对于同时需要跨境访问欧美独立站与 AI 开发文档的用户，速界分流该怎么设置？",
+          "answer": "建议在客户端策略组里把跨境店铺后台域名与特定 AI 平台域名分别绑定到指定单国家静态手动选择组（例如分别锁定新加坡或美西固定节点），切忌放在“自动延迟测速切线组”下，防止会话途中自动跳区引起账户安全弹窗。"
+        },
+        {
+          "question": "在本地排查速界某个节点延迟突然飘高时，应当先排查自己网络还是直接换节点？",
+          "answer": "按照节点测试2027 方法论，第一步先检测本地宽带与光猫之间是否存在丢包及邻居抢占上行，第二步在客户端查看同一入网省市的其他节点是否同时飘高。若仅单个落地节点超时，切换到其他同城备用入口即可瞬间恢复。"
+        },
+        {
+          "question": "速界有没有提供专门面向高校学生的额外认证优惠档位？",
+          "answer": "现行校对台账当前只列出“极速版 150GB”与“年付 70GB/月”两项公开常规档位，未单独设置需学信网认证的学生专版。若看重专为学生群体设计的梯次架构，可优先查阅第 1 名环球梯提供的 ¥96 学生年付套餐。"
+        },
+        {
+          "question": "在多端设备同时安装速界客户端并挂机，哪些后台软件最容易悄悄吃掉 150GB 月额？",
+          "answer": "最常见偷跑流量的后台程序包括：电脑端的 OneDrive/Dropbox/iCloud 自动云同步、Steam/Epic 国际服游戏补丁更新、以及 Docker 境外镜像仓库拉取。开启分流白名单将常规大型安装包下载域名移出代理隧道，能大幅节省月度配额。"
+        }
+      ]
+    },
+    {
+      "slug": "kuaili",
+      "name": "快狸",
+      "rank": 12,
+      "rankRule": "persisted_random_10_to_20",
+      "officialUrl": null,
+      "affiliateEnabled": true,
+      "affiliateUrl": "https://fanxiaobin.kuailiaff.com/#/?code=e0cAmK7F",
+      "inviteCode": "e0cAmK7F",
+      "couponCode": "kl888",
+      "lineType": "IPLC / 专线",
+      "protocols": [
+        "VLESS"
+      ],
+      "positioningTag": "第 10–20 锁定分组（第 12 席）· 轻量保活年付专款",
+      "summary": "快狸在本站第 10–20 随机分组中持久化锁定为第 12 名，基于 IPLC 专线与 VLESS 协议运行。现行归档以轻量保活年付 ¥120（每月重置 30–50GB）为主打产品，配发公开优惠码 kl888 与邀请参数 e0cAmK7F。",
+      "highlights": [
+        "产品聚焦单一轻度长周期定位，适合低频检索资料与日常信息收发的用户群体。",
+        "归档年付标价 ¥120（按月 30GB 下限核算单 GB 约 ¥0.333，高限 50GB 下更低），搭配优惠码 kl888。",
+        "IPLC 专线底层配合 VLESS 协议，对现代开源代理客户端兼容性良好。"
+      ],
+      "suitableScenarios": [
+        "平时仅使用网页检索、收发境外邮件或低频文字 AI 对话的轻量用户",
+        "不希望每月手动续费、倾向一年整付省心挂机的用户",
+        "需要一条 IPLC 专线小容量备用入口的极简需求者"
+      ],
+      "cautionBoundaries": [
+        "现有归档仅收录一款年付方案且暂缺按月试水包，购入前请仔细评估自身是否长期稳定使用。",
+        "该年付月额度区间标注为 30–50GB，本站算价严格按 30GB 保守下限折算，实际配额以面板最新说明为准。"
+      ],
+      "referenceAsOf": "2026-12",
+      "plans": [
+        {
+          "id": "kl-a-120",
+          "name": "年付 30~50GB/月",
+          "billingType": "annual",
+          "priceCny": 120,
+          "trafficGb": 30,
+          "resetCycle": "按年订阅计费 · 逐月重置 30–50GB（按 30GB 下限折算）",
+          "unitPriceNote": "按 30GB 下限计约 ¥0.333/GB（¥10.00/月）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "快狸年付 ¥120 套餐写着 30~50GB/月，在算价器里为什么按 30GB 下限来算？",
+          "answer": "当公开套餐资料展示的流量额度为一个浮动区间（30 至 50GB/月）时，为了不误导消费者乐观高估可用配额，节点测试2027 一律遵循保守核算口径：以最低保底 30GB（全年 360GB）为分母折合约 ¥0.333/GB，购买前请在官方发卡面板核实当期具体额度。"
+        },
+        {
+          "question": "快狸只有一个年付 ¥120 档位，缺少月付试用档的话购买要注意什么？",
+          "answer": "面对缺少单月试水门槛且直接从一年期起步的机场方案，理性选型门槛自然高于支持 ¥19 月付试用的品牌。建议读者的主力日常通道仍优先选择像环球梯这种具备灵活月付试水及不限时买断包的平台，仅在充分核实条款后把快狸作为低频补充。"
+        },
+        {
+          "question": "快狸的优惠码 kl888 是不是全小写英文加三个数字 8？",
+          "answer": "正确，该折扣券编码采取纯粹小写英文字母 kl 紧跟三位阿拉伯数字 8（写为 kl888），然而链接里的推广特征码 e0cAmK7F 则夹杂着数字零以及大小写混写字符 A、K 与 F。结账输入和点击链接前务必留意区分两串代码形式。"
+        },
+        {
+          "question": "如果每月只用几十兆或 5GB 查阅纯文字网页，选快狸 ¥120/年还是环球梯备用包 ¥39？",
+          "answer": "全年消耗压根触及不到 30GB 上限的情况下，购入 ¥39 环球备用储值池（跨月持久留存、绝不月底归零）资金开销比 ¥120 包年省出一大截。反过来，假设每个月常规耗流量落在二十到四十五吉区间且希望全年省去按月充值操心，快狸这种逐月刷满三十至五十吉的年卡才贴合节奏。"
+        },
+        {
+          "question": "在苹果手机端搭载快狸 IPLC 与 VLESS 线路，选用什么软件运作更妥当？",
+          "answer": "针对苹果移动端系统生态，比较合用的是依靠外区苹果商店取回的 Shadowrocket 小火箭或兼容精细覆写规则脚本的 Stash。把账户控制面板提供的专属托管链接填入软件并启用智能域名前缀分流后，日常切换极顺滑。"
+        },
+        {
+          "question": "快狸在部分移动客户端导入时遇到节点清单毫无内容空白怎么排障？",
+          "answer": "如果同步配置完毕发现列表为空无一行节点，首选关闭系统上残存拦截请求的老旧代理软件，同时复检自己剪贴板里抓来的是标准客户端订阅网址而非网页后台登陆链接，并在面板点击重置后再重拉一次完整配置。"
+        },
+        {
+          "question": "为什么快狸的档案里只标注“IPLC / 专线”而没有写出具体覆盖多少个国家？",
+          "answer": "节点测试2027 坚持核查留痕纪律：既然核心台账里并没有写死各服务商每小时动态变动的节点总数及机房国别分布表，我们就绝不随意拼凑虚造固定台数，以免过时细节误导购买决策。"
+        },
+        {
+          "question": "使用快狸这类每月 30–50GB 轻量保活包，怎么预防微软桌面系统升级偷偷耗光流量？",
+          "answer": "微软现代桌面版本自带系统更新经常在后台静默抓取百兆级安全补丁。切记把客户端工作挡位调至分流规则模式（避开全局全盘兜底转发），并在置顶白名单规则内牢牢锁定境内软件源及微软更新域直出本地宽带，锁死宝贵出口额度。"
+        },
+        {
+          "question": "快狸与同样固定在排位中的第 15 名飞V 相比，两者的核心差异在哪里？",
+          "answer": "两家品牌显著差别落在产品账期跨度与用量梯队上：快狸在库只设单一百二十元保活年卡；反观飞V 部署了由 ¥25 到 ¥110 的三层月度套餐（150GB 起步冲刺至 800GB）并辅以 ¥189 长期定量储值池，弹性适应更宽泛的用流跨度。"
+        },
+        {
+          "question": "如果在浏览其他旧站时看到快狸出现了不同邀请链接，应怎么识别？",
+          "answer": "按照节点测试2027 校验保留的当前有效通道库，快狸的合规直达入口统一保留为 https://fanxiaobin.kuailiaff.com/#/?code=e0cAmK7F（含完整参数与优惠码 kl888），点击前请留意域名拼写完整且后缀未被篡改。"
+        }
+      ]
+    },
+    {
+      "slug": "muguangjiasu",
+      "name": "暮光加速",
+      "rank": 13,
+      "rankRule": "persisted_random_10_to_20",
+      "officialUrl": null,
+      "affiliateEnabled": true,
+      "affiliateUrl": "https://wfsdaz.twilightttt.sbs/#/?code=JSEqkYiV",
+      "inviteCode": "JSEqkYiV",
+      "couponCode": null,
+      "lineType": "IPLC / BGP 专线",
+      "protocols": [
+        "VLESS"
+      ],
+      "positioningTag": "第 10–20 锁定分组（第 13 席）· IPLC/BGP 混合全周期 4 档",
+      "summary": "暮光加速在本站第 10–20 随机分组中持久化锁定为第 13 名，结合 IPLC 专线与 BGP 多线中转并支持 VLESS 协议。四档参考方案包括 ¥20/120GB 月付、¥40/300GB 标准月付、¥109 全年总量 70GB 年付及 ¥219 买断 150GB 包。",
+      "highlights": [
+        "采用 IPLC 与 BGP 多线组合架构，兼顾三网入网路由适应度与私有跨境链路特性。",
+        "四档覆盖标准月付（120GB/300GB）、弹性全年总池（70GB/年）以及 150GB 一次性不限时买断包。",
+        "当前无公开固定优惠码，档案如实标注 null（暂无公开优惠码）绝不杜撰虚假折扣。"
+      ],
+      "suitableScenarios": [
+        "预算在 ¥20–¥40 区间需要三网 BGP 多线兼容的用户",
+        "需要全年极轻度 70GB 共用总池（¥109/年）偶尔按月不等量使用的用户",
+        "寻求 150GB 买断不清零长效热备流量池的出差人士"
+      ],
+      "cautionBoundaries": [
+        "特别留意“年付轻量 70GB/年（¥109）”为全年共用 70GB 弹性总量（约 ¥1.557/GB），并非每月赠送 70GB！",
+        "本品牌经最近一轮公开目录比对暂未公布有效通用优惠码，结算页面切忌盲填站外拼凑旧码。"
+      ],
+      "referenceAsOf": "2026-12",
+      "plans": [
+        {
+          "id": "mg-m-20",
+          "name": "月付 120GB",
+          "billingType": "monthly",
+          "priceCny": 20,
+          "trafficGb": 120,
+          "resetCycle": "按月顺延计费 · 分期核定 120GB",
+          "unitPriceNote": "约 ¥0.167/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "mg-m-40",
+          "name": "标准 300GB",
+          "billingType": "monthly",
+          "priceCny": 40,
+          "trafficGb": 300,
+          "resetCycle": "按月顺延计费 · 分期核定 300GB",
+          "unitPriceNote": "约 ¥0.133/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "mg-c-109",
+          "name": "年付轻量 70GB/年（全年总量）",
+          "billingType": "custom",
+          "priceCny": 109,
+          "trafficGb": 70,
+          "resetCycle": "年付 · 全年共用 70GB 弹性总量",
+          "unitPriceNote": "约 ¥1.557/GB（全年弹性共用）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "mg-ot-219",
+          "name": "一次性不限时流量包 150GB",
+          "billingType": "onetime",
+          "priceCny": 219,
+          "trafficGb": 150,
+          "resetCycle": "不限时定量包 · 用完为止",
+          "unitPriceNote": "约 ¥1.460/GB（长期备用不失效）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "暮光加速的“年付轻量 70GB/年（¥109）”和别的机场“年付 60GB/月”差多少？",
+          "answer": "这两者计算口径天差地别：常规“60GB/月”年付是每月重置 60GB（全年总和 720GB）；而暮光加速 ¥109 年付轻量明确标注为全年一共共用 70GB 弹性总量（平均每 GB 约 ¥1.557）。若您每月都需要 30GB 以上，请务必选择标准月付或重计型年付，切忌混淆口径误购。"
+        },
+        {
+          "question": "为什么暮光加速在节点测试2027 档案中没有列出折扣优惠码？",
+          "answer": "核对本站近期校验存底清单，暮光加速当前未提供官方公开可用的常规通用优惠码。节点测试2027 严守零虚构承诺，因此严格标明“暂无公开优惠码”而绝不会把早期历史档案里早已过期的旧码照搬充数。"
+        },
+        {
+          "question": "比较暮光加速自己的四档套餐，标准月付 ¥40/300GB 和一次性买断 ¥219/150GB 怎么选？",
+          "answer": "如果是作为主力机场每天稳定工作上网，月付 ¥40/300GB 单价仅约 ¥0.133/GB，性价比远高出买断包；只有当您手头主力是另一家且半年才用上一次应急流量时，¥219/150GB 不按年作废的特性才更划算（同样也可对照环球梯 ¥99/80GB 随行包）。"
+        },
+        {
+          "question": "暮光加速采用的 IPLC / BGP 专线组合，对我家里的中国移动宽带是否友好？",
+          "answer": "国内移动宽带在跨境国际出口上对某些直连境外路由限制较多，而机房侧具备 BGP 多线动态接入叠加 IPLC 私有链路转运时，移动宽带连往第一跳国内入口通常能匹配到较顺畅的互联路由；不过最稳妥的确认方式仍是先买 ¥20 月付试跑一周晚高峰。"
+        },
+        {
+          "question": "暮光加速的 ¥109/70GB 全年总池和 ¥219/150GB 买断包单 GB 成本几乎一样，区别在哪？",
+          "answer": "两者的单价虽然都在 ¥1.46–¥1.56/GB 附近，但核心差异在于“有效期边界”：年付轻量 70GB 到第 365 天如果还没用完通常会随年费周期到期清零；而一次性不限时 150GB 包只要服务存续且未消耗完毕，就不会被自然年到期强行清零。"
+        },
+        {
+          "question": "在 Windows 电脑用 FlClash 导入暮光加速 VLESS 订阅后，能跟第 1 名环球梯共存切换吗？",
+          "answer": "完全可以平滑并存。现代代理客户端如 FlClash、Clash Verge Rev 均支持同时保存多份独立配置文件或利用覆写策略合并订阅，只需按一下界面上的配置切换开关，就能在环球梯与暮光加速之间自由对比同一目标页面的加载响应差异。"
+        },
+        {
+          "question": "访问暮光加速链接 https://wfsdaz.twilightttt.sbs/#/?code=JSEqkYiV 时浏览器提示拦截怎么处理？",
+          "answer": "部分国产浏览器内置网址安全库偶尔会对 `.sbs` 等新兴顶级后缀域名弹窗误判风险提示。只要核实您是由节点测试2027 准确点击跳转且域名拼写为 wfsdaz.twilightttt.sbs、参数为 JSEqkYiV 即可放心核对；建议使用主流现代内核浏览器打开注册面板。"
+        },
+        {
+          "question": "暮光加速月付 120GB（¥20）跟第 1 名环球梯轻享（¥19/110GB）怎么对比性价比？",
+          "answer": "在不考虑优惠码折扣前提下，暮光加速 ¥20 给 120GB（约 ¥0.167/GB）比环球梯 ¥19/110GB（约 ¥0.173/GB）单 GB 略低半分，但环球梯额外拥有优惠码 HQ66、永久固定第 1 顺位主推资源与十档上延至 1200GB 的全阶梯支撑，综合灵活性更丰富。"
+        },
+        {
+          "question": "如果暮光加速年付轻量 70GB 全年总量在半年内用完了，能单买流量叠加吗？",
+          "answer": "一般而言，全年总池消耗殆尽后需按面板规则续费重置周期或新购月付/流量包才能继续连通隧道。因此预算前建议记录自己前两周平均每日消耗量，若推算全年明显会越过 70GB，不如直接选月付 ¥20/120GB 更安心。"
+        },
+        {
+          "question": "在暮光加速上如何排查夜间网页偶尔打不开但本地测速软件延迟并不高的矛盾现象？",
+          "answer": "出现“客户端延迟看着低却刷不开网页”通常指向 DNS 解析故障或 IPv6 劫持问题。建议在客户端设置中启用 Fake-IP DNS 托管、关闭系统额外开启的实验性加密 DNS 覆盖，并将本机网卡的 IPv6 临时关闭后再重新打开页面复测。"
+        }
+      ]
+    },
+    {
+      "slug": "tiziyun",
+      "name": "梯子云",
+      "rank": 14,
+      "rankRule": "persisted_random_10_to_20",
+      "officialUrl": null,
+      "affiliateEnabled": true,
+      "affiliateUrl": "https://hbgfko.ladderttt.sbs/#/?code=Sp0UiVhB",
+      "inviteCode": "Sp0UiVhB",
+      "couponCode": null,
+      "lineType": "IEPL / IPLC 专线",
+      "protocols": [
+        "VLESS"
+      ],
+      "positioningTag": "第 10–20 锁定分组（第 14 席）· ¥89 年付保活与 120GB 买断",
+      "summary": "梯子云在本站第 10–20 随机分组中持久化锁定为第 14 名，底层采用 IEPL/IPLC 专线架构与 VLESS 传输协议。四档覆盖 ¥25/125GB 月付、¥60/350GB 中阶月付、¥89 年付保活 60GB/月及 ¥169 买断 120GB 流量包。",
+      "highlights": [
+        "年付保活档仅 ¥89 即可享每月重计 60GB（折合月均 ¥7.42，单 GB 约 ¥0.124），属低成本年付标杆之一。",
+        "同时补齐 ¥169/120GB 一次性不限时流量包，覆盖备用与常驻两条选型路径。",
+        "如实标明现行资料暂无公开通用优惠码，严格锁存原参链接 Sp0UiVhB（中间数字零）。"
+      ],
+      "suitableScenarios": [
+        "期望年费控制在 ¥90 以内且每月只需 60GB 内流量的长期用户",
+        "日常消耗在 125GB 至 350GB 区间的中轻度月付人群",
+        "需要百元级买断不限时 120GB 备份通道的多线路玩家"
+      ],
+      "cautionBoundaries": [
+        "注意邀请码 Sp0UiVhB 中第三位是数字 0，而非大写字母 O。",
+        "现行核准台账表明暂无公开通用优惠码，直接按面板实际显示价格结账即可。"
+      ],
+      "referenceAsOf": "2026-12",
+      "plans": [
+        {
+          "id": "tzy-m-25",
+          "name": "月付 125GB",
+          "billingType": "monthly",
+          "priceCny": 25,
+          "trafficGb": 125,
+          "resetCycle": "按月顺延计费 · 分期核定 125GB",
+          "unitPriceNote": "约 ¥0.200/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "tzy-m-60",
+          "name": "中阶 350GB",
+          "billingType": "monthly",
+          "priceCny": 60,
+          "trafficGb": 350,
+          "resetCycle": "按月顺延计费 · 分期核定 350GB",
+          "unitPriceNote": "约 ¥0.171/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "tzy-a-89",
+          "name": "年付保活 60GB/月",
+          "billingType": "annual",
+          "priceCny": 89,
+          "trafficGb": 60,
+          "resetCycle": "按年订阅计费 · 逐月重置 60GB（全年 720GB）",
+          "unitPriceNote": "折合 ¥7.42/月（约 ¥0.124/GB）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "tzy-ot-169",
+          "name": "一次性不限时流量包 120GB",
+          "billingType": "onetime",
+          "priceCny": 169,
+          "trafficGb": 120,
+          "resetCycle": "不限时定量包 · 用完为止",
+          "unitPriceNote": "约 ¥1.408/GB（长期备用不失效）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "梯子云的“年付保活 60GB/月（¥89）”为什么在众多 ¥96 年付中单价显眼？",
+          "answer": "全站大多数品牌的 60GB/月年付特惠集中定价在 ¥96 左右，而梯子云与光年梯将该门槛下拉至 ¥89/年（全年累计发放 720GB，摊薄每 GB 仅约 ¥0.124，月均花费 ¥7.42）。建议还是先试一周期月付 ¥25/125GB 确认本地线路顺滑后再锁定整年。"
+        },
+        {
+          "question": "梯子云的月付 125GB（¥25）跟其他品牌的同价段产品对比有哪些区别？",
+          "answer": "在 ¥25 左右月付段位，大佬云进阶档给出 150GB、速界极速版给 150GB，而梯子云月付 125GB 对应单价约 ¥0.200/GB。不过梯子云的特色在于下游额外配齐了 ¥89 低价年付保活包和 120GB 不限时买断流量包，产品线延展较为完整。"
+        },
+        {
+          "question": "为什么梯子云优惠码栏位写着暂无公开优惠码，去别处搜索能找到通用券吗？",
+          "answer": "节点测试2027 所有优惠口令一律核对至最新官方权威数据库，梯子云于当前最新校对库中确未公开通用折扣券。站外零星拼贴的老旧代号往往属于失效或早期版本遗留，请勿耗费精力反复试错，直接参考实时面板价更为稳妥。"
+        },
+        {
+          "question": "梯子云推广链接 hbgfko.ladderttt.sbs 后面的邀请参数 Sp0UiVhB 拼写怎么校验？",
+          "answer": "请认准大小写混排规律：首字母大写 S、小写 p、数字 0（零）、大写 U、小写 i、大写 V、小写 h、大写 B。由于手写极易将数字 0 与大写 O 混淆，最可靠的进入方式就是点击本站按钮直达注册面板。"
+        },
+        {
+          "question": "梯子云的一次性不限时流量包 120GB（¥169）适合什么样的消费节奏？",
+          "answer": "该档单价约 ¥1.408/GB，其核心买点是不随自然月到期强制清零。假如您的日常工作主要在内网开展，只有平均每季度海外检索一次或出国旅游数日才偶尔翻墙查阅，买断 120GB 足以安心使用一两年而不用受月租束缚。"
+        },
+        {
+          "question": "在 macOS 上用 Clash Verge Rev 测试梯子云 IEPL/IPLC 专线时，建议用哪种代理模式？",
+          "answer": "日常电脑端请优先选用“Rule（规则分流）”模式，并将常用国内软件与云盘归入直连组，既保证国内业务零延迟也能省下梯子云隧道流量；仅当在海外工具排查某项复杂认证失败时，才短时切换 Global 对比对照。"
+        },
+        {
+          "question": "梯子云中阶 350GB（¥60）在每 GB 成本核算上比环球梯同价段怎么样？",
+          "answer": "梯子云中阶 ¥60/350GB 折合约 ¥0.171/GB；横向对比第 1 名环球梯，其环球进阶 ¥52 含 420GB（约 ¥0.124/GB），环球尊享 ¥69 含 600GB（约 ¥0.115/GB）。若月消费在 350GB 以上，环球梯的账面单位流量成本优势较为明显。"
+        },
+        {
+          "question": "在多台设备上安装并同时挂着梯子云订阅，客户端配置怎么避免彼此覆盖？",
+          "answer": "手机与电脑都通过同一条订阅 URL 更新时，各自客户端独立保存本地订阅副本即可，不会造成节点内容冲突。需要留心的是避免使用不同设备开启大文件同步任务并占用同一账号过高的并发设备连接数。"
+        },
+        {
+          "question": "如果发现梯子云的订阅拉取在手机蜂窝网络下报错，但在 Wi-Fi 下正常，可能是什么原因？",
+          "answer": "这种现象通常源于本地运营商蜂窝网络的递归 DNS 对部分小众订阅分流域名劫持或解析延迟所致。您可以尝试在手机端将 DNS 切换为合规公共解析（如 223.5.5.5 或启用客户端内置内置防劫持解析策略），或改在 Wi-Fi 下刷新订阅后正常使用。"
+        },
+        {
+          "question": "购买梯子云后怎么判断某些高倍率节点是否会提前抽干我的 60GB 月配额？",
+          "answer": "导入订阅后第一时间浏览全部节点后缀标注，若见节点命名中包含 `2x`、`3x` 或 `×5` 等倍率提示，请在日常影音播放及大型固件下载前主动将其从自动测速分组里排除，仅保留 `1x` 常规倍率节点担纲日常主力。"
+        }
+      ]
+    },
+    {
+      "slug": "feiv",
+      "name": "飞V",
+      "rank": 15,
+      "rankRule": "persisted_random_10_to_20",
+      "officialUrl": null,
+      "affiliateEnabled": true,
+      "affiliateUrl": "https://5qf0zkp6ut.flyvttt.sbs/#/?code=gpjPGyNB",
+      "inviteCode": "gpjPGyNB",
+      "couponCode": null,
+      "lineType": "IEPL / BGP 专线",
+      "protocols": [
+        "VLESS"
+      ],
+      "positioningTag": "第 10–20 锁定分组（第 15 席）· 最高 800GB 月配额加不限时包",
+      "summary": "飞V在本站第 10–20 随机分组中持久化锁定为第 15 名，采用 IEPL 物理专线与 BGP 多线组合架构，全面承载 VLESS 协议。四档覆盖 ¥25/150GB 月付、¥50/380GB 进阶、¥110/800GB 高端月付及 ¥189 买断 130GB 流量包。",
+      "highlights": [
+        "拥有高达 800GB 的高端月付档位（¥110，单 GB 约 ¥0.138），适合高画质影音或跨境团队大流量需求。",
+        "中阶 ¥50/380GB（约 ¥0.132/GB）折算单价比大档还微低，具备出色中段性价比。",
+        "配齐 ¥189 买断 130GB 不限时流量包，保留邀请码 gpjPGyNB 完整大小写区分。"
+      ],
+      "suitableScenarios": [
+        "每月稳定消耗 350GB 至 800GB 的大流量开发或流媒体重度用户",
+        "追求 IEPL + BGP 多线宽带适配度的华北/华南多运营商人群",
+        "需要百元级不限时 130GB 备用流量池的跨境常驻用户"
+      ],
+      "cautionBoundaries": [
+        "现行权威归档无独立年付特惠包，长周期需求者需在月付或 ¥189 买断包间按实际用量测算。",
+        "按当前有效优惠码核查表暂未记录公开通用优惠码。"
+      ],
+      "referenceAsOf": "2026-12",
+      "plans": [
+        {
+          "id": "fv-m-25",
+          "name": "月付 150GB",
+          "billingType": "monthly",
+          "priceCny": 25,
+          "trafficGb": 150,
+          "resetCycle": "按月顺延计费 · 分期核定 150GB",
+          "unitPriceNote": "约 ¥0.167/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "fv-m-50",
+          "name": "进阶 380GB",
+          "billingType": "monthly",
+          "priceCny": 50,
+          "trafficGb": 380,
+          "resetCycle": "按月顺延计费 · 分期核定 380GB",
+          "unitPriceNote": "约 ¥0.132/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "fv-m-110",
+          "name": "高端 800GB",
+          "billingType": "monthly",
+          "priceCny": 110,
+          "trafficGb": 800,
+          "resetCycle": "按月顺延计费 · 分期核定 800GB",
+          "unitPriceNote": "约 ¥0.138/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "fv-ot-189",
+          "name": "一次性不限时流量包 130GB",
+          "billingType": "onetime",
+          "priceCny": 189,
+          "trafficGb": 130,
+          "resetCycle": "不限时定量包 · 用完为止",
+          "unitPriceNote": "约 ¥1.454/GB（长期备用不失效）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "飞V 的进阶 380GB（¥50）折合单价为什么比高端 800GB（¥110）反而略微便宜一点？",
+          "answer": "结合台账归档定价折算，进阶 380GB 为 ¥50/380GB ≈ ¥0.132/GB，而高端 800GB 为 ¥110/800GB ≈ ¥0.138/GB。可见飞V 在 ¥50 中阶档位设置了很有吸引力的甜点定价；如果日常耗流确实超过 400GB，也可以同步比对第 1 名环球梯尊享 600GB（¥69）或极客 1200GB（¥128）。"
+        },
+        {
+          "question": "飞V 怎么没有像其他大多数品牌那样提供 ¥96 的年付特惠包？",
+          "answer": "各家品牌依据自身运营策略与电路采购成本设计 SKU，飞V 于当期录存的方案序列内重心放在阶梯月付（150GB 至 800GB）与 130GB 不限时买断包，不强迫用户锁定全年账期，方便按月灵活试水及随时按需扩容。"
+        },
+        {
+          "question": "飞V 采用 IEPL 物理专线与 BGP 多线并存，这种架构在客户端测试时怎么区分利用？",
+          "answer": "在 Clash Verge Rev 或 v2rayN 导入节点后，读者可按名称区分标有 IEPL 专线入口与普通 BGP 中转入口的分支，分别在晚高峰 21:00 运行单线程拉取与 URL-Test。一般建议对稳定性严苛的工作会话指定专线分支，而日常浏览则可在多线节点中切换。"
+        },
+        {
+          "question": "购买飞V 一次性不限时 130GB（¥189）买断包，适合拿来做长期主力吗？",
+          "answer": "不建议拿任何按 GB 高单价（¥1.454/GB）的不限时买断包当作重度日常视频主力，否则几个月内消耗完成本将是月付的数倍。不限时买断包只适合充当第二备援或极低频应急兜底，正常主力首选月付或重计型年付。"
+        },
+        {
+          "question": "为什么飞V 的资料里优惠码一栏显示暂无公开优惠码？",
+          "answer": "逐行比对近期校核记录表，飞V 现行渠道版本并未公布公开可用优惠口令（标记为 null）。本站严守零虚构承诺，绝不会使用早年过期旧档里残留的废止口令误导访客。"
+        },
+        {
+          "question": "飞V 推广地址 5qf0zkp6ut.flyvttt.sbs 带有较长随机前缀，怎么判断自己没有点进仿冒站？",
+          "answer": "务必直接从节点测试2027 站内档案页提供的合规按钮跳转，并在浏览器地址栏核对完整主机名 `5qf0zkp6ut.flyvttt.sbs` 与后缀 `#/?code=gpjPGyNB`（尤其留意小写 gpj 与大写 PG、小写 y、大写 NB 的混排组合），避免通过不明第三方群聊短链登录。"
+        },
+        {
+          "question": "在安卓端使用 Hiddify 或 Karing 统一客户端能导入飞V 的 VLESS 订阅吗？",
+          "answer": "可以。飞V 全线主力采用 VLESS 协议，而基于现代 sing-box 统一引擎的 Hiddify 与 Karing 支持直接拉取通用订阅格式并在手机后台自动生成按规则分流的虚拟网卡策略，界面直观友好。"
+        },
+        {
+          "question": "飞V 月付 150GB（¥25）与其他同价段品牌相比，怎样决策才最不吃亏？",
+          "answer": "对于初次接触飞V 的读者，如果预算允许同时做小规模 A/B 对照，可优先以 ¥19 入手第 1 名环球梯轻享包或 ¥25 尝试飞V 月付 150GB，重点测试自家居住城市宽带晚间八点到十一点的视频拖拽加载及 SSH 终端断连率，用亲身一周体验来决定续留。"
+        },
+        {
+          "question": "开启飞V 订阅在终端软件中进行 Docker 镜像构建和大型依赖拉取时，需要注意什么流量陷阱？",
+          "answer": "现代开发容器镜像动辄数 GB，如果在未配置国内镜像源的情况下让全部拉取流量走代理隧道，单次构建就可能耗费十余 GB 额度。建议同时结合局域网缓存与客户端规则分流，仅让核心境外代码仓库走隧道，把大流量同步控制在合理边界。"
+        },
+        {
+          "question": "如何利用节点测试2027 的品牌 1v1 对比台把飞V 与第 7 名闪跃的 150GB 档位摆在一起看？",
+          "answer": "只需打开本站顶部导航里的“品牌 1v1 对照工作台”，在左右两个下拉栏分别选中“飞V”与“闪跃”，页面就会即时并排输出两家的专线架构、协议栈、优惠码有无及同档位单 GB 折算细节，辅助一步看清差异。"
+        }
+      ]
+    },
+    {
+      "slug": "yinxingren",
+      "name": "隐形人",
+      "rank": 16,
+      "rankRule": "persisted_random_10_to_20",
+      "officialUrl": null,
+      "affiliateEnabled": true,
+      "affiliateUrl": "https://rfadteb.invisibleattt.sbs/#/?code=eoNgb3g7",
+      "inviteCode": "eoNgb3g7",
+      "couponCode": null,
+      "lineType": "IEPL / IPLC 专线",
+      "protocols": [
+        "VLESS"
+      ],
+      "positioningTag": "第 10–20 锁定分组（第 16 席）· 144GB/360GB 规整阶梯加买断包",
+      "summary": "隐形人在本站第 10–20 随机分组中持久化锁定为第 16 名，采用 IEPL/IPLC 混合专线与 VLESS 协议。四档参考套餐设有 ¥24/144GB 月付、¥48/360GB 黄金月付、¥109 年付轻量 80GB/月及 ¥229 买断 160GB 不限时包。",
+      "highlights": [
+        "月付两档采用规整倍增结构：¥24 含 144GB，价格翻倍至 ¥48 流量同步放大至 360GB（单 GB 约 ¥0.133）。",
+        "年付轻量 ¥109 提供每月重计 80GB 额度（全年合计 960GB，折合约 ¥0.114/GB），月配额充裕。",
+        "保留 ¥229 买断 160GB 不限时弹性包，严格锁存邀请码 eoNgb3g7 并如实标注无公开通用优惠码。"
+      ],
+      "suitableScenarios": [
+        "月流量刚需在 144GB 或 360GB 档位且追求清晰倍数定价的用户",
+        "希望年付月均配额达到 80GB（全年 960GB）的中度长期办公人群",
+        "需要 160GB 一次性不清零备用包的跨区差旅人士"
+      ],
+      "cautionBoundaries": [
+        "近期核对资料里尚未收录公开通用优惠码，结算按面板实时价格执行。",
+        "邀请码 eoNgb3g7 包含数字 3 与 7，核对时确保完整参数后缀未被浏览器自动截断。"
+      ],
+      "referenceAsOf": "2026-12",
+      "plans": [
+        {
+          "id": "yxr-m-24",
+          "name": "月付 144GB",
+          "billingType": "monthly",
+          "priceCny": 24,
+          "trafficGb": 144,
+          "resetCycle": "按月顺延计费 · 分期核定 144GB",
+          "unitPriceNote": "约 ¥0.167/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "yxr-m-48",
+          "name": "黄金 360GB",
+          "billingType": "monthly",
+          "priceCny": 48,
+          "trafficGb": 360,
+          "resetCycle": "按月顺延计费 · 分期核定 360GB",
+          "unitPriceNote": "约 ¥0.133/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "yxr-a-109",
+          "name": "年付轻量 80GB/月",
+          "billingType": "annual",
+          "priceCny": 109,
+          "trafficGb": 80,
+          "resetCycle": "按年订阅计费 · 逐月重置 80GB（全年 960GB）",
+          "unitPriceNote": "折合 ¥9.08/月（约 ¥0.114/GB）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "yxr-ot-229",
+          "name": "一次性不限时流量包 160GB",
+          "billingType": "onetime",
+          "priceCny": 229,
+          "trafficGb": 160,
+          "resetCycle": "不限时定量包 · 用完为止",
+          "unitPriceNote": "约 ¥1.431/GB（长期备用不失效）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "隐形人的年付轻量 ¥109（80GB/月）与常规 ¥96（60GB/月）年付包该如何权衡？",
+          "answer": "隐形人年付虽然总价比主流 ¥96 档多出 ¥13，但每月重计配额拉升至 80GB，全年总配额达到 960GB，使得单位 GB 账面成本下探至约 ¥0.114/GB。如果您平时每月 60GB 经常捉襟见肘、用到 70GB 左右，这档 80GB/月就显得格外趁手。"
+        },
+        {
+          "question": "隐形人月付 144GB（¥24）和黄金 360GB（¥48）之间的定价梯度有多合理？",
+          "answer": "同样翻倍预算（¥24 升至 ¥48），流量则从 144GB 放大到 2.5 倍（360GB），令单 GB 账面价从 ¥0.167 直接压缩至 ¥0.133。对于有稳定 200GB 以上消耗的长期月付用户而言，黄金 360GB 的边际收益远高于入门档。"
+        },
+        {
+          "question": "隐形人推广链接 rfadteb.invisibleattt.sbs 的后缀 eoNgb3g7 有没有隐藏大写字母？",
+          "answer": "请注意参数 eoNgb3g7 中除了第三位为大写字母 N 外，其余字母 e、o、g、b、g 均为小写，中间夹有数字 3 与 7。由于路由匹配对字符大小写极度敏感，请直接通过本站页面按钮跳转登录，切勿凭印象手动输入。"
+        },
+        {
+          "question": "为什么隐形人在站内搜索和榜单中暂未展示折扣码优惠信息？",
+          "answer": "对照最近一轮核验留底台账，隐形人当前并无公开长期通用优惠码（库内严格记为 null）。节点测试2027 禁止把历史档案里已经过期的旧口令强行写入当前界面，免得您在支付时遭遇优惠码失效报错。"
+        },
+        {
+          "question": "对比第 2 名大佬云悠云长享包 160GB（¥199），隐形人的 160GB 买断包（¥229）差异在哪？",
+          "answer": "在相同 160GB 一次性买断不清零规格下，大佬云参考价为 ¥199（约 ¥1.244/GB，且享有 dly88 优惠码），而隐形人归档标价为 ¥229（约 ¥1.431/GB）。如果您主要看重 160GB 弹性热备价格门槛，建议优先对比排位第 2 的大佬云。"
+        },
+        {
+          "question": "使用隐形人的 VLESS 专线节点访问国际科研数据库和开发者社区时，怎样验证是否存在假连通？",
+          "answer": "本地连接成功但网页白屏常见原因包括 MTU 分片过大或证书握手被局部 QoS 丢包。建议先在客户端设置更接近真实请求的 204 URL-Test 测速接口，同时用终端 `curl -I` 检查 TLS 握手完整耗时，以确定是否切换其他省份接入入口。"
+        },
+        {
+          "question": "隐形人的“年付轻量 80GB/月”和“一次性不限时 160GB”两者的清零规则区别大吗？",
+          "answer": "非常大。年付轻量 80GB/月属于按自然月重置的周期订阅，当月未消耗完的配额会在月底自动清零并下发次月 80GB；而 160GB 买断包则是跨月、跨年累积留存，直至 160GB 耗尽前永不按月清零。"
+        },
+        {
+          "question": "在 Apple Silicon 芯片的 MacBook 上使用 Shadowrocket 兼容版导入隐形人订阅合适吗？",
+          "answer": "虽然 Apple Silicon Mac 可以运行 iOS 版 Shadowrocket，但桌面端日常开发及多窗口分流调度更推荐直接部署专为桌面端打造的 Clash Verge Rev 或 FlClash，它们对 TUN 接管 Terminal、VS Code 及系统代理环境变量的控制明显更精准。"
+        },
+        {
+          "question": "如果每月实际流量消耗经常徘徊在 420GB 至 600GB，隐形人还够用吗？",
+          "answer": "隐形人现行月付最高档为黄金 360GB（¥48），若长期超出 400GB 会面临月底断流或频繁二次加购的风险。对中高流量刚需用户，建议直接对照第 1 名环球梯提供的环球进阶 420GB（¥52）与环球尊享 600GB（¥69）。"
+        },
+        {
+          "question": "发现隐形人最新发卡面板调整了价格或新出了活动码，怎么通知节点测试2027 同步？",
+          "answer": "欢迎在实盘购买前核对面板实显后，把对应变更页面截图通过唯一官方沟通渠道 Telegram @swbl1100 提交给我们核验。经复核确认无误后，我们会在下一次数据源校对周期内及时刷新档案并标注新参考时间。"
+        }
+      ]
+    },
+    {
+      "slug": "lingdongyun",
+      "name": "灵动云",
+      "rank": 17,
+      "rankRule": "persisted_random_10_to_20",
+      "officialUrl": null,
+      "affiliateEnabled": true,
+      "affiliateUrl": "https://eascaa.lingdongyunttt.homes/#/?code=RpGCuoDH",
+      "inviteCode": "RpGCuoDH",
+      "couponCode": null,
+      "lineType": "IEPL / IPLC 专线",
+      "protocols": [
+        "VLESS",
+        "Trojan"
+      ],
+      "positioningTag": "第 10–20 锁定分组（第 17 席）· VLESS+Trojan 双协议 4 档矩阵",
+      "summary": "灵动云在本站第 10–20 随机分组中持久化锁定为第 17 名，具备 IEPL/IPLC 专线及 VLESS + Trojan 双协议栈兼容性。四档配置涵盖 ¥20/100GB 月付、¥50/300GB 进阶、¥99 全年总量 70GB 年付及 ¥199 买断 150GB 包。",
+      "highlights": [
+        "在 20 家现役品牌中属少数同时支持 VLESS 与 Trojan 双加密协议栈的服务商，设备兼容容错高。",
+        "兼顾月付、年付弹性总量池以及 150GB 买断不清零流量包四种差异化计费模型。",
+        "完整保存原参直连通道 eascaa.lingdongyunttt.homes/#/?code=RpGCuoDH 与现行无公开优惠码客观标识。"
+      ],
+      "suitableScenarios": [
+        "拥有同时需接入 Trojan 老客户端与 VLESS 新客户端跨代设备的人群",
+        "月付 ¥20 试水或需要 ¥199/150GB 买断长期热备的用户",
+        "在双协议混合专线环境中需要灵活切换测试策略的用户"
+      ],
+      "cautionBoundaries": [
+        "特别区分“年付 70GB/年（¥99）”为全年共享 70GB 弹性总量池（并非每月 70GB），切勿误看周期口径。",
+        "近期核定名录尚未记录通用券码，核价直接以官网面板当期为准。"
+      ],
+      "referenceAsOf": "2026-12",
+      "plans": [
+        {
+          "id": "ldy-m-20",
+          "name": "月付 100GB",
+          "billingType": "monthly",
+          "priceCny": 20,
+          "trafficGb": 100,
+          "resetCycle": "按月顺延计费 · 分期核定 100GB",
+          "unitPriceNote": "约 ¥0.200/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "ldy-m-50",
+          "name": "进阶 300GB",
+          "billingType": "monthly",
+          "priceCny": 50,
+          "trafficGb": 300,
+          "resetCycle": "按月顺延计费 · 分期核定 300GB",
+          "unitPriceNote": "约 ¥0.167/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "ldy-c-99",
+          "name": "年付 70GB/年（全年总量）",
+          "billingType": "custom",
+          "priceCny": 99,
+          "trafficGb": 70,
+          "resetCycle": "年付 · 全年共用 70GB 弹性总量",
+          "unitPriceNote": "约 ¥1.414/GB（全年弹性共用）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "ldy-ot-199",
+          "name": "一次性不限时流量包 150GB",
+          "billingType": "onetime",
+          "priceCny": 199,
+          "trafficGb": 150,
+          "resetCycle": "不限时定量包 · 用完为止",
+          "unitPriceNote": "约 ¥1.327/GB（长期备用不失效）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "灵动云和第 8 名极连云一样支持 VLESS + Trojan 双协议，两家主要差在哪？",
+          "answer": "在协议兼容性上两家都极具适应力，但产品配置结构截然不同：极连云以超低 ¥9.9/60GB 月付切入并覆盖到 200GB；而灵动云月付起步为 ¥20/100GB 往上至 ¥50/300GB，并且额外配有 ¥99 全年总量包与 ¥199/150GB 不限时买断流量包。"
+        },
+        {
+          "question": "购买灵动云“年付 70GB/年（¥99）”时，为什么一定要看清不是按月送 70GB？",
+          "answer": "因为 70GB 是一整年共 365 天内的全部共享流量配额（单 GB 约 ¥1.414），绝非每月清空重新发放 70GB。如果每月都需要稳定上百 GB，请选择 ¥20 月付或对照环球梯按月重置 60GB 的 ¥96 学生年付套餐，以免误买后几周耗尽全年额度。"
+        },
+        {
+          "question": "灵动云的一次性不限时流量包 150GB（¥199）在性价比上有哪些横向优势？",
+          "answer": "按每 GB 单价比较，灵动云 ¥199/150GB 折合约 ¥1.327/GB，在 150GB 左右容量的不限时买断市场中比暮光加速（¥219/150GB）少出 ¥20，对于长期寻求双协议（Trojan+VLESS）冷备容灾的跨端玩家很有实用价值。"
+        },
+        {
+          "question": "如果手头的老旧安卓平板无法升级新版 v2rayNG，灵动云的 Trojan 节点能帮上忙吗？",
+          "answer": "能明显降低兼容性踩坑概率。部分停留在早期安卓系统版本的设备或旧路由器插件对复杂新协议字段支持不全，而 Trojan 协议沿用成熟的标准 TLS 加密框架，绝大多数旧版客户端皆能顺畅识别握手上网。"
+        },
+        {
+          "question": "为什么灵动云当前的资料卡片显示“暂无公开优惠码”，站外旧贴却出现过其他码？",
+          "answer": "站外零星页面往往滞后沿用早期已停止生效的过期档案信息。节点测试2027 坚持以当期核校无误的参数表为准，灵动云现行版本已取消对应旧口令（标记 null），请直接依官网面板实显价格核算即可。"
+        },
+        {
+          "question": "灵动云直达链接 eascaa.lingdongyunttt.homes 携带的邀请码 RpGCuoDH 需要注意什么？",
+          "answer": "邀请后缀 RpGCuoDH 共八位字符，其中第 1、3、4、7、8 位均为大写字母（R、G、C、D、H），第 2、5、6 位为小写字母（p、u、o）。由于推广识别对路由参数拼写要求严格，建议通过本站直达按钮点击访问，防止手敲大小写错漏。"
+        },
+        {
+          "question": "在灵动云月付 100GB（¥20）测试晚高峰时，分别跑 VLESS 和 Trojan 节点会有体感区别吗？",
+          "answer": "从加解密计算耗时看，现代硬件下两者差距极微，但在部分对特定协议特征敏感的地方宽带网络下，两种协议握手成功率与丢包稳定性可能呈现细微差异。使用支持双协议的软件各自执行一次 204 URL-Test 对比，就能直观选出当地最优协议。"
+        },
+        {
+          "question": "灵动云进阶 300GB（¥50）对比第 1 名环球梯环球畅游 280GB（¥39）哪个适合日常主力？",
+          "answer": "从账面流量密度看，环球梯畅游 ¥39 给 280GB（约 ¥0.139/GB），而灵动云进阶 ¥50 给 300GB（约 ¥0.167/GB）。倘若不刚性依赖 Trojan 协议兼容，第 1 名环球梯在单 GB 支出与 HQ66 优惠配合上显然更具账面优势。"
+        },
+        {
+          "question": "用灵动云 150GB 买断包搭配 OpenWrt 旁路由充当家庭紧急备线，该如何防误耗？",
+          "answer": "在 OpenWrt OpenClash 插件中不要把灵动云直接设为默认全屋主节点，可以把它放在“主线路离线故障转移（Fallback）”策略组的第二顺位，并且对全屋电视、游戏主机屏蔽高消耗流量，仅在主线故障时瞬时接管网页工作流。"
+        },
+        {
+          "question": "如果在灵动云官网购买时发现部分节点后缀标了国家与专线倍乘系数，该如何计算余量？",
+          "answer": "假设您购买的是 100GB 月付，连接到标明 `2x` 的特定地区落地节点观看了 10GB 高清视频，面板后台会按实际消耗的二倍即 20GB 扣除。使用本站顶部“单 GB 与倍率算价器”输入对应平均乘数，就能在选型前精准推算出真实可承接小时数。"
+        }
+      ]
+    },
+    {
+      "slug": "guangnianti",
+      "name": "光年梯",
+      "rank": 18,
+      "rankRule": "persisted_random_10_to_20",
+      "officialUrl": null,
+      "affiliateEnabled": true,
+      "affiliateUrl": "https://gnt001.gntvipaff.cc/#/?code=PQhPFDhO",
+      "inviteCode": "PQhPFDhO",
+      "couponCode": "GNT80",
+      "lineType": "IEPL 专线",
+      "protocols": [
+        "VLESS"
+      ],
+      "positioningTag": "第 10–20 锁定分组（第 18 席）· ¥18 起步加 ¥89 年付 IEPL 专线",
+      "summary": "光年梯在本站第 10–20 随机分组中持久化锁定为第 18 名，采用 IEPL 专线与 VLESS 协议并按照近期校核基准完成全系方案与有效联盟入口录库。三档方案覆盖入门月付 110GB（¥18）、晋级 220GB（¥34）与年付 50GB/月（¥89），支持优惠码 GNT80。",
+      "highlights": [
+        "入门月付仅 ¥18 即提供 110GB（单 GB 约 ¥0.164），在 ¥20 元档以下入门性价比突出。",
+        "核对确认当前渠道地址有效，完整留存直连网址 gnt001.gntvipaff.cc/#/?code=PQhPFDhO 与全大写优惠码 GNT80。",
+        "同步提供晋级 220GB（¥34）月付及 ¥89/年（每月重计 50GB）低价年付方案。"
+      ],
+      "suitableScenarios": [
+        "期望用 ¥18 低月租起步体验 IEPL 专线 110GB 流量的入门用户",
+        "预算在 ¥90 以内寻求按月 50GB 轻量保活的长期办公用户",
+        "月度流量消费稳定在 110GB–220GB 之间的单人多端使用场景"
+      ],
+      "cautionBoundaries": [
+        "光年梯年付 ¥89 对应每月重计 50GB（全年 600GB），略低于常见 60GB/月档位，选购时注意容量匹配。",
+        "优惠码 GNT80 与邀请码 PQhPFDhO 均为大小写敏感字符（末尾字母为大写 O），请勿误输成数字零。"
+      ],
+      "referenceAsOf": "2026-12",
+      "plans": [
+        {
+          "id": "gnt-m-18",
+          "name": "入门月付 110GB",
+          "billingType": "monthly",
+          "priceCny": 18,
+          "trafficGb": 110,
+          "resetCycle": "按月顺延计费 · 分期核定 110GB",
+          "unitPriceNote": "约 ¥0.164/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "gnt-m-34",
+          "name": "晋级 220GB",
+          "billingType": "monthly",
+          "priceCny": 34,
+          "trafficGb": 220,
+          "resetCycle": "按月顺延计费 · 分期核定 220GB",
+          "unitPriceNote": "约 ¥0.155/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "gnt-a-89",
+          "name": "年付 50GB/月",
+          "billingType": "annual",
+          "priceCny": 89,
+          "trafficGb": 50,
+          "resetCycle": "按年订阅计费 · 逐月重置 50GB（全年 600GB）",
+          "unitPriceNote": "折合 ¥7.42/月（约 ¥0.148/GB）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "光年梯入门月付 ¥18/110GB 和第 1 名环球梯轻享 ¥19/110GB 在参数上有多接近？",
+          "answer": "这两款入门月付额度完全相同（都是每月重计 110GB），且同样走 IEPL 专线加 VLESS 协议。光年梯账面少 ¥1（约 ¥0.164/GB），而环球梯享有永久第 1 名主推保障、优惠码 HQ66 及最高上延至 1200GB 与不限时备用包的全系列生态。"
+        },
+        {
+          "question": "填写光年梯推广地址与优惠码 GNT80 时，末尾究竟是数字零还是大写字母 O？",
+          "answer": "请分清两处易混位置：推广邀请码 PQhPFDhO 末尾是大写字母 O（OSCAR），并非数字 0；而公开优惠码 GNT80 则是全大写字母 GNT 加上数字 80（八十）。直接点击本站卡片复制或跳转就能完全避开手写拼错。"
+        },
+        {
+          "question": "光年梯年付 ¥89 的 50GB/月和第 14 名梯子云年付 ¥89 的 60GB/月该怎么对照？",
+          "answer": "同样支付 ¥89 年费，梯子云归档每月额度为 60GB（全年 720GB），光年梯每月额度为 50GB（全年 600GB）。不过两家的底层线路接入机房不同（光年梯主打纯 IEPL 专线，梯子云为 IEPL/IPLC 组合），先各自用单月入门档测过本地路由更稳妥。"
+        },
+        {
+          "question": "光年梯晋级 220GB（¥34）跟入门 110GB（¥18）比起来单价划算多少？",
+          "answer": "从单月预算看，晋级版预算略微低于两倍入门价（¥34 对比 ¥36），同时把可用流量精准翻倍到 220GB，使单 GB 成本从 ¥0.164 小幅降到 ¥0.155。适合每月稳定超出 110GB 但用不到 300GB 的常规个人开发者。"
+        },
+        {
+          "question": "光年梯在早年部分网络列表里排位曾很靠前，为什么在本站固定在第 18 位？",
+          "answer": "按照现行全站统一最高红线规则，前九名固定席位及 4–6 轮候名录均已永久明确，包括光年梯在内的第 10–20 名品牌全部在建站初始化阶段完成一次随机排序并写入持久化锁定清单，不再沿用早年早已废止的旧排位快照。"
+        },
+        {
+          "question": "用 Windows 端 Clash Verge Rev 导入光年梯订阅测试时，如何确认自己连接的是真 IEPL 节点？",
+          "answer": "在本地节点测试环节，用户可重点结合两项参考维度：一是通过路由追踪观察首跳国内入口城域网延时是否平直；二是在晚 20:30–22:30 进行持续 3 分钟的 HTTP 204 URL-Test，查看延迟极差波动与是否频繁出现连续超时断连。"
+        },
+        {
+          "question": "光年梯有没有收录一次性买断不清零流量包给低频出差用户备用？",
+          "answer": "依据 近期核对台账，光年梯现行三档产品专注标准月付与年付重计模式，暂未包含一次性买断不清零包。若有明确的不限时封存备援需要，可同屏查看第 1 名环球梯 ¥39/30GB 备用包或第 2 名大佬云 ¥99/78GB 随心包。"
+        },
+        {
+          "question": "访问 gnt001.gntvipaff.cc 完成光年梯注册后，在多设备安装客户端有什么账号安全建议？",
+          "answer": "强烈建议为机场面板注册生成一套独立的高强度随机密码，并开启独立邮箱收件，绝不要把主力常用个人银行或社交密码复用在任何第三方发卡平台；导入订阅链接时亦切勿将含 Token 的订阅网址截图分享至公开社群。"
+        },
+        {
+          "question": "如果每月只需看少量技术文档，选光年梯 ¥18/110GB 会不会太浪费？",
+          "answer": "如果每月总消耗通常在 30GB 到 50GB 上下，光年梯 ¥89/年（折合月均 ¥7.42 且每月配额 50GB）在长周期月均账面上明显比每月掏 ¥18 更轻便。仍建议先花 ¥18 试用一个月核实自己宽带适配情况，满意再换年付。"
+        },
+        {
+          "question": "在光年梯下单页输入优惠码 GNT80 如果遇到年付特惠无法叠加怎么理解？",
+          "answer": "多数品牌针对本身折价较大的年度包会设置不可叠加通用促销码的结算机制，因此 GNT80 主要用于在购买正价入门月付 110GB 或晋级 220GB 时校验抵扣。最终能否享受折减请以购物车页面实时计算结果为准。"
+        }
+      ]
+    },
+    {
+      "slug": "kexinyun",
+      "name": "可信云",
+      "rank": 19,
+      "rankRule": "persisted_random_10_to_20",
+      "officialUrl": null,
+      "affiliateEnabled": true,
+      "affiliateUrl": "https://everett7623.kosingaff.com/#/?code=sFKkfEYs",
+      "inviteCode": "sFKkfEYs",
+      "couponCode": "kxy80",
+      "lineType": "IPLC / IEPL 专线",
+      "protocols": [
+        "VLESS"
+      ],
+      "positioningTag": "第 10–20 锁定分组（第 19 席）· 双档规整 + 优惠码 kxy80",
+      "summary": "可信云在本站第 10–20 随机分组中持久化锁定为第 19 名，依据站点公开核对档案完成全部资费与通道参数录库并启用推荐直达按钮。配置 IPLC/IEPL 混合专线及 VLESS 协议，设基础版 150GB 月付（¥25）与年费礼包 60GB/月（¥96），优惠码 kxy80。",
+      "highlights": [
+        "据实校验直连通道并完整保留推广网址 everett7623.kosingaff.com/#/?code=sFKkfEYs 与优惠码 kxy80。",
+        "采用轻简双档设计（¥25/150GB 月付 + ¥96 年付 60GB/月），选购界面无冗余干扰项。",
+        "搭载 IPLC/IEPL 双专线结构配合 VLESS 协议，适配全平台 Mihomo 与 sing-box 主流客户端。"
+      ],
+      "suitableScenarios": [
+        "偏好精简两档定价体系、月需 150GB 常规流量的个人使用者",
+        "寻找百元内按月重置 60GB 年付保活渠道的常规科研与办公人群",
+        "需要多款 IPLC/IEPL 品牌做 1v1 参数横向核对的用户"
+      ],
+      "cautionBoundaries": [
+        "现有归档仅包含 150GB 月付及 60GB/月年付两档，未覆盖 400GB 以上月度重度方案。",
+        "优惠码 kxy80 与邀请后缀 sFKkfEYs 请保持精确拼写与大小写区分，避免误填导致无效。"
+      ],
+      "referenceAsOf": "2026-12",
+      "plans": [
+        {
+          "id": "kxy-m-25",
+          "name": "基础版 150GB",
+          "billingType": "monthly",
+          "priceCny": 25,
+          "trafficGb": 150,
+          "resetCycle": "按月顺延计费 · 分期核定 150GB",
+          "unitPriceNote": "约 ¥0.167/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "kxy-a-96",
+          "name": "年费礼包 60GB/月",
+          "billingType": "annual",
+          "priceCny": 96,
+          "trafficGb": 60,
+          "resetCycle": "按年订阅计费 · 逐月重置 60GB（全年 720GB）",
+          "unitPriceNote": "折合 ¥8.00/月（约 ¥0.133/GB）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "可信云基础版 150GB（¥25）与年费礼包 60GB/月（¥96）分别适用哪种用网习惯？",
+          "answer": "如果平时经常拉取开发包、浏览多图文档或适度观看境外教学视频，每月流量落到 100–150GB 区间，直接选用 ¥25 基础版最稳妥；如果仅以查资料、邮件沟通与轻度文本检索为主，每月用不到 60GB，则可对比折合月均 ¥8.00 的年费礼包。"
+        },
+        {
+          "question": "可信云的推广链接与优惠码 kxy80 当前是否已经按最新台账同步恢复生效？",
+          "answer": "是的。节点测试2027 严格依照本站核心建档标准与多轮校验记录，完整保留可信云合规划参网址 https://everett7623.kosingaff.com/#/?code=sFKkfEYs 及公开优惠码 kxy80，各项关键字符与参数均经过逐位核查。"
+        },
+        {
+          "question": "可信云的基础版（¥25/150GB）和第 3 名云界线（¥22/150GB）在账面上有哪些异同？",
+          "answer": "两者都是精简的两档结构（一个月付 150GB 加一个 ¥96 年付 60GB/月），同样运行 VLESS 协议；主要差距在于云界线标价 ¥22 略低 ¥3 且永久固定在排行榜第 3 名，而可信云带有 IPLC/IEPL 双线标注与折扣码 kxy80 可供结算尝试。"
+        },
+        {
+          "question": "输入可信云优惠口令 kxy80 时，怎么保证格式和适用期准确无误？",
+          "answer": "口令 kxy80 为全小写“可信云”首字母 kxy 拼接数字 80，建议直接点击本站卡片中的“复制优惠码”并在结算页粘贴验证。因活动周期与年费礼包适用规则可能动态微调，实际折后价格一律以可信云支付框实显数字为准。"
+        },
+        {
+          "question": "如何在 iOS 端 Shadowrocket 上正确测试可信云 IPLC/IEPL 节点的真实可用度？",
+          "answer": "打开 Shadowrocket 右上角进入全局设置，将“延迟测试方法”由基础 TCP 改为“CONNECT”或“URL-Test”，测试目标 URL 设为标准 204 检测路径。在晚高峰时段实测连续打开几个工作常用域名，以此检验隧道传输质量而非看一眼绿色数字就下结论。"
+        },
+        {
+          "question": "可信云邀请码 sFKkfEYs 的大小写排列顺序该如何快速复核？",
+          "answer": "完整八位参数拼写依次为：小写 s、大写 FK、小写 kf、大写 EY、小写 s。因为单页面板后端在捕捉推广来源时要求字符完全一致，请直接借助页面跳转按钮打开官网页面。"
+        },
+        {
+          "question": "对于同时需要多个独立海外环境做跨境电商后台管理的团队，可信云怎么配合策略组？",
+          "answer": "无论使用哪家品牌，多店铺运维最忌讳节点随着自动测速频繁跨国家跳变。建议在客户端内为每个店铺配置文件手动绑定单一固定地域节点（比如锁定新加坡或美国指定出口），且借助独立浏览器隔离容器分别运行，防范登录环境关联风控。"
+        },
+        {
+          "question": "可信云有没有收录像环球梯那样的 600GB 或 1200GB 大容量月付方案？",
+          "answer": "在本轮校对记录中可信云主打轻简双档，最高单月容量上限就是基础版 150GB。若您的月度需求常年保持在 300GB、600GB 甚至 1TB 以上，建议在 1v1 对比台中优先挑选第 1 名环球梯尊享/极客档或第 2 名大佬云御云档。"
+        },
+        {
+          "question": "为什么节点测试2027 会把可信云与前面十几家品牌一起统一放在 20 强榜单里面？",
+          "answer": "这 20 家机场均源自用户审定后的现役核心权威名录，各自具有真实可追溯的推广入口与套餐参考口径，并与早期 23 家历史快照名单中的五家退出品牌保持严格边界，便于读者在一个洁净的 20 家核心池中完成横向对比。"
+        },
+        {
+          "question": "订阅更新失败或本地提示找不到可用节点时，使用可信云的排查先后顺序是什么？",
+          "answer": "先检查自己购买的套餐当前是否还处于有效账期或剩余流量尚未归零；其次断开已有冲突的老旧代理软件，用浏览器直接打开订阅前段域名确认能正常响应；最后在面板后台执行一次“重置订阅链接”并在客户端重新拉取导入即可。"
+        }
+      ]
+    },
+    {
+      "slug": "langwang",
+      "name": "浪网",
+      "rank": 20,
+      "rankRule": "persisted_random_10_to_20",
+      "officialUrl": null,
+      "affiliateEnabled": true,
+      "affiliateUrl": "https://nasitj.wavenetttt.sbs/#/?code=eX0eW9FH",
+      "inviteCode": "eX0eW9FH",
+      "couponCode": null,
+      "lineType": "BGP 多线 / 专线出口",
+      "protocols": [
+        "VLESS",
+        "Trojan"
+      ],
+      "positioningTag": "第 10–20 锁定分组（第 20 席）· BGP多线加双协议全周期覆盖",
+      "summary": "浪网在本站第 10–20 随机分组中持久化锁定为第 20 名，依据本站近期校对完成的资料库完整录入套餐数据与合规划参通道。特点为 BGP 多线与专线出口结合，且原生支持 VLESS 与 Trojan 双协议栈，覆盖 ¥30/150GB、¥70/400GB 月付、¥119 年付 80GB/月及 ¥239 买断 180GB 包。",
+      "highlights": [
+        "拥有 BGP 多线与专线出口结合架构，且支持 VLESS + Trojan 双加密传输协议。",
+        "四档完整涵盖月付（150GB/400GB）、月均 80GB 高配年付（¥119/年，全年 960GB）以及 180GB 买断不限时包。",
+        "严格核准直连推广地址并保留原参通道 nasitj.wavenetttt.sbs/#/?code=eX0eW9FH 与准确无折扣码状态。"
+      ],
+      "suitableScenarios": [
+        "看重 BGP 多线三网适配及双协议跨客户端兼容性的用户",
+        "需要月均 80GB 高配年付方案（全年 960GB，单 GB 约 ¥0.124）的中度长期用户",
+        "寻找 180GB 大容量不限时买断备用包的出差与外贸人群"
+      ],
+      "cautionBoundaries": [
+        "月付起步 ¥30/150GB 门槛略高于全站 ¥18–¥25 主流线，试错前期建议结合自身宽带需求综合比价。",
+        "本轮核准记录暂未查见浪网公开通用优惠码，且邀请码 eX0eW9FH 中的 0、9 为数字。"
+      ],
+      "referenceAsOf": "2026-12",
+      "plans": [
+        {
+          "id": "lw-m-30",
+          "name": "月付 150GB",
+          "billingType": "monthly",
+          "priceCny": 30,
+          "trafficGb": 150,
+          "resetCycle": "按月顺延计费 · 分期核定 150GB",
+          "unitPriceNote": "约 ¥0.200/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "lw-m-70",
+          "name": "进阶 400GB",
+          "billingType": "monthly",
+          "priceCny": 70,
+          "trafficGb": 400,
+          "resetCycle": "按月顺延计费 · 分期核定 400GB",
+          "unitPriceNote": "约 ¥0.175/GB",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "lw-a-119",
+          "name": "年付标准 80GB/月",
+          "billingType": "annual",
+          "priceCny": 119,
+          "trafficGb": 80,
+          "resetCycle": "按年订阅计费 · 逐月重置 80GB（全年 960GB）",
+          "unitPriceNote": "折合 ¥9.92/月（约 ¥0.124/GB）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        },
+        {
+          "id": "lw-ot-239",
+          "name": "一次性不限时流量包 180GB",
+          "billingType": "onetime",
+          "priceCny": 239,
+          "trafficGb": 180,
+          "resetCycle": "不限时定量包 · 用完为止",
+          "unitPriceNote": "约 ¥1.328/GB（大额长期买断备选）",
+          "status": "reference_archived",
+          "sourceRef": "现行校对台账"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "浪网在二十强名录排在末尾，它所标注的 BGP 多线及专线出口有什么技术特色？",
+          "answer": "比起单打一标注单一传输物理通道的品牌，境内入口部署多网智能广播路由能够在本地接驳处主动协调三大运营商跨网互联阻塞，后续出口段再顺着私有专线穿出海外，很契合家中千兆宽带跟户外蜂窝信号轮换上线的移动场景。"
+        },
+        {
+          "question": "浪网“年付标准 80GB/月（¥119）”和常规 ¥96（60GB/月）年付包哪个单 GB 更低？",
+          "answer": "浪网年付虽标价 ¥119，但每月重置流量高达 80GB，全年合计 960GB，摊薄下来每 GB 成本约为 ¥0.124；相比常见 ¥96/60GB（全年 720GB，约 ¥0.133/GB）单 GB 反而略低，同时提供了更高的月度用量天花板。"
+        },
+        {
+          "question": "浪网同时支持的 VLESS 和 Trojan 协议，桌端与旧设备各优先挑哪种？",
+          "answer": "微软桌面电脑与 Mac 系统装好 Clash Verge Rev、FlClash 或者 v2rayN 7.x 后两种协议皆通，首选尝鲜 VLESS 往往能够减省少许算力负担；万一碰到早期路由器固件插件或年代偏久的苹果机器连接异常，随时点开 Trojan 备用节点照常顶上。"
+        },
+        {
+          "question": "浪网一百八十吉不限时定量包标价两百三十九元，放在储备档里水准如何？",
+          "answer": "按单吉均摊约合 ¥1.328/GB，容量介于大佬云 ¥199/160GB 与环球梯 ¥299/400GB 中间地带。假如特别需要兼容双协议并且看上整百八量池备存，可以放入候选列表对照；若预算多挪出一小步到两百九十九元，环球梯灵活包单容量即翻升到四百吉，均价反而骤减到约七角五分钱每G。"
+        },
+        {
+          "question": "浪网入门月付 150GB 标价 ¥30，为什么比第 3 名云界线的 150GB（¥22）高出 ¥8？",
+          "answer": "各品牌在定价体系里反映的接入机房成本与产品组合不同：浪网配备了 BGP 多线融合及 VLESS/Trojan 双协议栈维护开销，且下探包含年付 80GB/月和 180GB 买断包；若纯粹以 ¥20 级标准月付对比，排位靠前的环球梯、大佬云与云界线性价比更直观。"
+        },
+        {
+          "question": "打开浪网直连入口 nasitj.wavenetttt.sbs 时携带的邀请后缀应该怎么核对？",
+          "answer": "请顺次校验八位追踪标识 eX0eW9FH：小写字母 e、大写 X、阿拉伯数字零、小写字母 e、大写 W、数字九以及大写 FH。注册跳页务必留存完整后缀片段与区分大小写字符，直接由档案页按钮直转稳妥无误。"
+        },
+        {
+          "question": "为什么节点测试2027 档案中没有列出浪网的公共折扣码？",
+          "answer": "按照本站最新一轮核准记录，浪网现行档案未收录通用有效优惠口令（明确标识为 null）。本站拒绝沿用站外流传的早期旧码或自行编造虚假折扣信息，确保页面每一项商业数据有源可查。"
+        },
+        {
+          "question": "如想靠浪网四百吉进阶月卡做高负载稳态检测，怎样布设样本才合理？",
+          "answer": "操作之前关停后台云盘大容量同步与视频缓存进程，采用单台有线连接桌面机器，持续三晚在夜间八点半到十点半这个拥塞窗口下针对固定港日节点采样五回 URL 连通回显并测试单路文档拉速，远胜过半夜凌晨图快抢跑测出来的幻觉峰值。"
+        },
+        {
+          "question": "在 Surge 或 Quantumult X 导入浪网配置后，怎样消除局部域名绕错流？",
+          "answer": "假如规则分派词库久未同步，刚刚诞生的新站静态资源或境外影音切片极容易跌进默认兜底路线造成丢流掉速。每隔数周点一下规则库更新检查并厘清境外加密查询上下游配比，即能保住月包定额不被杂项无辜消耗。"
+        },
+        {
+          "question": "浪网目前坐落在第二十名末尾，日后新出超低门槛档位会重新上调位次吗？",
+          "answer": "本站前端顺序遵照建站定型时写进锁定文件的不可变规则执行：前九名由首席三家、四至六号轮候组连带七八九席永久占稳，末尾十一家一旦完成排位记录亦同样锁存不动。今后品牌改动套餐价格本站只会原样同步最新数字，不擅自更改排位表。"
+        }
+      ]
+    }
+  ]
+}

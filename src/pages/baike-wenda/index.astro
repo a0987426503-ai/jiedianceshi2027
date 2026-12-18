@@ -1,0 +1,118 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import { ALL_BRANDS, ARTICLES_PUBLISHED, HOME_FAQS, SITE_STATS } from '../../data/ssot';
+
+const combinedFaqs = [
+  ...HOME_FAQS.map((item, idx) => ({
+    source: '站点核心规则',
+    slug: 'home',
+    href: '/',
+    id: `home-${idx + 1}`,
+    question: item.question,
+    answer: item.answer,
+  })),
+  ...ALL_BRANDS.flatMap((brand) =>
+    brand.faqs.map((item, idx) => ({
+      source: `#${brand.rank} ${brand.name}`,
+      slug: brand.slug,
+      href: `/jichang-kucun/${brand.slug}/`,
+      id: `${brand.slug}-${idx + 1}`,
+      question: item.question,
+      answer: item.answer,
+    }))
+  ),
+];
+
+const faqHubSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: combinedFaqs.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
+---
+
+<LabShell
+  title={`全站FAQ百科问答中心：${combinedFaqs.length}条核心库FAQ与${ARTICLES_PUBLISHED.length * 10}条长文FAQ索引｜节点测试2027`}
+  description={`汇总节点测试2027首页10问、20家核心机场各自10条专属问答以及已刊出长文随附问答索引，全站累计收录${SITE_STATS.totalFaqCount}条可检索独立FAQ解答。`}
+  canonicalPath="/baike-wenda/"
+>
+  <Breadcrumbs items={[{ label: 'FAQ 问答中心', href: '/baike-wenda/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">全库直解问答总览（全站累计 {SITE_STATS.totalFaqCount} 组独立 FAQ）</h1>
+    <p class="jdcs-lead">
+      本页直接展开核心品牌与站规共计 {combinedFaqs.length} 条问答，并汇总链接已发布的 {ARTICLES_PUBLISHED.length} 篇专题长文专属十问（{ARTICLES_PUBLISHED.length * 10} 条）；全部问答答案均不少于 50 汉字且与结构化数据逐条对齐。
+    </p>
+  </header>
+
+  {ARTICLES_PUBLISHED.length > 0 && (
+    <section class="jdcs-sheet" style="margin-bottom: 1.5rem;" aria-label="已发布长文配套十问直达目录">
+      <h2 class="jdcs-h2" style="font-size: 1.15rem;">已上线深度指南专属 FAQ 入口（{ARTICLES_PUBLISHED.length} 篇 × 10 问 = {ARTICLES_PUBLISHED.length * 10} 条）</h2>
+      <div class="jdcs-grid jdcs-grid-2" style="gap: 0.45rem 1.25rem; font-size: 0.88rem;">
+        {ARTICLES_PUBLISHED.map((art) => (
+          <div>
+            <a href={`${art.targetUrl}#article-faq-${art.id}`}>#{String(art.id).padStart(2, '0')} {art.title}（10问）</a>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="jdcs-sheet" style="margin-bottom: 1.5rem;">
+    <label for="faq-filter-input" style="display: block; font-weight: 700; margin-bottom: 0.35rem;">按关键词或品牌名实时过滤问答</label>
+    <input
+      id="faq-filter-input"
+      type="search"
+      placeholder="输入关键词，例如：环球梯、HQ66、Flash、不限时、VLESS、Trojan..."
+      class="jdcs-field"
+    />
+    <p id="faq-match-count" style="margin: 0.55rem 0 0; font-size: 0.85rem; color: var(--jdcs-ink-dim);">
+      当前展示全部 {combinedFaqs.length} 条问答
+    </p>
+  </section>
+
+  <section class="jdcs-faq-list" id="faq-hub-list" aria-label="全站问答列表">
+    {combinedFaqs.map((item, idx) => (
+      <article class="jdcs-faq-card" data-faq-text={`${item.source} ${item.question} ${item.answer}`.toLowerCase()}>
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.45rem; flex-wrap: wrap;">
+          <span class="jdcs-tag jdcs-tag-cobalt">{item.source}</span>
+          <a href={item.href} style="font-size: 0.82rem; font-weight: 700;">查看出处档案 →</a>
+        </div>
+        <h2 class="jdcs-faq-q">Q{idx + 1}. {item.question}</h2>
+        <p class="jdcs-faq-reply">{item.answer}</p>
+      </article>
+    ))}
+  </section>
+
+  <JsonLd data={faqHubSchema} />
+
+  <script is:inline>
+    (function () {
+      var input = document.getElementById('faq-filter-input');
+      var list = document.getElementById('faq-hub-list');
+      var counter = document.getElementById('faq-match-count');
+      if (!(input instanceof HTMLInputElement) || !list || !counter) return;
+      var cards = Array.prototype.slice.call(list.querySelectorAll('.jdcs-faq-card'));
+
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        var visible = 0;
+        cards.forEach(function (card) {
+          var hay = card.getAttribute('data-faq-text') || '';
+          var hit = !q || hay.indexOf(q) !== -1;
+          card.style.display = hit ? '' : 'none';
+          if (hit) visible++;
+        });
+        counter.textContent = q ? '匹配到 ' + visible + ' 条相关问答' : '当前展示全部 ' + cards.length + ' 条问答';
+      });
+    })();
+  </script>
+</LabShell>

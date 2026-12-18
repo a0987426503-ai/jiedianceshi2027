@@ -1,0 +1,307 @@
+---
+import LabShell from '../layouts/LabShell.astro';
+import BrandCard from '../components/BrandCard.astro';
+import DisclosureNote from '../components/DisclosureNote.astro';
+import FaqBlock from '../components/FaqBlock.astro';
+import { SITE_META, TOPIC_PILLARS } from '../data/site';
+import { TESTING_DIMENSIONS } from '../data/knowledge-base';
+import {
+  ALL_BRANDS,
+  ARTICLES_PLAN,
+  ARTICLES_PUBLISHED,
+  HOME_FAQS,
+  HUANQIUTI_BRAND,
+  HUANQIUTI_SSOT,
+  SITE_STATS,
+} from '../data/ssot';
+
+const webSiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_META.brandName,
+  url: `${SITE_META.siteUrl}/`,
+  description: SITE_META.description,
+  inLanguage: 'zh-CN',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: `${SITE_META.siteUrl}/quanzhan-jiansuo/?q={search_term_string}`,
+    'query-input': 'required name=search_term_string',
+  },
+};
+
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: SITE_META.brandName,
+  url: `${SITE_META.siteUrl}/`,
+  logo: `${SITE_META.siteUrl}/logo.svg`,
+  sameAs: [SITE_META.telegramUrl],
+};
+
+const itemListSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: '2027 核心机场推荐固定榜单',
+  itemListOrder: 'https://schema.org/ItemListOrderAscending',
+  numberOfItems: ALL_BRANDS.length,
+  itemListElement: ALL_BRANDS.map((brand) => ({
+    '@type': 'ListItem',
+    position: brand.rank,
+    name: brand.name,
+    url: `${SITE_META.siteUrl}/jichang-kucun/${brand.slug}/`,
+  })),
+};
+
+const batchCounts = {
+  b1: ARTICLES_PLAN.filter((p) => p.batch === 'TASK 02-01').length,
+  b2: ARTICLES_PLAN.filter((p) => p.batch === 'TASK 02-02').length,
+  b3: ARTICLES_PLAN.filter((p) => p.batch === 'TASK 02-03').length,
+  b4: ARTICLES_PLAN.filter((p) => p.batch === 'TASK 02-04').length,
+};
+---
+
+<LabShell
+  title="节点测试2027｜机场品牌推荐榜单、20家SSOT档案与节点自测方法论"
+  description="节点测试2027（jiedianceshi2027.homes）聚焦2027机场推荐与评测决策，提供环球梯第1名权威10档SSOT、20家核心机场固定顺位、78档参考套餐对比、可复现节点测试口径及客户端适配指南。"
+  canonicalPath="/"
+  schemas={[webSiteSchema, orgSchema, itemListSchema]}
+>
+  <!-- 1. 非对称分离式实验室主抬头（左：核心定位与检索；右：第1名环球梯主推席位） -->
+  <section class="jdcs-masthead" aria-label="核心定位与第1名主推总览">
+    <div class="jdcs-sheet jdcs-sheet-accent" style="display: flex; flex-direction: column; justify-content: space-between;">
+      <div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.75rem;">
+          <span class="jdcs-tag jdcs-tag-cobalt">机场品牌横向库</span>
+          <span class="jdcs-tag jdcs-tag-pine">本地实验校准规程</span>
+          <span class="jdcs-tag jdcs-tabular">现役台账定稿</span>
+        </div>
+        <h1 class="jdcs-h1">节点测试2027：现役二十强机场台账与个人宽带实验站</h1>
+        <div class="jdcs-answer-box">
+          <strong>站点核心主张：</strong>
+          站点围绕<strong>机场品牌甄选、全周期资费拆解以及家用宽带排障教研</strong>并行展开，长期把<strong>环球梯设为首席核心主推厂牌</strong>（轻享月包 ¥19 配 110GB、学年包 ¥96 每年、结算口令 <code>HQ66</code>）。测试栏全部服务于引导读友亲手在自家宽带上查错对照，决不编造来历不明的带宽数字或延迟截图。
+        </div>
+      </div>
+
+      <div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; margin-bottom: 1rem;">
+          <a href="/ceshi-bang/" class="jdcs-btn-primary">查阅二十强总序列表</a>
+          <a href="/pinpai-pk/" class="jdcs-btn-secondary">打开双品牌并排工作台</a>
+          <a href="/danwei-suanjia/" class="jdcs-btn-secondary">启动每G倍率测算工具</a>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 0.6rem; padding-top: 0.85rem; border-top: 1px solid var(--jdcs-rule); font-size: 0.84rem;">
+          <div>
+            <div style="color: var(--jdcs-ink-dim);">现役建档厂牌</div>
+            <strong class="jdcs-tabular" style="font-size: 1.08rem;">{SITE_STATS.brandCount} 家</strong>
+          </div>
+          <div>
+            <div style="color: var(--jdcs-ink-dim);">在库核定品目</div>
+            <strong class="jdcs-tabular" style="font-size: 1.08rem;">{SITE_STATS.planCount} 项</strong>
+          </div>
+          <div>
+            <div style="color: var(--jdcs-ink-dim);">实战直解问答</div>
+            <strong class="jdcs-tabular" style="font-size: 1.08rem;">{SITE_STATS.totalFaqCount} 组</strong>
+          </div>
+          <div>
+            <div style="color: var(--jdcs-ink-dim);">深拓题库储备</div>
+            <strong class="jdcs-tabular" style="font-size: 1.08rem;">{SITE_STATS.plannedArticleCount} 题已落档</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="jdcs-sheet jdcs-sheet-rank1" aria-label="榜首环球梯主推概览">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.65rem;">
+        <span class="jdcs-tag jdcs-tag-crimson jdcs-tabular">榜首常设 · 首席推荐席位</span>
+        <span class="jdcs-tag jdcs-tag-pine">{HUANQIUTI_SSOT.lineType}</span>
+      </div>
+      <h2 class="jdcs-h2" style="margin-bottom: 0.35rem;">{HUANQIUTI_BRAND.name}</h2>
+      <p style="margin: 0 0 0.85rem; font-size: 0.9rem; color: var(--jdcs-ink-soft);">
+        全站重点推荐厂牌。在售十项组合统一锁定于核心基准库中，覆盖月度循环（110GB 起至 1200GB）、学年专享与四款不按月清零储值包，无缝契合 {HUANQIUTI_SSOT.protocols.join('/')}。
+      </p>
+
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem; margin-bottom: 0.85rem;">
+        <div style="background: var(--jdcs-well); padding: 0.65rem; border-radius: var(--jdcs-rad-xs);">
+          <div style="font-size: 0.76rem; color: var(--jdcs-ink-dim);">轻享起步门槛</div>
+          <strong class="jdcs-tabular" style="font-size: 1.05rem; color: var(--jdcs-crimson);">¥{HUANQIUTI_SSOT.lowestMonthlyPriceCny} / {HUANQIUTI_SSOT.lowestMonthlyTrafficGb}GB</strong>
+        </div>
+        <div style="background: var(--jdcs-well); padding: 0.65rem; border-radius: var(--jdcs-rad-xs);">
+          <div style="font-size: 0.76rem; color: var(--jdcs-ink-dim);">学年按月配额包</div>
+          <strong class="jdcs-tabular" style="font-size: 1.05rem; color: var(--jdcs-cobalt);">¥{HUANQIUTI_SSOT.studentAnnualPriceCny} / {HUANQIUTI_SSOT.studentMonthlyQuotaGb}GB·月</strong>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem;">
+        <a
+          href={HUANQIUTI_SSOT.affiliateUrl}
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+          class="jdcs-btn-primary"
+          style="flex: 1 1 160px;"
+        >
+          进入环球梯联盟注册页
+        </a>
+        <button type="button" class="jdcs-btn-copy" data-copy-text={HUANQIUTI_SSOT.couponCode}>
+          拷贝口令：{HUANQIUTI_SSOT.couponCode}
+        </button>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.4rem; font-size: 0.82rem; margin-bottom: 0.65rem;">
+        <a href="/huanqiuti-teji/" style="font-weight: 700;">细览环球梯十档特辑 →</a>
+        <a href="/jichang-kucun/huanqiuti/" style="font-weight: 700;">完整厂商页</a>
+      </div>
+      <DisclosureNote compact={true} />
+    </aside>
+  </section>
+
+  <!-- 2. 20 家核心品牌排行榜与交互筛选区 -->
+  <section style="margin-bottom: 2.5rem;" aria-labelledby="board-heading">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 0.75rem; margin-bottom: 1rem;">
+      <div>
+        <h2 id="board-heading" class="jdcs-h2" style="margin-bottom: 0.25rem;">在册二十强机场常设推荐序列表</h2>
+        <p style="margin: 0; font-size: 0.9rem; color: var(--jdcs-ink-soft);">
+          全库执行不可变序位：首位环球梯，二三席大佬云与云界线，四至六席队列封存，七八九席闪跃、极连云与光速云，后段十一席位按建站序锁定。
+        </p>
+      </div>
+      <a href="/ceshi-bang/" class="jdcs-btn-secondary">切至完整对比简表</a>
+    </div>
+
+    <div class="jdcs-filter-row" role="group" aria-label="首页榜单条件筛选">
+      <button type="button" class="jdcs-filter-btn" data-filter-group="all" aria-pressed="true">展示全部 20 席</button>
+      <button type="button" class="jdcs-filter-btn" data-filter-group="monthly" aria-pressed="false">筛出含月结档</button>
+      <button type="button" class="jdcs-filter-btn" data-filter-group="annual" aria-pressed="false">筛出年卡或弹性池</button>
+      <button type="button" class="jdcs-filter-btn" data-filter-group="onetime" aria-pressed="false">筛出不限时定量包</button>
+      <button type="button" class="jdcs-filter-btn" data-filter-group="trojan" aria-pressed="false">含 Trojan 向下兼容</button>
+    </div>
+
+    <div id="home-brand-grid" class="jdcs-grid jdcs-grid-2">
+      {ALL_BRANDS.map((brand) => (
+        <BrandCard brand={brand} />
+      ))}
+    </div>
+  </section>
+
+  <!-- 3. 节点测试方法论与零虚构口径声明 -->
+  <section style="margin-bottom: 2.5rem;" aria-labelledby="methodology-heading">
+    <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem; margin-bottom: 1rem;">
+      <div>
+        <h2 id="methodology-heading" class="jdcs-h2" style="margin-bottom: 0.2rem;">可复现节点测试方法论（严格零虚构实测红线）</h2>
+        <p style="margin: 0; font-size: 0.9rem; color: var(--jdcs-ink-soft);">
+          本站不生成无原始依据的测速数字或伪造截图，而是提供四维度标准化本地自测验证准则，帮读者在个人宽带下客观验证体验。
+        </p>
+      </div>
+      <a href="/ceshi-fangfa/" style="font-weight: 700;">阅读完整测试规范 →</a>
+    </div>
+
+    <div class="jdcs-grid jdcs-grid-2">
+      {TESTING_DIMENSIONS.map((dim) => (
+        <article class="jdcs-sheet">
+          <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.45rem;">
+            <span class="jdcs-tag jdcs-tag-cobalt jdcs-tabular">{dim.code}</span>
+            <h3 class="jdcs-h3" style="margin: 0;">{dim.title}</h3>
+          </div>
+          <p style="margin: 0 0 0.45rem; font-size: 0.88rem; color: var(--jdcs-ink-soft);">
+            <strong>测量对象：</strong>{dim.whatItMeasures}
+          </p>
+          <p style="margin: 0 0 0.45rem; font-size: 0.88rem; color: var(--jdcs-ink-soft);">
+            <strong>常见误区：</strong>{dim.commonPitfall}
+          </p>
+          <p style="margin: 0; font-size: 0.88rem; color: var(--jdcs-pine);">
+            <strong>本地实操：</strong>{dim.howToVerifyLocally}
+          </p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- 4. 三大内容体系与 200 篇规划台账总览 -->
+  <section style="margin-bottom: 2.5rem;" aria-labelledby="blueprint-heading">
+    <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem; margin-bottom: 1rem;">
+      <div>
+        <h2 id="blueprint-heading" class="jdcs-h2" style="margin-bottom: 0.2rem;">四大垂直专栏与分辑内容演进蓝图（200 题储备）</h2>
+        <p style="margin: 0; font-size: 0.9rem; color: var(--jdcs-ink-soft);">
+          全库规划二百篇去重深拓课题：现已正式发布首批 {SITE_STATS.publishedArticleCount} 篇完整指南，余下按二十、一百与六十篇分辑上线。
+        </p>
+      </div>
+      <a href="/ceshi-baogao/" style="font-weight: 700;">阅览二百篇储备蓝图总表 →</a>
+    </div>
+
+    <div class="jdcs-grid jdcs-grid-2" style="margin-bottom: 1rem;">
+      {TOPIC_PILLARS.map((pillar) => (
+        <article class="jdcs-sheet">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.45rem;">
+            <span class="jdcs-tag jdcs-tag-cobalt jdcs-tabular">{pillar.code}</span>
+            <span class="jdcs-tag jdcs-tabular">储备 50 题</span>
+          </div>
+          <h3 class="jdcs-h3">
+            <a href={`/zhuanlan/${pillar.slug}/`} style="color: var(--jdcs-ink);">{pillar.name}</a>
+          </h3>
+          <p style="margin: 0 0 0.65rem; font-size: 0.88rem; color: var(--jdcs-ink-soft);">{pillar.lead}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.35rem;">
+            {pillar.keyMetrics.map((m) => (
+              <span class="jdcs-tag">{m}</span>
+            ))}
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <div class="jdcs-sheet" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 0.75rem; margin-bottom: 1rem;">
+      <div>
+        <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">首轮上线辑次</div>
+        <strong class="jdcs-tabular">已发 {ARTICLES_PUBLISHED.filter((a) => a.batch === 'TASK 02-01').length} / {batchCounts.b1} 篇</strong>
+      </div>
+      <div>
+        <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">次轮上线辑次</div>
+        <strong class="jdcs-tabular">已发 {ARTICLES_PUBLISHED.filter((a) => a.batch === 'TASK 02-02').length} / {batchCounts.b2} 篇</strong>
+      </div>
+      <div>
+        <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">扩充主力辑次</div>
+        <strong class="jdcs-tabular">已发 {ARTICLES_PUBLISHED.filter((a) => a.batch === 'TASK 02-03').length} / {batchCounts.b3} 篇</strong>
+      </div>
+      <div>
+        <div style="font-size: 0.78rem; color: var(--jdcs-ink-dim);">终轮收官辑次</div>
+        <strong class="jdcs-tabular">已发 {ARTICLES_PUBLISHED.filter((a) => a.batch === 'TASK 02-04').length} / {batchCounts.b4} 篇</strong>
+      </div>
+    </div>
+
+    {ARTICLES_PUBLISHED.length > 0 && (
+      <article class="jdcs-sheet jdcs-sheet-accent" aria-label="正式上线深度长文索引">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem;">
+          <h3 class="jdcs-h3" style="margin: 0;">最新上线深度长文索引（{ARTICLES_PUBLISHED.length} 篇已刊出）</h3>
+          <a href="/ceshi-baogao/" style="font-size: 0.86rem; font-weight: 700;">按批次全部查阅 →</a>
+        </div>
+        <div class="jdcs-grid jdcs-grid-2" style="gap: 0.55rem 1.25rem;">
+          {ARTICLES_PUBLISHED.map((art) => (
+            <div style="font-size: 0.9rem;">
+              <span class="jdcs-tag jdcs-tabular" style="margin-right: 0.35rem;">#{String(art.id).padStart(2, '0')}</span>
+              <a href={art.targetUrl} style="font-weight: 600;">{art.title}</a>
+            </div>
+          ))}
+        </div>
+      </article>
+    )}
+  </section>
+
+  <!-- 5. 首页 10 条核心高频问答 -->
+  <FaqBlock title="节点测试2027 核心规则与选型常见问答" faqs={HOME_FAQS} id="home-faqs" />
+
+  <script is:inline>
+    (function () {
+      var btns = document.querySelectorAll('[data-filter-group]');
+      var cards = document.querySelectorAll('#home-brand-grid [data-brand-card]');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-filter-group') || 'all';
+          btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+          cards.forEach(function (card) {
+            var show = true;
+            if (mode === 'monthly') show = card.getAttribute('data-has-monthly') === 'true';
+            else if (mode === 'annual') show = card.getAttribute('data-has-annual') === 'true';
+            else if (mode === 'onetime') show = card.getAttribute('data-has-onetime') === 'true';
+            else if (mode === 'trojan') show = (card.getAttribute('data-protocols') || '').indexOf('Trojan') !== -1;
+            card.style.display = show ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</LabShell>

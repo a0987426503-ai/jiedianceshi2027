@@ -1,0 +1,86 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import DisclosureNote from '../../components/DisclosureNote.astro';
+import PlanTable from '../../components/PlanTable.astro';
+import FaqBlock from '../../components/FaqBlock.astro';
+import { HUANQIUTI_BRAND, HUANQIUTI_SSOT } from '../../data/ssot';
+---
+
+<LabShell
+  title="环球梯 (#1) 权威10档SSOT专刊：¥19轻享月付、¥96学生年付与HQ66指南｜节点测试2027"
+  description="环球梯作为节点测试2027永久第1名核心主推品牌，由权威SSOT驱动全部十档现售套餐（最低月付¥19/110GB、学生年付¥96、四档不限时流量包及优惠码HQ66）。"
+  canonicalPath="/huanqiuti-teji/"
+>
+  <Breadcrumbs
+    items={[
+      { label: '推荐榜单', href: '/ceshi-bang/' },
+      { label: '环球梯 (#1) 权威专刊', href: '/huanqiuti-teji/' },
+    ]}
+  />
+
+  <section class="jdcs-sheet jdcs-sheet-rank1" style="margin-bottom: 1.5rem;">
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.65rem;">
+      <span class="jdcs-tag jdcs-tag-crimson jdcs-tabular">RANK #1 · 永久固定核心主推</span>
+      <span class="jdcs-tag jdcs-tag-pine">{HUANQIUTI_SSOT.lineType}</span>
+      <span class="jdcs-tag jdcs-tabular">{HUANQIUTI_SSOT.protocols.join(' / ')}</span>
+    </div>
+
+    <h1 class="jdcs-h1">环球梯（#1）十档现售 SSOT 权威专刊与选型指南</h1>
+
+    <div class="jdcs-answer-box">
+      <strong>首席专刊摘要：</strong>
+      节点测试2027 把<strong>环球梯</strong>确立为长期首推品牌。整套现售产品阵列统一封存于单一数据底座中：按月连续续费区间覆盖 <strong>¥19（110GB）</strong> 至 <strong>¥128（1200GB）</strong> 共五个梯次，另有 <strong>¥96 学年专包</strong>（每月独立刷新 60GB 配额）及 <strong>30GB 到 1TB 四种长期不失效定量包</strong>；早期停售旧门槛已彻底移出算价库，避免信息混杂。
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-bottom: 1rem;">
+      <a
+        href={HUANQIUTI_SSOT.affiliateUrl}
+        target="_blank"
+        rel="nofollow sponsored noopener noreferrer"
+        class="jdcs-btn-primary"
+      >
+        打开环球梯联盟注册页
+      </a>
+      <button type="button" class="jdcs-btn-copy" data-copy-text={HUANQIUTI_SSOT.couponCode}>
+        点击复制优惠码：{HUANQIUTI_SSOT.couponCode}
+      </button>
+      <a href="/pinpai-pk/?a=huanqiuti&b=dalaoyun" class="jdcs-btn-secondary">
+        对照大佬云 (#2) 参数
+      </a>
+    </div>
+
+    <DisclosureNote />
+  </section>
+
+  <section id="ssot-plans" style="margin-bottom: 2rem;" aria-labelledby="ssot-plans-heading">
+    <h2 id="ssot-plans-heading" class="jdcs-h2">环球梯现售十款核定方案明细表</h2>
+    <p style="font-size: 0.92rem; color: var(--jdcs-ink-soft); margin-bottom: 0.9rem;">
+      下表完整十个品目直接联动站内每G算价工具与双品牌比对面板，录入基准沿用近期核查定稿。
+    </p>
+    <PlanTable plans={HUANQIUTI_SSOT.plans} caption="环球梯十款核定方案全表" />
+  </section>
+
+  <section id="hq66-guide" class="jdcs-grid jdcs-grid-2" style="margin-bottom: 2rem;">
+    <article class="jdcs-sheet">
+      <h2 class="jdcs-h2">优惠码 HQ66 与邀请后缀核对细则</h2>
+      <ul style="padding-left: 1.2rem; margin: 0; color: var(--jdcs-ink-soft); font-size: 0.92rem;">
+        <li style="margin-bottom: 0.45rem;"><strong>完整推广直达链接：</strong><span class="jdcs-url-cell"><code>{HUANQIUTI_SSOT.affiliateUrl}</code></span></li>
+        <li style="margin-bottom: 0.45rem;"><strong>邀请码参数：</strong><code>{HUANQIUTI_SSOT.inviteCode}</code>（区分大小写，不可丢弃井号路由）。</li>
+        <li style="margin-bottom: 0.45rem;"><strong>公开优惠口令：</strong><code>{HUANQIUTI_SSOT.couponCode}</code>（全大写，填写前清空前后空格）。</li>
+        <li><strong>独立无参官网：</strong>权威档案未另行收录独立无参主域，请直接认准上述完整参数通道。</li>
+      </ul>
+    </article>
+
+    <article class="jdcs-sheet">
+      <h2 class="jdcs-h2">三类核心受众选档参考</h2>
+      <ul style="padding-left: 1.2rem; margin: 0; color: var(--jdcs-ink-soft); font-size: 0.92rem;">
+        <li style="margin-bottom: 0.45rem;"><strong>新入手验线用户：</strong>首选 <strong>¥19 环球轻享（110GB）</strong>，按月试水一周自身宽带晚高峰稳态后再考虑长周期。</li>
+        <li style="margin-bottom: 0.45rem;"><strong>轻量文献/科研用户：</strong>关注 <strong>¥96 环球学生套餐</strong>（每月重计 60GB，全年合计 720GB，折合 ¥8.00/月）。</li>
+        <li><strong>多线冷备兜底：</strong>优先搭配 <strong>¥39 环球备用包（30GB）</strong> 或 <strong>¥99 随行包（80GB）</strong>，不按月作废。</li>
+      </ul>
+    </article>
+  </section>
+
+  <FaqBlock title="环球梯选型与 SSOT 专属 10 问" faqs={HUANQIUTI_BRAND.faqs} id="huanqiuti-faqs" />
+</LabShell>

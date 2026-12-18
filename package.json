@@ -1,0 +1,33 @@
+{
+  "name": "jiedianceshi2027-homes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "节点测试2027 (https://jiedianceshi2027.homes/) — 独立跨境网络节点评测口径、20家机场SSOT榜单与技术决策平台",
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && npx pagefind --site dist",
+    "preview": "astro preview",
+    "check": "astro check && tsc --noEmit",
+    "qa:verify": "node qa/scripts/run-all-qa.mjs",
+    "qa:originality": "node qa/scripts/check-originality-baseline.mjs",
+    "qa:template": "node qa/scripts/check-template-diff.mjs",
+    "qa:browser": "node qa/scripts/run-browser-qa.mjs",
+    "qa:all": "npm.cmd run check && npm.cmd run build && npm.cmd run qa:verify && npm.cmd run qa:originality && npm.cmd run qa:template && npm.cmd run qa:browser"
+  },
+  "dependencies": {
+    "astro": "^7.5.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.8",
+    "pagefind": "^1.6.0",
+    "playwright-core": "^1.66.0",
+    "typescript": "^5.8.3"
+  }
+}

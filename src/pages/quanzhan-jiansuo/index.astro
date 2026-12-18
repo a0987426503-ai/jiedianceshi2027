@@ -1,0 +1,143 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+---
+
+<LabShell
+  title="全站全文检索中心（Pagefind 本地高速检索）｜节点测试2027"
+  description="通过基于WebAssembly的Pagefind全文检索引擎即时查询节点测试2027站内机场档案、套餐价格、优惠码、测试方法论与客户端配置说明。"
+  canonicalPath="/quanzhan-jiansuo/"
+  noindex={true}
+>
+  <Breadcrumbs items={[{ label: '全站检索', href: '/quanzhan-jiansuo/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">全站全文检索（Pagefind WebAssembly 引擎）</h1>
+    <p class="jdcs-lead">
+      直接检索全站 20 家机场档案、78 档参考套餐、优惠码及测试方法技术页。搜索索引纯本地加载，不上传浏览记录。
+    </p>
+  </header>
+
+  <section class="jdcs-sheet" style="min-height: 360px;">
+    <form id="pagefind-search-form" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1rem;">
+      <label for="pagefind-query" class="jdcs-sr-only">输入搜索关键词</label>
+      <input
+        id="pagefind-query"
+        name="q"
+        type="search"
+        placeholder="输入品牌、优惠码、协议或客户端，如：环球梯、HQ66、VLESS、闪跃..."
+        class="jdcs-field"
+        style="flex: 1 1 260px;"
+      />
+      <button type="submit" class="jdcs-btn-primary">立即检索</button>
+    </form>
+
+    <div class="jdcs-filter-row" role="group" aria-label="快捷检索词">
+      <button type="button" class="jdcs-filter-btn" data-quick-query="环球梯">环球梯</button>
+      <button type="button" class="jdcs-filter-btn" data-quick-query="HQ66">HQ66</button>
+      <button type="button" class="jdcs-filter-btn" data-quick-query="闪跃">闪跃</button>
+      <button type="button" class="jdcs-filter-btn" data-quick-query="VLESS">VLESS</button>
+      <button type="button" class="jdcs-filter-btn" data-quick-query="Trojan">Trojan</button>
+    </div>
+
+    <div id="pagefind-status" style="font-size: 0.88rem; color: var(--jdcs-ink-dim); margin-bottom: 0.85rem;">
+      正在就绪全文检索索引...
+    </div>
+    <div id="pagefind-results" class="jdcs-grid" aria-live="polite"></div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var form = document.getElementById('pagefind-search-form');
+      var input = document.getElementById('pagefind-query');
+      var statusEl = document.getElementById('pagefind-status');
+      var resultsEl = document.getElementById('pagefind-results');
+      var quickBtns = document.querySelectorAll('[data-quick-query]');
+      var pagefindApi = null;
+
+      async function ensurePagefind() {
+        if (pagefindApi) return pagefindApi;
+        try {
+          pagefindApi = await import('/pagefind/pagefind.js');
+          if (typeof pagefindApi.init === 'function') {
+            await pagefindApi.init();
+          }
+          statusEl.textContent = '索引引擎已就绪，请输入关键词开始检索。';
+          return pagefindApi;
+        } catch (err) {
+          statusEl.textContent = '提示：本地开发预览模式需先运行构建生成 /pagefind/ 索引后方可搜索。';
+          return null;
+        }
+      }
+
+      function stripTags(htmlStr) {
+        var doc = new DOMParser().parseFromString(htmlStr || '', 'text/html');
+        return doc.body.textContent || '';
+      }
+
+      async function runSearch(term) {
+        var cleanTerm = (term || '').trim();
+        if (!cleanTerm) {
+          resultsEl.textContent = '';
+          statusEl.textContent = '请输入至少一个关键词（例如：环球梯、HQ66、IEPL）。';
+          return;
+        }
+        var pf = await ensurePagefind();
+        if (!pf) return;
+        statusEl.textContent = '正在检索 “' + cleanTerm + '” ...';
+        var search = await pf.search(cleanTerm);
+        resultsEl.textContent = '';
+        if (!search || !search.results || search.results.length === 0) {
+          statusEl.textContent = '未找到与 “' + cleanTerm + '” 直接匹配的页面，请更换关键词重试。';
+          return;
+        }
+        var topResults = await Promise.all(search.results.slice(0, 20).map(function (r) { return r.data(); }));
+        statusEl.textContent = '共检索到 ' + search.results.length + ' 个相关页面（展示前 ' + topResults.length + ' 项）：';
+
+        topResults.forEach(function (item) {
+          var card = document.createElement('article');
+          card.className = 'jdcs-sheet';
+          var title = document.createElement('h2');
+          title.className = 'jdcs-h3';
+          var link = document.createElement('a');
+          link.href = item.url || '/';
+          link.textContent = (item.meta && item.meta.title) || item.url || '站内页面';
+          title.appendChild(link);
+
+          var snippet = document.createElement('p');
+          snippet.style.margin = '0.35rem 0 0';
+          snippet.style.fontSize = '0.88rem';
+          snippet.style.color = 'var(--jdcs-ink-soft)';
+          snippet.textContent = stripTags(item.excerpt || '');
+
+          card.appendChild(title);
+          card.appendChild(snippet);
+          resultsEl.appendChild(card);
+        });
+      }
+
+      if (form && input instanceof HTMLInputElement) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          runSearch(input.value);
+        });
+        quickBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var q = btn.getAttribute('data-quick-query') || '';
+            input.value = q;
+            runSearch(q);
+          });
+        });
+
+        var params = new URLSearchParams(window.location.search);
+        var initQ = params.get('q');
+        if (initQ) {
+          input.value = initQ;
+          runSearch(initQ);
+        } else {
+          ensurePagefind();
+        }
+      }
+    })();
+  </script>
+</LabShell>

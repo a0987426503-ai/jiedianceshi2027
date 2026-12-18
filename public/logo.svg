@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" width="240" height="48" role="img" aria-label="节点测试2027">
+  <rect x="2" y="4" width="40" height="40" rx="9" fill="#151b26" />
+  <path d="M11 33 L18 19 L25 27 L33 14" fill="none" stroke="#f4f5f0" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="11" cy="33" r="3" fill="#c23b22" />
+  <circle cx="18" cy="19" r="2.6" fill="#1d4ed8" stroke="#f4f5f0" stroke-width="1.2" />
+  <circle cx="25" cy="27" r="2.6" fill="#1d4ed8" stroke="#f4f5f0" stroke-width="1.2" />
+  <circle cx="33" cy="14" r="3.2" fill="#c23b22" stroke="#f4f5f0" stroke-width="1.2" />
+  <text x="54" y="23" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="800" fill="#151b26" letter-spacing="-0.4">节点测试2027</text>
+  <text x="54" y="38" font-family="'SFMono-Regular',Consolas,monospace" font-size="10" font-weight="600" fill="#1d4ed8" letter-spacing="0.8">JIEDIANCESHI · 2027</text>
+</svg>

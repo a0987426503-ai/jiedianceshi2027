@@ -1,0 +1,68 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { HISTORICAL_ISOLATION } from '../../data/ssot';
+---
+
+<LabShell
+  title="退场旧名录隔离政策与理性避坑防线｜节点测试2027"
+  description="解释节点测试2027对历史23家旧快照名单中退场品牌的彻底数据隔离规范，并梳理四项实用的反踩坑消费与自测检验防线。"
+  canonicalPath="/fengxian-geli/"
+>
+  <Breadcrumbs items={[{ label: '风险隔离档案', href: '/fengxian-geli/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">旧时代退场名录严格隔离说明与理性消费防线</h1>
+    <div class="jdcs-answer-box">
+      <strong>隔离总则：</strong>{HISTORICAL_ISOLATION.policy}
+    </div>
+  </header>
+
+  <section class="jdcs-sheet" style="margin-bottom: 1.75rem;">
+    <h2 class="jdcs-h2">五家予以彻底隔离的早期旧时代品牌快照</h2>
+    <p style="font-size: 0.9rem; color: var(--jdcs-ink-soft); margin: 0 0 0.85rem;">
+      以下品牌条目仅存留于本站风控防踩坑专题页面用于界定资料边际，在全站推荐榜、套餐横向比对、单价计算工具及搜索直达词条中全部予以彻底剥离，杜绝过时链接回流。
+    </p>
+    <div class="jdcs-table-wrap">
+      <table class="jdcs-table">
+        <thead>
+          <tr>
+            <th>早年索引编号</th>
+            <th>历史遗留名称</th>
+            <th>剥离处理依据</th>
+          </tr>
+        </thead>
+        <tbody>
+          {HISTORICAL_ISOLATION.retiredIsolatedBrands.map((item) => (
+            <tr>
+              <td class="jdcs-tabular">Snapshot #{item.legacyIndex}</td>
+              <td><strong>{item.name}</strong></td>
+              <td>{item.isolationReason}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="jdcs-grid jdcs-grid-2">
+    <article class="jdcs-sheet">
+      <h2 class="jdcs-h2">避免盲目交学费的四项实战防线</h2>
+      <ul style="padding-left: 1.2rem; margin: 0; font-size: 0.92rem; color: var(--jdcs-ink-soft);">
+        <li style="margin-bottom: 0.5rem;"><strong>短周期先试后定：</strong>再便宜的长期折扣包也不要在未尝鲜前盲目锁单，先买入最低门槛月结套餐在晚八点至十一点高峰连测一星期。</li>
+        <li style="margin-bottom: 0.5rem;"><strong>主力加冷备双保险：</strong>主力使用月度定期刷新档搭配一款不按月清零的高容余备用包，关键工作时段遭遇主线割接即可立刻切道救场。</li>
+        <li style="margin-bottom: 0.5rem;"><strong>精算总流量重置规则：</strong>切勿混淆“年付每月重算 60GB”与“全年合计一共可用 70GB”的天壤之别，对照每月实际峰值消耗再下单。</li>
+        <li><strong>隔离面板登录凭据：</strong>切勿将邮箱主密码或常用金融口令拿来注册代理面版，切忌把含有用户鉴权密钥的完整订阅串喂给来路不明的公网在线转换页。</li>
+      </ul>
+    </article>
+
+    <article class="jdcs-sheet">
+      <h2 class="jdcs-h2">鉴别全网宣传跑分图常见失真套路</h2>
+      <ul style="padding-left: 1.2rem; margin: 0; font-size: 0.92rem; color: var(--jdcs-ink-soft);">
+        <li style="margin-bottom: 0.5rem;">缺少具体采样城市、运营商种类和精准时间戳的“满屏绿色测试壁纸”，多半是在清晨空载网段或近端机房测出，参考意义微弱。</li>
+        <li style="margin-bottom: 0.5rem;">依靠几十条并行多线程强行拉满的瞬间速度条，掩盖不了单条连接访问开发代码库、打开交互对话网页时的卡顿与重传。</li>
+        <li>如果在日常核对中注意到某家厂商更改套餐结构或优惠规则变动，敬请前往唯一公开 Telegram <strong>@swbl1100</strong> 递交更正信息。</li>
+      </ul>
+    </article>
+  </section>
+</LabShell>

@@ -1,0 +1,57 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { SITE_META } from '../../data/site';
+import { SITE_STATS } from '../../data/ssot';
+---
+
+<LabShell
+  title={`认识${SITE_META.brandName}与唯一联络窗（Telegram ${SITE_META.telegramHandle}）｜${SITE_META.brandName}`}
+  description={`了解${SITE_META.brandName}（${SITE_META.domain}）的独立定位、严禁编造实测数值原则、双轨架构设计及全站唯一公开 Telegram 联络入口 ${SITE_META.telegramHandle}。`}
+  canonicalPath="/zhanne-guanyu/"
+>
+  <Breadcrumbs items={[{ label: '关于本站', href: '/zhanne-guanyu/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">关于 {SITE_META.brandName}（{SITE_META.domain}）实验室定位与联络守则</h1>
+    <p class="jdcs-lead">
+      {SITE_META.brandName}是一家专注于机场品牌横向对比、现役资费精细拆解以及家庭宽带可复现节点测速方法教学的独立参考站点。
+    </p>
+  </header>
+
+  <section class="jdcs-grid jdcs-grid-2" style="margin-bottom: 1.75rem;">
+    <article class="jdcs-sheet jdcs-sheet-accent">
+      <h2 class="jdcs-h2">建站三条铁律与信息结构</h2>
+      <ul style="padding-left: 1.2rem; margin: 0; font-size: 0.92rem; color: var(--jdcs-ink-soft);">
+        <li style="margin-bottom: 0.5rem;"><strong>资费与排行公开透明：</strong>本站同步锁定 {SITE_STATS.brandCount} 个现役核心品牌、{SITE_STATS.planCount} 项校对方案及榜首环球梯十档精细表，清晰区分主推排位与实测客观性。</li>
+        <li style="margin-bottom: 0.5rem;"><strong>绝不合成虚假测速读数：</strong>在缺少同一本地设备、时段与宽带环境录存日志的前提下，本站不展示任何编造带宽峰值截图或毫秒排行打分表，改由教学指引帮用户自我验证。</li>
+        <li><strong>隔离早年退场名录：</strong>坚决将早已停止更新或退场的旧时代快照品牌剥离于日常挑选页面之外，让新老读者在洁净资料库中节省筛查时间。</li>
+      </ul>
+    </article>
+
+    <article class="jdcs-sheet" style="border-left: 5px solid var(--jdcs-crimson);">
+      <h2 class="jdcs-h2">唯一公开沟通途径：{SITE_META.telegramHandle}</h2>
+      <p style="font-size: 0.92rem; color: var(--jdcs-ink-soft); margin: 0 0 0.75rem;">
+        针对价格牌勘误、全新折扣线索提交及商务合作咨询，{SITE_META.brandName}在全站范围内统一且只认证唯一 Telegram 沟通窗口：<strong>{SITE_META.telegramHandle}</strong>。本站不设私人微信、QQ 群或客服代充通道，敬请防骗。
+      </p>
+      <p style="font-size: 0.88rem; color: var(--jdcs-ink-dim); margin: 0 0 0.9rem;">
+        <strong>客服权限边界提醒：</strong>上述联络号仅处理站点文字修订与信息反馈，不掌握也不插手任何商业机场官网后台的订单开票、退款审核或账密找回操作。
+      </p>
+      <a
+        href={SITE_META.telegramUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="jdcs-btn-primary"
+      >
+        直接唤起 Telegram 联络 {SITE_META.telegramHandle}
+      </a>
+    </article>
+  </section>
+
+  <section class="jdcs-sheet">
+    <h2 class="jdcs-h2">内容维护演进与四批次更新制度</h2>
+    <p style="font-size: 0.92rem; color: var(--jdcs-ink-soft); margin: 0;">
+      除品牌档案页与自测工具外，本站建制了涵盖四大垂直主题的 {SITE_STATS.plannedArticleCount} 篇深度实操规划矩阵（每轮按二十篇、二十篇、一百篇与六十篇梯次推进上线），并确保每篇独立指南随附十条直击实际痛点的结构化问答，兼顾人类长读体验与现代引擎精准索引。
+    </p>
+  </section>
+</LabShell>

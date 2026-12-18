@@ -1,0 +1,86 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { LINE_SPECS, PROTOCOL_SPECS } from '../../data/knowledge-base';
+---
+
+<LabShell
+  title="跨境传输专线topology解析与现代协议栈对照｜节点测试2027"
+  description="逐层科普IEPL物理专线、IPLC国际专线、BGP多线中转与直连通道差异，拆解VLESS、Trojan、Hysteria 2与Shadowsocks工程部署特点。"
+  canonicalPath="/xieyi-shiyanshi/"
+>
+  <Breadcrumbs items={[{ label: '线路与协议百科', href: '/xieyi-shiyanshi/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">跨境传输电路拓扑对照与现代协议栈技术手记</h1>
+    <p class="jdcs-lead">
+      对照现役二十家厂商公开档案中提及的电路构型及传输协议名称，理解每项名词在稳定性、延迟波动以及终端兼容度上的实际分工。
+    </p>
+  </header>
+
+  <section style="margin-bottom: 2.25rem;" aria-labelledby="lines-heading">
+    <h2 id="lines-heading" class="jdcs-h2">第一部分：常见四类跨境通信链路架构拆解</h2>
+    <div class="jdcs-grid jdcs-grid-2">
+      {LINE_SPECS.map((line) => (
+        <article class="jdcs-sheet">
+          <h3 class="jdcs-h3">{line.name}</h3>
+          <p style="margin: 0 0 0.45rem; font-size: 0.9rem; color: var(--jdcs-ink-soft);"><strong>组网原理：</strong>{line.topology}</p>
+          <p style="margin: 0 0 0.45rem; font-size: 0.9rem; color: var(--jdcs-ink-soft);"><strong>抗拥塞特性：</strong>{line.congestionProfile}</p>
+          <p style="margin: 0 0 0.45rem; font-size: 0.9rem; color: var(--jdcs-pine);"><strong>推荐负载场景：</strong>{line.bestFor}</p>
+          <p style="margin: 0; font-size: 0.88rem; color: var(--jdcs-ochre);"><strong>决策提醒：</strong>{line.caution}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;" aria-labelledby="proto-heading">
+    <h2 id="proto-heading" class="jdcs-h2">第二部分：主流加密传输协议栈技术特性与排查要点</h2>
+    <div class="jdcs-grid jdcs-grid-2">
+      {PROTOCOL_SPECS.map((proto) => (
+        <article class="jdcs-sheet">
+          <h3 class="jdcs-h3">{proto.name}</h3>
+          <p style="margin: 0 0 0.45rem; font-size: 0.88rem; color: var(--jdcs-ink-soft);"><strong>信道机制：</strong>{proto.transportLayer}</p>
+          <p style="margin: 0 0 0.45rem; font-size: 0.88rem; color: var(--jdcs-ink-soft);"><strong>性能特长：</strong>{proto.handshakeTrait}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.55rem;">
+            {proto.supportedClients.map((c) => (
+              <span class="jdcs-tag">{c}</span>
+            ))}
+          </div>
+          <p style="margin: 0; font-size: 0.86rem; color: var(--jdcs-cobalt-hover);"><strong>定位要点：</strong>{proto.diagnosticFocus}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="jdcs-sheet" aria-label="客户端协议选型对照表">
+    <h2 class="jdcs-h2">第三部分：遇到连接异常时的协议与客户端速查决策矩阵</h2>
+    <div class="jdcs-table-wrap">
+      <table class="jdcs-table">
+        <thead>
+          <tr>
+            <th>典型网络症状</th>
+            <th>首要怀疑点</th>
+            <th>建议调整动作</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>旧版软件导入订阅后全线显示灰色不可用</td>
+            <td>过时内核缺乏流控及扩展握手定义</td>
+            <td>更换为 Mihomo 内核套机或者 sing-box 新型客户端</td>
+          </tr>
+          <tr>
+            <td>凌晨传输飞快但一进晚上八点大流量剧烈丢包</td>
+            <td>所选通道受公共出国队列波动或局部高并发压制</td>
+            <td>挑拣支持 TCP 族承载的专线入口并先购买月卡校验</td>
+          </tr>
+          <tr>
+            <td>换完手机时间或双系统切换后全体节点无法建立连接</td>
+            <td>设备本机时钟偏差过大触发证书验证拦截</td>
+            <td>重新打开网络自动授时校对到一秒以内偏差即刻恢复</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</LabShell>

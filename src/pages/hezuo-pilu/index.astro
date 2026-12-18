@@ -1,0 +1,47 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { SITE_META } from '../../data/site';
+---
+
+<LabShell
+  title={`推广返佣关系披露与公正边界说明｜${SITE_META.brandName}`}
+  description={`详细说明${SITE_META.brandName}的推广佣金关系披露规则、推荐顺位与客观自测的边界区分、外链技术属性规范以及价格核校责任划分。`}
+  canonicalPath="/hezuo-pilu/"
+>
+  <Breadcrumbs items={[{ label: '推广披露', href: '/hezuo-pilu/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">商业推广返佣披露、编排秩序与客观自测划分</h1>
+    <div class="jdcs-answer-box">
+      <strong>明示披露：</strong>{SITE_META.disclosureText}。推广合作营收用于维系本站基础设施、静态域名托管与长期资料复核开销，绝不换取编造虚假测试成绩单的许可。
+    </div>
+  </header>
+
+  <section class="jdcs-grid jdcs-grid-2" style="margin-bottom: 1.5rem;">
+    <article class="jdcs-sheet">
+      <h2 class="jdcs-h2">一、联盟外链标识与页面隔离标准</h2>
+      <ul style="padding-left: 1.2rem; margin: 0; font-size: 0.92rem; color: var(--jdcs-ink-soft);">
+        <li style="margin-bottom: 0.5rem;">所有指向外部合作厂商面板的注册按钮，渲染源码一律写入 <code>target="_blank"</code> 及规范关系属性值 <code>rel="nofollow sponsored noopener noreferrer"</code>，并在旁侧明文提示含返佣性质。</li>
+        <li style="margin-bottom: 0.5rem;">严格辨别厂商独立无参门户网站与附带推广后缀的联盟落地页，绝不使用误导性按钮把返佣域名伪称为“纯非商业官方直连”。</li>
+        <li>若厂商限时停用通用优惠口令或尚未公布通用折扣券，档案中即据实记为空缺状态，反对沿用早已失效的网传过时券码引流点击。</li>
+      </ul>
+    </article>
+
+    <article class="jdcs-sheet">
+      <h2 class="jdcs-h2">二、推荐排序性质与本地试错主张</h2>
+      <ul style="padding-left: 1.2rem; margin: 0; font-size: 0.92rem; color: var(--jdcs-ink-soft);">
+        <li style="margin-bottom: 0.5rem;">环球梯稳居首席，紧随大佬云、云界线、神行加速、榴莲云、闪电鼠、闪跃、极连云与光速云构成前端常设序列；这一展示秩序代表站点公示的商业主推与编辑选型重心，并非自动化机器打分高低榜。</li>
+        <li style="margin-bottom: 0.5rem;">不同省份及电信、联通、移动宽带在晚高峰的表现千差万别，即便排行顺位靠前也不能代替用户在自家网络下完成实际检验。</li>
+        <li>强烈倡议读者购入最低月结档开展五至七日真实业务验收，确认晚高峰波动处于可接受范围后再考虑年卡或高阶套餐。</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="jdcs-sheet">
+    <h2 class="jdcs-h2">三、异常线索纠错响应说明</h2>
+    <p style="font-size: 0.92rem; color: var(--jdcs-ink-soft); margin: 0;">
+      全站卡片均保留每家品牌的近期校对基准，若官方临时更改结算货币汇率、下架某款旧档或切换新版域名前缀，读者可通过 <strong>{SITE_META.telegramHandle}</strong> 递交官网页面截图，审核通过后即在下一波静态构建中予以同步订正。
+    </p>
+  </section>
+</LabShell>

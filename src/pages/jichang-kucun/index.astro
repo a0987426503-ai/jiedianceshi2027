@@ -1,0 +1,29 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BrandCard from '../../components/BrandCard.astro';
+import DisclosureNote from '../../components/DisclosureNote.astro';
+import { ALL_BRANDS } from '../../data/ssot';
+---
+
+<LabShell
+  title="20家现役核心机场品牌档案库索引｜节点测试2027"
+  description="完整收录节点测试2027现役20家核心机场品牌独立档案：包含固定排位规则、专线架构、协议栈支持、78档参考套餐与200条品牌定制问答。"
+  canonicalPath="/jichang-kucun/"
+>
+  <Breadcrumbs items={[{ label: '机场档案', href: '/jichang-kucun/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">20 家现役核心机场独立档案索引库</h1>
+    <p class="jdcs-lead">
+      严格依据最新权威数据底座构建，每家档案均包含独立 10 问 FAQ、2026-12 参考套餐明细、完整带参推广入口及适用场景分析，彻底隔离历史 23 家已退出品牌。
+    </p>
+    <DisclosureNote />
+  </header>
+
+  <div class="jdcs-grid jdcs-grid-2">
+    {ALL_BRANDS.map((brand) => (
+      <BrandCard brand={brand} />
+    ))}
+  </div>
+</LabShell>

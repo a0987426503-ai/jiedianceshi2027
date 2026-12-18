@@ -1,0 +1,221 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import DisclosureNote from '../../components/DisclosureNote.astro';
+import { ALL_BRANDS, getMinAnnualPrice, getMinMonthlyPrice } from '../../data/ssot';
+
+const compareData = ALL_BRANDS.map((b) => ({
+  slug: b.slug,
+  name: b.name,
+  rank: b.rank,
+  lineType: b.lineType,
+  protocols: b.protocols.join(' + '),
+  couponCode: b.couponCode || '暂无公开优惠码',
+  inviteCode: b.inviteCode,
+  affiliateUrl: b.affiliateUrl,
+  officialUrl: b.officialUrl || '未单独收录无参主域',
+  minMonthly: getMinMonthlyPrice(b),
+  minAnnual: getMinAnnualPrice(b),
+  plans: b.plans.map((p) => `${p.name}：¥${p.priceCny} / ${p.trafficGb}GB（${p.unitPriceNote}）`),
+}));
+---
+
+<LabShell
+  title="品牌 1v1 横向对比工作台：同屏比对专线、协议与参考档位｜节点测试2027"
+  description="选择现役20家核心机场中的任意两家进行1v1同屏比对：即时对照排位顺位、IEPL/IPLC专线类型、协议栈、优惠码与2026-12参考套餐阶梯。"
+  canonicalPath="/pinpai-pk/"
+>
+  <Breadcrumbs items={[{ label: '1v1 品牌对比', href: '/pinpai-pk/' }]} />
+
+  <header style="margin-bottom: 1.25rem;">
+    <h1 class="jdcs-h1">双厂商参数同屏并排对照工作台</h1>
+    <p class="jdcs-lead">
+      任意锁定名录内的两家服务商即可同屏校验底层专线拓扑、兼容协议群组、有效优惠口令与全部周期价目表，省去多窗口来回比价的烦琐切换。
+    </p>
+    <DisclosureNote compact={true} />
+  </header>
+
+  <section class="jdcs-sheet" style="margin-bottom: 1.5rem;">
+    <div class="jdcs-grid jdcs-grid-2">
+      <div>
+        <label for="compare-brand-a" style="display: block; font-weight: 700; margin-bottom: 0.35rem;">对比品牌 A</label>
+        <select id="compare-brand-a" class="jdcs-field">
+          {ALL_BRANDS.map((b) => (
+            <option value={b.slug} selected={b.slug === 'huanqiuti'}>#{b.rank} {b.name}</option>
+          ))}
+        </select>
+      </div>
+      <div>
+        <label for="compare-brand-b" style="display: block; font-weight: 700; margin-bottom: 0.35rem;">对比品牌 B</label>
+        <select id="compare-brand-b" class="jdcs-field">
+          {ALL_BRANDS.map((b) => (
+            <option value={b.slug} selected={b.slug === 'dalaoyun'}>#{b.rank} {b.name}</option>
+          ))}
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <section class="jdcs-table-wrap" aria-label="1v1 对比结果表">
+    <table class="jdcs-table" id="compare-result-table">
+      <thead>
+        <tr>
+          <th style="width: 180px;">对比维度</th>
+          <th id="th-brand-a">#1 环球梯</th>
+          <th id="th-brand-b">#2 大佬云</th>
+        </tr>
+      </thead>
+      <tbody id="compare-tbody">
+        <tr>
+          <td><strong>固定榜单顺位</strong></td>
+          <td id="cell-rank-a" class="jdcs-tabular">#1</td>
+          <td id="cell-rank-b" class="jdcs-tabular">#2</td>
+        </tr>
+        <tr>
+          <td><strong>专线与中转类型</strong></td>
+          <td id="cell-line-a">IEPL 物理专线</td>
+          <td id="cell-line-b">IEPL / IPLC 专线</td>
+        </tr>
+        <tr>
+          <td><strong>传输协议支持</strong></td>
+          <td id="cell-proto-a" class="jdcs-tabular">VLESS</td>
+          <td id="cell-proto-b" class="jdcs-tabular">VLESS</td>
+        </tr>
+        <tr>
+          <td><strong>月付参考最低</strong></td>
+          <td id="cell-minm-a" class="jdcs-tabular">¥19/月起</td>
+          <td id="cell-minm-b" class="jdcs-tabular">¥19.99/月起</td>
+        </tr>
+        <tr>
+          <td><strong>年付/总量最低</strong></td>
+          <td id="cell-mina-a" class="jdcs-tabular">¥96/年起</td>
+          <td id="cell-mina-b" class="jdcs-tabular">¥96/年起</td>
+        </tr>
+        <tr>
+          <td><strong>公开优惠码</strong></td>
+          <td id="cell-coupon-a" class="jdcs-tabular">HQ66</td>
+          <td id="cell-coupon-b" class="jdcs-tabular">dly88</td>
+        </tr>
+        <tr>
+          <td><strong>无参官网字段</strong></td>
+          <td id="cell-official-a">未单独收录无参主域</td>
+          <td id="cell-official-b">未单独收录无参主域</td>
+        </tr>
+        <tr>
+          <td><strong>在库方案清单</strong></td>
+          <td id="cell-plans-a"></td>
+          <td id="cell-plans-b"></td>
+        </tr>
+        <tr>
+          <td><strong>注册通道入口</strong></td>
+          <td id="cell-link-a"></td>
+          <td id="cell-link-b"></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="jdcs-sheet" style="margin-top: 1.5rem;" aria-label="同屏对比解读准则">
+    <h2 class="jdcs-h2">同屏对照两家厂商时的三项核对次序</h2>
+    <ol style="padding-left: 1.25rem; margin: 0; font-size: 0.92rem; color: var(--jdcs-ink-soft);">
+      <li style="margin-bottom: 0.45rem;"><strong>首先核校接入周期是否同频：</strong>避免直接拿一方的“年卡分月重置 60GB”去对比另一方的“全年一次性共有 70GB”，应优先用同等月付区间交叉比对每 G 开销。</li>
+      <li style="margin-bottom: 0.45rem;"><strong>其次对照客户端生态契合度：</strong>全部二十家已覆盖 VLESS 现代规范，倘若您手头保留传统路由器或旧版本系统设备，则倾向优先挑拣额外保留 Trojan 兼容的厂商。</li>
+      <li><strong>最后检验退路与冷备弹性：</strong>单月流量消耗起伏较大的读友，可挑选主力月卡叠带不限时定量包的厂商组合，或借助 <a href="/danwei-suanjia/">单价摊薄计算台</a> 重算考虑节点倍率后的净支出。</li>
+    </ol>
+  </section>
+
+  <script id="compare-ssot-data" type="application/json" set:html={JSON.stringify(compareData).replace(/</g, '\\u003c')} />
+  <script is:inline>
+    (function () {
+      var dataEl = document.getElementById('compare-ssot-data');
+      if (!dataEl) return;
+      var items = JSON.parse(dataEl.textContent || '[]');
+      var selA = document.getElementById('compare-brand-a');
+      var selB = document.getElementById('compare-brand-b');
+      if (!(selA instanceof HTMLSelectElement) || !(selB instanceof HTMLSelectElement)) return;
+
+      var params = new URLSearchParams(window.location.search);
+      var pa = params.get('a');
+      var pb = params.get('b');
+      if (pa && items.some(function (x) { return x.slug === pa; })) selA.value = pa;
+      if (pb && items.some(function (x) { return x.slug === pb; })) selB.value = pb;
+
+      function setText(id, val) {
+        var el = document.getElementById(id);
+        if (el) el.textContent = val;
+      }
+
+      function renderPlans(id, plans) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        el.textContent = '';
+        var ul = document.createElement('ul');
+        ul.style.margin = '0';
+        ul.style.paddingLeft = '1.1rem';
+        plans.forEach(function (txt) {
+          var li = document.createElement('li');
+          li.textContent = txt;
+          li.style.marginBottom = '0.25rem';
+          ul.appendChild(li);
+        });
+        el.appendChild(ul);
+      }
+
+      function renderActions(id, b) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        el.textContent = '';
+        var wrap = document.createElement('div');
+        wrap.style.display = 'flex';
+        wrap.style.flexWrap = 'wrap';
+        wrap.style.gap = '0.5rem';
+
+        var ext = document.createElement('a');
+        ext.href = b.affiliateUrl;
+        ext.target = '_blank';
+        ext.rel = 'nofollow sponsored noopener noreferrer';
+        ext.className = b.rank === 1 ? 'jdcs-btn-primary' : 'jdcs-btn-secondary';
+        ext.textContent = '访问 ' + b.name + ' 推广页';
+        wrap.appendChild(ext);
+
+        var prof = document.createElement('a');
+        prof.href = '/jichang-kucun/' + b.slug + '/';
+        prof.className = 'jdcs-btn-secondary';
+        prof.textContent = '档案详情';
+        wrap.appendChild(prof);
+
+        el.appendChild(wrap);
+      }
+
+      function render() {
+        var a = items.find(function (x) { return x.slug === selA.value; }) || items[0];
+        var b = items.find(function (x) { return x.slug === selB.value; }) || items[1];
+        if (!a || !b) return;
+        setText('th-brand-a', '#' + a.rank + ' ' + a.name);
+        setText('th-brand-b', '#' + b.rank + ' ' + b.name);
+        setText('cell-rank-a', '#' + a.rank);
+        setText('cell-rank-b', '#' + b.rank);
+        setText('cell-line-a', a.lineType);
+        setText('cell-line-b', b.lineType);
+        setText('cell-proto-a', a.protocols);
+        setText('cell-proto-b', b.protocols);
+        setText('cell-minm-a', a.minMonthly !== null ? '¥' + a.minMonthly + '/月起' : '专注长周期');
+        setText('cell-minm-b', b.minMonthly !== null ? '¥' + b.minMonthly + '/月起' : '专注长周期');
+        setText('cell-mina-a', a.minAnnual !== null ? '¥' + a.minAnnual + '/年起' : '月付/买断');
+        setText('cell-mina-b', b.minAnnual !== null ? '¥' + b.minAnnual + '/年起' : '月付/买断');
+        setText('cell-coupon-a', a.couponCode);
+        setText('cell-coupon-b', b.couponCode);
+        setText('cell-official-a', a.officialUrl);
+        setText('cell-official-b', b.officialUrl);
+        renderPlans('cell-plans-a', a.plans);
+        renderPlans('cell-plans-b', b.plans);
+        renderActions('cell-link-a', a);
+        renderActions('cell-link-b', b);
+      }
+
+      selA.addEventListener('change', render);
+      selB.addEventListener('change', render);
+      render();
+    })();
+  </script>
+</LabShell>

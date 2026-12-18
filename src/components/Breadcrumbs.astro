@@ -1,0 +1,39 @@
+---
+import { SITE_META } from '../data/site';
+
+interface Crumb {
+  label: string;
+  href: string;
+}
+
+interface Props {
+  items: Crumb[];
+}
+
+const { items } = Astro.props;
+const allItems = [{ label: '首页', href: '/' }, ...items];
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: allItems.map((item, idx) => ({
+    '@type': 'ListItem',
+    position: idx + 1,
+    name: item.label,
+    item: `${SITE_META.siteUrl}${item.href}`,
+  })),
+};
+---
+
+<nav class="jdcs-crumbs" aria-label="面包屑导航">
+  {allItems.map((item, idx) => (
+    <>
+      {idx > 0 && <span aria-hidden="true">/</span>}
+      {idx === allItems.length - 1 ? (
+        <span aria-current="page" style="font-weight: 700; color: var(--jdcs-ink);">{item.label}</span>
+      ) : (
+        <a href={item.href}>{item.label}</a>
+      )}
+    </>
+  ))}
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema).replace(/</g, '\\u003c')} />

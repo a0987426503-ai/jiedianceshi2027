@@ -1,0 +1,81 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { CLIENT_SPECS } from '../../data/knowledge-base';
+---
+
+<LabShell
+  title="代理客户端配置手记与主流内核兼容排查｜节点测试2027"
+  description="梳理桌面、手机与软路由多端开源代理客户端工程实践：对比系统代理与虚拟网卡模式、编译规则集调优及导入排错检查单。"
+  canonicalPath="/kehuduan-shipei/"
+>
+  <Breadcrumbs items={[{ label: '客户端适配', href: '/kehuduan-shipei/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">多端开源代理内核选型与订阅排障实践手册</h1>
+    <div class="jdcs-answer-box">
+      <strong>核心选型基准：</strong>
+      收录名录中的二十家活跃厂商目前普遍向 VLESS 现代协议家族及 Trojan 加密流靠拢。建议即刻停用早已停止安全维护的老旧经典原版软件，转而部署保持密集迭代的 Mihomo、Xray 7.x 或 sing-box 生态客户端。
+    </div>
+  </header>
+
+  <section class="jdcs-grid jdcs-grid-2" style="margin-bottom: 2rem;">
+    {CLIENT_SPECS.map((client) => (
+      <article class="jdcs-sheet">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.4rem; margin-bottom: 0.5rem;">
+          <h2 class="jdcs-h2" style="font-size: 1.18rem; margin: 0;">{client.name}</h2>
+          <span class="jdcs-tag jdcs-tag-cobalt">{client.coreEngine}</span>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.65rem;">
+          {client.platforms.map((os) => (
+            <span class="jdcs-tag">{os}</span>
+          ))}
+        </div>
+        <p style="margin: 0 0 0.4rem; font-size: 0.88rem; color: var(--jdcs-ink-soft);"><strong>路由词库：</strong>{client.ruleFormat}</p>
+        <p style="margin: 0 0 0.4rem; font-size: 0.88rem; color: var(--jdcs-ink-soft);"><strong>拉取途径：</strong>{client.importMode}</p>
+        <p style="margin: 0; font-size: 0.88rem; color: var(--jdcs-pine);"><strong>验证备忘：</strong>{client.verificationTips}</p>
+      </article>
+    ))}
+  </section>
+
+  <section class="jdcs-sheet" style="margin-bottom: 1.75rem;">
+    <h2 class="jdcs-h2">系统级代理与 TUN 虚拟网卡接管模式抉择表</h2>
+    <div class="jdcs-table-wrap">
+      <table class="jdcs-table">
+        <thead>
+          <tr>
+            <th>接管形态</th>
+            <th>流量捕获深度</th>
+            <th>典型失灵痛点</th>
+            <th>实验验证建议</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>常规系统 HTTP/SOCKS 端口</strong></td>
+            <td>仅限主动遵循操作系统环境变量的浏览器或特定 GUI 软件</td>
+            <td>终端 Git、npm、Docker 或无视系统设定的原生客户端经常直连报错</td>
+            <td>轻度浏览网页时开销极省，异常退出前请记得撤销系统级代理开关</td>
+          </tr>
+          <tr>
+            <td><strong>虚拟网卡（TUN + 底层驱动）</strong></td>
+            <td>在三层 IP 网络栈直接拦截出站数据包并交由代理引擎二次封装</td>
+            <td>需留意网卡驱动与企业 VPN、局域网物理网关路由表之间的冲突打架</td>
+            <td>开展命令行研发、跨区域联机包下载或排查域名泄漏时的首选配置</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="jdcs-sheet">
+    <h2 class="jdcs-h2">节点全部超时却能打开订阅网址的五步快捷定位</h2>
+    <ol style="padding-left: 1.25rem; margin: 0; font-size: 0.92rem; color: var(--jdcs-ink-soft);">
+      <li style="margin-bottom: 0.45rem;"><strong>校对本机时钟偏移：</strong>确认系统时间与国际标准时间相差未超过三十秒，否则依赖 TLS 1.3 的节点将直接拒绝建立握手连接。</li>
+      <li style="margin-bottom: 0.45rem;"><strong>检查残余旧软件锁死端口：</strong>关闭后台托盘里残留的旧版浏览器扩展程序与过时代理进程，消除本地监听端口抢占争端。</li>
+      <li style="margin-bottom: 0.45rem;"><strong>核对账户有效期与残余配额：</strong>登录厂商控制面板确认月度流量包尚未触顶，或年卡结算账期处于正常激活态。</li>
+      <li style="margin-bottom: 0.45rem;"><strong>替换远端测试连通目标地址：</strong>将测速框测试 URL 切换为标准 204 响应端，排除单一测试源遭临时拦截造成的假离线假象。</li>
+      <li><strong>刷新订阅或重配二进制词库：</strong>若面板近期调整了入口域名，在关闭代理状态下执行一次全量拉取，必要时于面板后台重置订阅密钥。</li>
+    </ol>
+  </section>
+</LabShell>

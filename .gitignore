@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+qa/reports/
+qa/artifacts/
+qa/screenshots/
+docs/master-directive-private-ref.md
+.env
+.env.*
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db

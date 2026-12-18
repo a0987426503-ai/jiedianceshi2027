@@ -1,0 +1,102 @@
+---
+import { PRIMARY_NAV, SITE_META } from '../data/site';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+---
+
+<header class="jdcs-header">
+  <div class="jdcs-utility-strip">
+    <div class="jdcs-wrap jdcs-utility-inner">
+      <span>
+        <strong>{SITE_META.labCode}</strong> · 域名：{SITE_META.domain} · 永久第1名主推：<a href="/huanqiuti-teji/">环球梯（10档SSOT / 优惠码 HQ66）</a>
+      </span>
+      <span>
+        Telegram 联络：<a href={SITE_META.telegramUrl} target="_blank" rel="noopener noreferrer">{SITE_META.telegramHandle}</a>
+      </span>
+    </div>
+  </div>
+
+  <div class="jdcs-wrap jdcs-topbar-inner">
+    <a href="/" class="jdcs-brand-link" aria-label="节点测试2027 首页">
+      <img src="/logo.svg" alt="节点测试2027" width="190" height="38" />
+    </a>
+
+    <nav class="jdcs-nav-desktop" aria-label="主导航">
+      {PRIMARY_NAV.map((group) => {
+        const isCurrent = currentPath === group.href || (group.href !== '/' && currentPath.startsWith(group.href));
+        return (
+          <div class="jdcs-nav-group">
+            <a
+              href={group.href}
+              class="jdcs-nav-trigger"
+              aria-current={isCurrent ? 'page' : undefined}
+            >
+              <span>{group.label}</span>
+              <span aria-hidden="true" style="font-size: 0.7rem;">▾</span>
+            </a>
+            <div class="jdcs-dropdown" role="region" aria-label={`${group.label}子菜单`}>
+              {group.items.map((item) => (
+                <a href={item.href} class="jdcs-dropdown-link">
+                  <span class="jdcs-dropdown-title">{item.label}</span>
+                  <span class="jdcs-dropdown-note">{item.note}</span>
+                </a>
+              ))}
+            </div>
+          </div>
+        );
+      })}
+    </nav>
+
+    <div class="jdcs-header-actions">
+      <a href="/quanzhan-jiansuo/" class="jdcs-search-pill">站内搜索</a>
+      <button
+        type="button"
+        class="jdcs-mobile-btn"
+        id="jdcs-menu-toggle"
+        aria-expanded="false"
+        aria-controls="jdcs-mobile-drawer"
+      >
+        导航菜单
+      </button>
+    </div>
+  </div>
+
+  <nav id="jdcs-mobile-drawer" class="jdcs-mobile-drawer" data-open="false" aria-label="移动端折叠菜单">
+    <div style="margin-bottom: 0.75rem;">
+      <a href="/" class="jdcs-btn-secondary" style="width: 100%; justify-content: flex-start;">返回首页总览</a>
+    </div>
+    {PRIMARY_NAV.map((group) => (
+      <details class="jdcs-mobile-details">
+        <summary class="jdcs-mobile-summary">
+          <span>{group.label}</span>
+          <span aria-hidden="true">+</span>
+        </summary>
+        <div class="jdcs-mobile-sublinks">
+          <a href={group.href} style="font-weight: 700;">进入 {group.label}首页</a>
+          {group.items.map((item) => (
+            <a href={item.href}>{item.label}</a>
+          ))}
+        </div>
+      </details>
+    ))}
+  </nav>
+</header>
+
+<script is:inline>
+  (function () {
+    var toggle = document.getElementById('jdcs-menu-toggle');
+    var drawer = document.getElementById('jdcs-mobile-drawer');
+    if (toggle && drawer) {
+      toggle.addEventListener('click', function () {
+        var isOpen = drawer.getAttribute('data-open') === 'true';
+        var next = !isOpen;
+        drawer.setAttribute('data-open', String(next));
+        toggle.setAttribute('aria-expanded', String(next));
+      });
+    }
+  })();
+</script>

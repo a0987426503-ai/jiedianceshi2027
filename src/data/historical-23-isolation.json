@@ -1,0 +1,10 @@
+{
+  "policy": "严格隔离历史 23 家快照名单中未纳入现役 20 家的品牌：禁止任何页面将其混入现役排行榜、算价器或推广按钮。",
+  "retiredIsolatedBrands": [
+    { "name": "二猫云", "legacyIndex": 12, "isolationReason": "属早期 23 家历史快照名单，未纳入当前 20 家权威核心名录" },
+    { "name": "瞬云", "legacyIndex": 20, "isolationReason": "属早期 23 家历史快照名单，未纳入当前 20 家权威核心名录" },
+    { "name": "云图", "legacyIndex": 21, "isolationReason": "属早期 23 家历史快照名单，未纳入当前 20 家权威核心名录" },
+    { "name": "鲲鹏加速", "legacyIndex": 22, "isolationReason": "属早期 23 家历史快照名单，未纳入当前 20 家权威核心名录" },
+    { "name": "星岛梦", "legacyIndex": 23, "isolationReason": "属早期 23 家历史快照名单，未纳入当前 20 家权威核心名录" }
+  ]
+}

@@ -1,0 +1,80 @@
+---
+import type { BrandProfile } from '../data/schemas';
+import { getMinAnnualPrice, getMinMonthlyPrice, getRankBadgeLabel } from '../data/ssot';
+
+interface Props {
+  brand: BrandProfile;
+}
+
+const { brand } = Astro.props;
+const minMonthly = getMinMonthlyPrice(brand);
+const minAnnual = getMinAnnualPrice(brand);
+const isRank1 = brand.rank === 1;
+---
+
+<article
+  class={`jdcs-sheet ${isRank1 ? 'jdcs-sheet-rank1' : ''}`}
+  data-brand-card={brand.slug}
+  data-has-monthly={minMonthly !== null ? 'true' : 'false'}
+  data-has-annual={minAnnual !== null ? 'true' : 'false'}
+  data-has-onetime={brand.plans.some((p) => p.billingType === 'onetime') ? 'true' : 'false'}
+  data-protocols={brand.protocols.join(',')}
+>
+  <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.6rem;">
+    <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+      <span class={`jdcs-tag jdcs-tabular ${isRank1 ? 'jdcs-tag-crimson' : 'jdcs-tag-cobalt'}`}>
+        #{brand.rank}
+      </span>
+      <h3 class="jdcs-h3" style="margin: 0;">
+        <a href={`/jichang-kucun/${brand.slug}/`} style="color: var(--jdcs-ink);">{brand.name}</a>
+      </h3>
+    </div>
+    <span class={`jdcs-tag ${isRank1 ? 'jdcs-tag-crimson' : ''}`}>
+      {getRankBadgeLabel(brand.rankRule)}
+    </span>
+  </div>
+
+  <p style="margin: 0 0 0.75rem; font-size: 0.9rem; color: var(--jdcs-ink-soft);">
+    {brand.summary}
+  </p>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.85rem;">
+    <span class="jdcs-tag jdcs-tag-pine">{brand.lineType}</span>
+    {brand.protocols.map((proto) => (
+      <span class="jdcs-tag jdcs-tabular">{proto}</span>
+    ))}
+    <span class="jdcs-tag jdcs-tabular">收录 {brand.plans.length} 档方案</span>
+  </div>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; padding: 0.65rem; background: var(--jdcs-well); border-radius: var(--jdcs-rad-xs); margin-bottom: 0.9rem; font-size: 0.86rem;">
+    <div>
+      <div style="color: var(--jdcs-ink-dim); font-size: 0.76rem;">入门月卡门槛</div>
+      <strong class="jdcs-tabular">{minMonthly !== null ? `¥${minMonthly}/月起` : '侧重年卡长效'}</strong>
+    </div>
+    <div>
+      <div style="color: var(--jdcs-ink-dim); font-size: 0.76rem;">年度长效门槛</div>
+      <strong class="jdcs-tabular">{minAnnual !== null ? `¥${minAnnual}/年起` : '月度或定量买断'}</strong>
+    </div>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+    <a
+      href={brand.affiliateUrl}
+      target="_blank"
+      rel="nofollow sponsored noopener noreferrer"
+      class={isRank1 ? 'jdcs-btn-primary' : 'jdcs-btn-secondary'}
+    >
+      直达 {brand.name} 注册
+    </a>
+    {brand.couponCode ? (
+      <button type="button" class="jdcs-btn-copy" data-copy-text={brand.couponCode}>
+        拷贝口令：{brand.couponCode}
+      </button>
+    ) : (
+      <span class="jdcs-tag">暂无公开口令</span>
+    )}
+    <a href={`/jichang-kucun/${brand.slug}/`} style="font-size: 0.86rem; font-weight: 700; margin-left: auto;">
+      完整参数页 →
+    </a>
+  </div>
+</article>

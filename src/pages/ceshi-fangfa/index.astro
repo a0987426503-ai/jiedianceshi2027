@@ -1,0 +1,54 @@
+---
+import LabShell from '../../layouts/LabShell.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { TESTING_DIMENSIONS } from '../../data/knowledge-base';
+---
+
+<LabShell
+  title="本地宽带节点自测方法论与零虚构口径规范｜节点测试2027"
+  description="学习节点测试2027制定的一套可跨设备复现的自测实验规程：覆盖URL-Test首包耗时采集、晚间高峰抖动观测、跨境第一跳追踪与远端DNS校验。"
+  canonicalPath="/ceshi-fangfa/"
+>
+  <Breadcrumbs items={[{ label: '测试方法论', href: '/ceshi-fangfa/' }]} />
+
+  <header style="margin-bottom: 1.5rem;">
+    <h1 class="jdcs-h1">个人宽带可复现自测实验手册与零虚构底线</h1>
+    <div class="jdcs-answer-box">
+      <strong>编辑红线：</strong>
+      缺少可溯源设备参数、省份宽带环境与同一时间样本记录时，节点测试2027 断然拒绝杜撰“实测每秒百兆”“毫秒级满格延迟”之类的营销数值。本手册专注指导用户依靠自身客户端在真实环境下还原体验。
+    </div>
+  </header>
+
+  <section class="jdcs-grid jdcs-grid-2" style="margin-bottom: 2rem;">
+    {TESTING_DIMENSIONS.map((dim) => (
+      <article class="jdcs-sheet">
+        <span class="jdcs-tag jdcs-tag-cobalt jdcs-tabular" style="margin-bottom: 0.4rem;">{dim.code}</span>
+        <h2 class="jdcs-h2" style="font-size: 1.18rem;">{dim.title}</h2>
+        <p style="margin: 0 0 0.5rem; font-size: 0.9rem; color: var(--jdcs-ink-soft);"><strong>观察要素：</strong>{dim.whatItMeasures}</p>
+        <p style="margin: 0 0 0.5rem; font-size: 0.9rem; color: var(--jdcs-ink-soft);"><strong>常见失真坑：</strong>{dim.commonPitfall}</p>
+        <p style="margin: 0; font-size: 0.9rem; color: var(--jdcs-pine);"><strong>实验步骤：</strong>{dim.howToVerifyLocally}</p>
+      </article>
+    ))}
+  </section>
+
+  <section class="jdcs-sheet">
+    <h2 class="jdcs-h2">规范记录个人测试档案的四项硬性必填字段</h2>
+    <div class="jdcs-table-wrap">
+      <table class="jdcs-table">
+        <thead>
+          <tr>
+            <th>字段归类</th>
+            <th>为什么要写明该项参数</th>
+            <th>规范记录样式参考</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>测量时刻段</strong></td><td>深夜空网与夜间八至十一点的骨干拥塞程度不可同日而语</td><td>工作日晚 21:15–21:45</td></tr>
+          <tr><td><strong>物理地域与接入运营商</strong></td><td>省际传输距离加上电信、联通、移动各自边界网关质量直接主导首跳延时</td><td>华东 / 千兆家用光纤有线直连</td></tr>
+          <tr><td><strong>客户端软件及其内核引擎</strong></td><td>陈旧软件核心无法发挥现代流控握手优势，且易引起规则报错</td><td>Clash Verge Rev 内嵌 Mihomo</td></tr>
+          <tr><td><strong>测量手段与连接并发度</strong></td><td>把单连接静默拉包与多并发抢占测速明确划界，杜绝以偏概全</td><td>HTTP 204 五次均值 + 单流拉包观测</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</LabShell>
